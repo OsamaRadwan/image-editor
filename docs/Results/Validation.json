@@ -1,0 +1,1747 @@
+{
+  "version": "1.0.0",
+  "specificationSha256": "d52587ea3959e3a5aea0a51e5c90f0829626a367ffe4e36865e1da874e27c5e5",
+  "windowsManifestSha256": "17cc500c83759b36774a69585609d9614935665e1691c102412a71a52bd357a8",
+  "packages": {
+    "ImageEditor-1.0.0-linux-x64.tar.gz": {
+      "sha256": "c38a237cd2bbb92884794723a0da2b79dcc8dd88b19512e384308537dadcf72a",
+      "downloadBytes": 52330889,
+      "payloadFiles": 238,
+      "payloadBytes": 124113365
+    },
+    "ImageEditor-1.0.0-win-x64.zip": {
+      "sha256": "8cddebd3d6fb0ba1395a3fa46eb5072cc33ba301a6cc95b0b0479ea158e1b9ed",
+      "downloadBytes": 54592605,
+      "payloadFiles": 237,
+      "payloadBytes": 127039896
+    },
+    "ImageEditor-Setup.exe": {
+      "sha256": "d92aadc3c8d0d193462c886742fda445b5f96a56e9373dc30b03faa7527bf0bb",
+      "downloadBytes": 42483727,
+      "payloadFiles": 237,
+      "payloadBytes": 127039896
+    }
+  },
+  "results": {
+    "windows": {
+      "assertions": {
+        "engine": 574,
+        "desktop": 67,
+        "workflow": 172,
+        "accessibility": 43,
+        "roundtrip": 121,
+        "recoveryInteraction": 55
+      },
+      "previewPixels": {
+        "renders": 77,
+        "pixels": 69216380,
+        "canceled": 8,
+        "errors": 0
+      },
+      "nativePixels": {
+        "renders": 71,
+        "pixels": 46639904,
+        "canceled": 5,
+        "errors": 0
+      },
+      "recoveryLifetime": {
+        "empty": {
+          "detached": 20,
+          "reachable": 0
+        },
+        "populated": {
+          "detached": 20,
+          "reachable": 0
+        }
+      },
+      "testGroups": [
+        "crop mapping, D4 transforms, visible-axis flips and rounded dimensions",
+        "sessions, commit limits, undo, redo and complexity rejection",
+        "all eight encoded JPEG orientations",
+        "color matrices, clamp order, filters and alpha",
+        "JPEG, BMP, PNG, lossy and lossless WebP",
+        "retained source, project integrity, conflicts, locks and corrupt recovery",
+        "archive names, malformed content, future schemas, animation and oversized inputs",
+        "destination races, rejection, cancellation and journal",
+        "archive directory, CRC, complexity, text and integrity limits",
+        "bilingual layout, alignment, zoom-independent text and memory suggestions",
+        "multiline English and Arabic, off-thread rendering and editable objects",
+        "progressive JPEG, P3, PNG, BMP variants, metadata, malformed and animated files",
+        "confirmed replacements, real locks, aliases and interrupted imports",
+        "provider staging, stream failure, verification and late cancellation",
+        "forced process termination during recovery and publication",
+        "12 MP and 48 MP bounded export",
+        "all eight EXIF orientations through four export modes and reimport",
+        "cropped text export, undo, project expansion and editing",
+        "serial and parallel preview pixels and cancellation",
+        "native JPEG rows and cancellation",
+        "detached recovery cards and live theme",
+        "desktop workspace",
+        "clipboard DIBV5 directions=2 alphaModes=2 rejected=25 budget=1",
+        "direct file paths, saved settings, keyboard, RTL, project, export and original protection",
+        "save, export dialog, clipboard and close",
+        "blocked recovery, stay, failed retry, successful retry and fresh history",
+        "changed project and second writer offer Save As without replacing the other copy",
+        "explicit leave after recovery failure keeps the last durable revision",
+        "recovery failure, retry and project conflict dialogs",
+        "keyboard, contrast, 200% text, RTL, reset and retention",
+        "Windows single and multi-file OLE transfer with Unicode and spaces",
+        "Windows OLE bitmap transfer",
+        "417 resource keys in each language, matching substitutions and accessors",
+        "ImageEditor-1.0.0-linux-x64.tar.gz SHA-256",
+        "ImageEditor-1.0.0-win-x64.zip SHA-256",
+        "ImageEditor-Setup.exe SHA-256",
+        "win-x64 • 237 files • 54592605 bytes compressed, 127039896 expanded • runtime 10.0.16",
+        "linux-x64 • 238 files • 52330889 bytes compressed, 124113365 expanded • runtime 10.0.16"
+      ],
+      "oleInteroperability": {
+        "matchingReleaseLibraries": 30,
+        "pixelsPerTransfer": 23040,
+        "sharedClipboardUsed": false,
+        "cases": {
+          "to-wpf": {
+            "maxAlphaError": 0,
+            "maxPremultipliedColorError": 0
+          },
+          "from-v5": {
+            "maxAlphaError": 0,
+            "maxPremultipliedColorError": 0
+          },
+          "editor-both": {
+            "maxAlphaError": 0,
+            "maxPremultipliedColorError": 0
+          },
+          "from-png": {
+            "maxAlphaError": 0,
+            "maxPremultipliedColorError": 0
+          },
+          "dib24": {
+            "maxAlphaError": 0,
+            "maxPremultipliedColorError": 0
+          },
+          "dib32": {
+            "maxAlphaError": 0,
+            "maxPremultipliedColorError": 0
+          },
+          "dib8": {
+            "maxAlphaError": 0,
+            "maxPremultipliedColorError": 0
+          },
+          "dib1": {
+            "maxAlphaError": 0,
+            "maxPremultipliedColorError": 0
+          }
+        }
+      },
+      "downloads": {
+        "offlineRequired": false,
+        "setup": {
+          "sha256": "d92aadc3c8d0d193462c886742fda445b5f96a56e9373dc30b03faa7527bf0bb",
+          "normal": {
+            "packagedWorkflow": [
+              "Windows PowerShell verified all 236 package payload hashes.",
+              "packaged import, bilingual text, zoom, recovery, project and all four export modes."
+            ],
+            "displayScale": 1.0,
+            "adapterAvailable": true,
+            "sdkDetected": true
+          },
+          "software": {
+            "packagedWorkflow": [
+              "Windows PowerShell verified all 236 package payload hashes.",
+              "packaged import, bilingual text, zoom, recovery, project and all four export modes."
+            ],
+            "displayScale": 1.0,
+            "adapterAvailable": true,
+            "sdkDetected": true
+          }
+        },
+        "portable": {
+          "sha256": "8cddebd3d6fb0ba1395a3fa46eb5072cc33ba301a6cc95b0b0479ea158e1b9ed",
+          "normal": {
+            "packagedWorkflow": [
+              "Windows PowerShell verified all 236 package payload hashes.",
+              "packaged import, bilingual text, zoom, recovery, project and all four export modes."
+            ],
+            "displayScale": 1.0,
+            "adapterAvailable": true,
+            "sdkDetected": true
+          },
+          "software": {
+            "packagedWorkflow": [
+              "Windows PowerShell verified all 236 package payload hashes.",
+              "packaged import, bilingual text, zoom, recovery, project and all four export modes."
+            ],
+            "displayScale": 1.0,
+            "adapterAvailable": true,
+            "sdkDetected": true
+          }
+        }
+      },
+      "resourcesPerLanguage": 417,
+      "installer": [
+        "setup refused 190 characters before writing and preserved the existing file.",
+        "237 installed files match the expected build.",
+        "setup opened the test project at the 189 character folder limit.",
+        "release setup extraction, the preview project and installed workflow.",
+        "portable ZIP opens the preview project, self-contained in a new directory.",
+        "Install to 0.1.0, private Open with, menu, desktop, startup and user data.",
+        "Upgrade to 1.0.0, private Open with, menu, desktop, startup and user data.",
+        "upgrade uninstall removed binaries, shortcuts and test registry entries, kept projects and other files.",
+        "Rollback to 0.1.0, private Open with, menu, desktop, startup and user data.",
+        "rollback uninstall removed binaries, shortcuts and test registry entries, kept projects and other files.",
+        "Fresh to 1.0.0, private Open with, menu, desktop, startup and user data.",
+        "final uninstall removed binaries, shortcuts and test registry entries, kept projects and other files.",
+        "Windows lifecycle complete. Private registration targets used throughout."
+      ],
+      "setupPathCheck": {
+        "setupSha256": "d92aadc3c8d0d193462c886742fda445b5f96a56e9373dc30b03faa7527bf0bb",
+        "longestRelativePath": 69,
+        "acceptedFolder": 189,
+        "refusedFolder": 190,
+        "existingFilePreserved": true
+      },
+      "independentChecks": [
+        "independent decode, dimensions, profile colors, metadata, alpha and edge checks for 12 outputs",
+        "independent orientation, metadata and corner checks for 32 exports"
+      ],
+      "edgeErrorP99": {
+        "Png": 1,
+        "Jpeg": 5,
+        "WebpLossy": 2,
+        "WebpLossless": 1
+      },
+      "crossPlatformChecks": 5,
+      "projectDigests": {
+        "preview": "642e1ad2066b90ae0f4a8a782a44c7ecad85388055d71fde2f5963a573f37cca",
+        "debian-x11-cross": "fa5b2cdb4fce8e2973cbc48da5050645a931ed6da83ecd5ac5d043baacb18731",
+        "debian-xwayland-cross": "cf1060e4e74c8a4bab214e6af6a2ccd094fa9fbde6277d14e9318e7018072980",
+        "ubuntu-x11-cross": "4cd85945650cda71541f058ca5728884bf9b930f7a3e5948d245b8464b54dd2d",
+        "ubuntu-xwayland-cross": "aef4f43368640a9d961f559f500e9b2deb14cb9f673a37e72b63bfd9a307ac75"
+      },
+      "verificationKit": {
+        "kitSha256": "7df45588891c1e7b4580c37e334a1bdb87afcda79cd8a13d321d29a2ad49b595",
+        "downloads": {
+          "offlineRequired": false,
+          "setup": {
+            "sha256": "d92aadc3c8d0d193462c886742fda445b5f96a56e9373dc30b03faa7527bf0bb",
+            "normal": {
+              "packagedWorkflow": [
+                "Windows PowerShell verified all 236 package payload hashes.",
+                "packaged import, bilingual text, zoom, recovery, project and all four export modes."
+              ],
+              "displayScale": 1.0,
+              "adapterAvailable": true,
+              "sdkDetected": true,
+              "fileDialogs": {
+                "directTextEntry": [
+                  "enabled direct file paths from the View menu",
+                  "native Windows multiline English and Arabic character input",
+                  "Windows committed IME character message",
+                  "direct Save dialog and independently read Unicode project text"
+                ],
+                "fieldTiming": [
+                  {
+                    "focusedMs": 4,
+                    "submittedMs": 7099
+                  },
+                  {
+                    "focusedMs": 32,
+                    "submittedMs": 7129
+                  }
+                ],
+                "nativeRotation": {
+                  "pixels": 23040,
+                  "maxAlphaError": 0,
+                  "maxPremultipliedColorError": 0
+                }
+              }
+            },
+            "software": {
+              "packagedWorkflow": [
+                "Windows PowerShell verified all 236 package payload hashes.",
+                "packaged import, bilingual text, zoom, recovery, project and all four export modes."
+              ],
+              "displayScale": 1.0,
+              "adapterAvailable": true,
+              "sdkDetected": true,
+              "fileDialogs": {
+                "directTextEntry": [
+                  "enabled direct file paths from the View menu",
+                  "native Windows multiline English and Arabic character input",
+                  "Windows committed IME character message",
+                  "direct Save dialog and independently read Unicode project text"
+                ],
+                "fieldTiming": [
+                  {
+                    "focusedMs": 14,
+                    "submittedMs": 7142
+                  },
+                  {
+                    "focusedMs": 16,
+                    "submittedMs": 7210
+                  }
+                ],
+                "nativeRotation": {
+                  "pixels": 23040,
+                  "maxAlphaError": 0,
+                  "maxPremultipliedColorError": 0
+                }
+              }
+            }
+          },
+          "portable": {
+            "sha256": "8cddebd3d6fb0ba1395a3fa46eb5072cc33ba301a6cc95b0b0479ea158e1b9ed",
+            "normal": {
+              "packagedWorkflow": [
+                "Windows PowerShell verified all 236 package payload hashes.",
+                "packaged import, bilingual text, zoom, recovery, project and all four export modes."
+              ],
+              "displayScale": 1.0,
+              "adapterAvailable": true,
+              "sdkDetected": true,
+              "fileDialogs": {
+                "directTextEntry": [
+                  "enabled direct file paths from the View menu",
+                  "native Windows multiline English and Arabic character input",
+                  "Windows committed IME character message",
+                  "direct Save dialog and independently read Unicode project text"
+                ],
+                "fieldTiming": [
+                  {
+                    "focusedMs": 11,
+                    "submittedMs": 7147
+                  },
+                  {
+                    "focusedMs": 34,
+                    "submittedMs": 7117
+                  }
+                ],
+                "nativeRotation": {
+                  "pixels": 23040,
+                  "maxAlphaError": 0,
+                  "maxPremultipliedColorError": 0
+                }
+              }
+            },
+            "software": {
+              "packagedWorkflow": [
+                "Windows PowerShell verified all 236 package payload hashes.",
+                "packaged import, bilingual text, zoom, recovery, project and all four export modes."
+              ],
+              "displayScale": 1.0,
+              "adapterAvailable": true,
+              "sdkDetected": true,
+              "fileDialogs": {
+                "directTextEntry": [
+                  "enabled direct file paths from the View menu",
+                  "native Windows multiline English and Arabic character input",
+                  "Windows committed IME character message",
+                  "direct Save dialog and independently read Unicode project text"
+                ],
+                "fieldTiming": [
+                  {
+                    "focusedMs": 12,
+                    "submittedMs": 7147
+                  },
+                  {
+                    "focusedMs": 19,
+                    "submittedMs": 7164
+                  }
+                ],
+                "nativeRotation": {
+                  "pixels": 23040,
+                  "maxAlphaError": 0,
+                  "maxPremultipliedColorError": 0
+                }
+              }
+            }
+          }
+        }
+      },
+      "reproduced": {
+        "ImageEditor-1.0.0-win-x64.zip": "8cddebd3d6fb0ba1395a3fa46eb5072cc33ba301a6cc95b0b0479ea158e1b9ed",
+        "ImageEditor-1.0.0-linux-x64.tar.gz": "c38a237cd2bbb92884794723a0da2b79dcc8dd88b19512e384308537dadcf72a",
+        "Windows/build.json": "17cc500c83759b36774a69585609d9614935665e1691c102412a71a52bd357a8"
+      },
+      "normal": {
+        "screenReader": {
+          "primary": {
+            "logSha256": "e42cb0e9e1f02e50dec36683ed7cdc18bbf8a82ef59fd877c2bac4ddd0ea1c56",
+            "uiAutomationClient": "MTA",
+            "dialogChecks": [
+              {
+                "elapsedMs": 3090,
+                "ownerEnabled": false,
+                "hidden": 1,
+                "visible": 0
+              },
+              {
+                "elapsedMs": 13690,
+                "ownerEnabled": false,
+                "hidden": 1,
+                "visible": 0
+              },
+              {
+                "elapsedMs": 24222,
+                "ownerEnabled": false,
+                "hidden": 1,
+                "visible": 0
+              }
+            ],
+            "pickerOnEditorThread": [],
+            "outcome": "open dialog not observed within 32 seconds"
+          },
+          "enterButtonRun": {
+            "logSha256": "8a1fcbb5bb8d089b48aae88c5d45b45fcdcb03e9a59fbc9a0341b25b04ad4748",
+            "uiAutomationClient": "MTA",
+            "buttonsActivatedByEnter": 1,
+            "dialogChecks": [
+              {
+                "elapsedMs": 3092,
+                "ownerEnabled": false,
+                "hidden": 1,
+                "visible": 0
+              },
+              {
+                "elapsedMs": 13712,
+                "ownerEnabled": false,
+                "hidden": 1,
+                "visible": 0
+              },
+              {
+                "elapsedMs": 24238,
+                "ownerEnabled": false,
+                "hidden": 1,
+                "visible": 0
+              }
+            ],
+            "pickerOnEditorThread": [],
+            "outcome": "open dialog not observed within 32 seconds"
+          },
+          "additionalRuns": [
+            {
+              "logSha256": "b8734d8c1a0dec3e7392473094d01b3a4d709079f840681be3caf1d4a41bb182",
+              "uiAutomationClient": "MTA",
+              "dialogChecks": [
+                {
+                  "elapsedMs": 3073,
+                  "ownerEnabled": false,
+                  "hidden": 1,
+                  "visible": 0
+                },
+                {
+                  "elapsedMs": 13690,
+                  "ownerEnabled": false,
+                  "hidden": 1,
+                  "visible": 0
+                },
+                {
+                  "elapsedMs": 24223,
+                  "ownerEnabled": false,
+                  "hidden": 1,
+                  "visible": 0
+                }
+              ],
+              "pickerOnEditorThread": [],
+              "outcome": "open dialog not observed within 32 seconds"
+            },
+            {
+              "logSha256": "f2668554e1f8128cd583f11b2d90331888fcade56458fdfc1671b7ddcfddd6dc",
+              "uiAutomationClient": "MTA",
+              "dialogChecks": [
+                {
+                  "elapsedMs": 3143,
+                  "ownerEnabled": false,
+                  "hidden": 1,
+                  "visible": 0
+                },
+                {
+                  "elapsedMs": 3121,
+                  "ownerEnabled": false,
+                  "hidden": 1,
+                  "visible": 0
+                }
+              ],
+              "pickerOnEditorThread": [
+                false,
+                false
+              ],
+              "readerPickerTiming": [
+                {
+                  "submitMs": 10673,
+                  "dismissedMs": 11430
+                },
+                {
+                  "submitMs": 10463,
+                  "dismissedMs": 11200
+                }
+              ],
+              "outcome": "completed",
+              "nvdaUtteranceMatches": 11,
+              "matchingSpeechLines": 11
+            },
+            {
+              "logSha256": "38bb1da55a470918bdde95bd909ceaa1634660957cb99440a1eed8da6441fb89",
+              "uiAutomationClient": "MTA",
+              "dialogChecks": [
+                {
+                  "elapsedMs": 3101,
+                  "ownerEnabled": false,
+                  "hidden": 1,
+                  "visible": 0
+                },
+                {
+                  "elapsedMs": 13652,
+                  "ownerEnabled": false,
+                  "hidden": 1,
+                  "visible": 0
+                },
+                {
+                  "elapsedMs": 24204,
+                  "ownerEnabled": false,
+                  "hidden": 1,
+                  "visible": 0
+                }
+              ],
+              "pickerOnEditorThread": [],
+              "outcome": "open dialog not observed within 32 seconds"
+            }
+          ],
+          "status": "intermittent",
+          "directPaths": {
+            "invoke": {
+              "logSha256": "47f0033a30d45a1b20ab9c2a4bf65d5a4d37a0e0e5c3c519a04a2e187a7db058",
+              "uiAutomationClient": "MTA",
+              "fieldTiming": [
+                {
+                  "focusedMs": 16,
+                  "submittedMs": 7707
+                },
+                {
+                  "focusedMs": 28,
+                  "submittedMs": 7512
+                }
+              ],
+              "pathAnnouncements": [
+                "Enter file paths directly",
+                "File path",
+                "Use path"
+              ],
+              "outcome": "completed",
+              "nvdaUtteranceMatches": 11,
+              "matchingSpeechLines": 12
+            },
+            "enter": {
+              "logSha256": "fa48c6077ea208d6944b13f05b32954661af34c175dc17abf8503cf5cd139ea5",
+              "uiAutomationClient": "MTA",
+              "buttonsActivatedByEnter": 19,
+              "fieldTiming": [
+                {
+                  "focusedMs": 5,
+                  "submittedMs": 5698
+                },
+                {
+                  "focusedMs": 21,
+                  "submittedMs": 6005
+                }
+              ],
+              "pathAnnouncements": [
+                "Enter file paths directly",
+                "File path",
+                "Use path"
+              ],
+              "outcome": "completed",
+              "nvdaUtteranceMatches": 11,
+              "matchingSpeechLines": 12
+            }
+          },
+          "nativeControls": {
+            "invoke": {
+              "logSha256": "24a83e1e826c02468d3dfbe7cbf4c29fafeb00eb9c2513578bd80f5d6b5c0da6",
+              "uiAutomationClient": "MTA",
+              "dialogChecks": [],
+              "pickerOnEditorThread": [
+                false,
+                false
+              ],
+              "readerPickerTiming": [
+                {
+                  "submitMs": 297,
+                  "dismissedMs": 813
+                },
+                {
+                  "submitMs": 263,
+                  "dismissedMs": 754
+                }
+              ],
+              "outcome": "completed",
+              "readerRunning": false
+            },
+            "enter": {
+              "logSha256": "ec8ae0e138a029b4a75e80a26aba556da8bc8c083e800ccf9290d1d731fa8189",
+              "uiAutomationClient": "MTA",
+              "buttonsActivatedByEnter": 16,
+              "dialogChecks": [],
+              "pickerOnEditorThread": [
+                false,
+                false
+              ],
+              "readerPickerTiming": [
+                {
+                  "submitMs": 356,
+                  "dismissedMs": 868
+                },
+                {
+                  "submitMs": 276,
+                  "dismissedMs": 785
+                }
+              ],
+              "outcome": "completed",
+              "readerRunning": false
+            }
+          }
+        },
+        "controls": [
+          "Windows OLE single-file drop imported the unmodified PNG",
+          "Windows text client showed preedit, canceled it and inserted a mixed commit without leaking into history",
+          "Windows resize, minimize, restore and apply one pending edit",
+          "Windows OLE multi-file drop, choice and both cancellation points",
+          "simulated monitor change restored both actual Windows frames",
+          "Windows simulated DPI at 100, 150 and 200 percent, zoom, anchored pan, Compare, Cancel and 23040 identical pixels",
+          "Windows multi-file drop opened the chosen second file and preserved both sources",
+          "Windows finished loading Home and reopened both recovery drafts before cleanup"
+        ],
+        "interactionHistory": {
+          "completedRuns": [
+            {
+              "logSha256": "9907daa7707b1723ce01ecb3e890cbb1136dcfefb08af8d1cdcda00b1621b9ab",
+              "reopenedDrafts": 2,
+              "exitCode": 0
+            },
+            {
+              "logSha256": "df781451e92668953cd3fae1331471c3973755e8ca9a13858c64a037b203b8db",
+              "reopenedDrafts": 2,
+              "exitCode": 0
+            },
+            {
+              "logSha256": "0dae2fc3a0f1894ef2552ab3659d71576e69a29a3cf2be43bbee0d611f3cadaa",
+              "reopenedDrafts": 2,
+              "exitCode": 0
+            },
+            {
+              "logSha256": "b623045aefaeea2c18d3fe3fe9267cfc61a08fa738dbe4057f560a72a1576241",
+              "reopenedDrafts": 2,
+              "exitCode": 0
+            },
+            {
+              "logSha256": "1aa8fea41d1a87b678b00d660a6774be18045ae39f2024d54e56b4c92ff226a6",
+              "reopenedDrafts": 2,
+              "exitCode": 0
+            }
+          ],
+          "firstAttempt": {
+            "logSha256": "06a552cce533c0aeafa9f3ee2fa36114b81ec98dc61350d036f2ab25aec4bd83",
+            "outcome": "test profile cleanup failed after seven interaction checks"
+          }
+        },
+        "textEntry": [
+          "native Windows multiline English and Arabic character input",
+          "Windows committed IME character message",
+          "Windows native Save dialog and independently read Unicode project text"
+        ],
+        "fileDialogs": {
+          "directTextEntry": [
+            "enabled direct file paths from the View menu",
+            "native Windows multiline English and Arabic character input",
+            "Windows committed IME character message",
+            "direct Save dialog and independently read Unicode project text"
+          ],
+          "fieldTiming": [
+            {
+              "focusedMs": 7,
+              "submittedMs": 7149
+            },
+            {
+              "focusedMs": 18,
+              "submittedMs": 7152
+            }
+          ],
+          "nativeRotation": {
+            "pixels": 23040,
+            "maxAlphaError": 0,
+            "maxPremultipliedColorError": 0
+          }
+        },
+        "projectsOpened": [
+          "preview",
+          "debian-x11-cross",
+          "debian-xwayland-cross",
+          "ubuntu-x11-cross",
+          "ubuntu-xwayland-cross"
+        ],
+        "packagedWorkflow": [
+          "Windows PowerShell verified all 236 package payload hashes.",
+          "packaged import, bilingual text, zoom, recovery, project and all four export modes."
+        ],
+        "displayScale": 1.0,
+        "adapterAvailable": true,
+        "sdkDetected": true
+      },
+      "software": {
+        "screenReader": {
+          "primary": {
+            "logSha256": "95fcdb16a6d557f5476978459178e2b52044e56843736d544389eb57252e32fb",
+            "uiAutomationClient": "MTA",
+            "dialogChecks": [],
+            "pickerOnEditorThread": [
+              false
+            ],
+            "outcome": "export field could not be verified",
+            "openTiming": {
+              "submitMs": 370,
+              "dismissedMs": 10789
+            }
+          },
+          "enterButtonRun": {
+            "logSha256": "e8e0fa7d9acfb5a4fe4b43a0523ce19985591d356c042c819f71b7761fc9cb1d",
+            "uiAutomationClient": "MTA",
+            "buttonsActivatedByEnter": 1,
+            "dialogChecks": [
+              {
+                "elapsedMs": 3071,
+                "ownerEnabled": false,
+                "hidden": 1,
+                "visible": 0
+              },
+              {
+                "elapsedMs": 13653,
+                "ownerEnabled": false,
+                "hidden": 1,
+                "visible": 0
+              },
+              {
+                "elapsedMs": 24228,
+                "ownerEnabled": false,
+                "hidden": 1,
+                "visible": 0
+              }
+            ],
+            "pickerOnEditorThread": [],
+            "outcome": "open dialog not observed within 32 seconds"
+          },
+          "additionalRuns": [
+            {
+              "logSha256": "80795f9fec7b04dd1d403b63692b878c4fbc877393b55a90532a3e03eed44520",
+              "uiAutomationClient": "MTA",
+              "dialogChecks": [],
+              "pickerOnEditorThread": [
+                false
+              ],
+              "outcome": "runner interrupted after adding a shape",
+              "openTiming": {
+                "submitMs": 323,
+                "dismissedMs": 10848
+              }
+            },
+            {
+              "logSha256": "b568fdaab70e03bbca6fc6fb78a20b9ce30bbe0e5b80aa939b5d40166c4bfb5f",
+              "uiAutomationClient": "MTA",
+              "dialogChecks": [
+                {
+                  "elapsedMs": 3112,
+                  "ownerEnabled": false,
+                  "hidden": 1,
+                  "visible": 0
+                },
+                {
+                  "elapsedMs": 13712,
+                  "ownerEnabled": false,
+                  "hidden": 1,
+                  "visible": 0
+                },
+                {
+                  "elapsedMs": 24072,
+                  "ownerEnabled": false,
+                  "hidden": 1,
+                  "visible": 0
+                }
+              ],
+              "pickerOnEditorThread": [],
+              "outcome": "open dialog not observed within 32 seconds"
+            },
+            {
+              "logSha256": "5e61722960ffacc04df5967b00a4f7e9b80c5218a8782715f8372a20dd6ec194",
+              "uiAutomationClient": "MTA",
+              "dialogChecks": [],
+              "pickerOnEditorThread": [
+                false,
+                false
+              ],
+              "readerPickerTiming": [
+                {
+                  "submitMs": 367,
+                  "dismissedMs": 10907
+                },
+                {
+                  "submitMs": 667,
+                  "dismissedMs": 1172
+                }
+              ],
+              "outcome": "completed",
+              "nvdaUtteranceMatches": 11,
+              "matchingSpeechLines": 11
+            },
+            {
+              "logSha256": "d2c4c825dcca7bb1907c0d3118ba9901c020eef54240c83b7ef3510558663baa",
+              "uiAutomationClient": "MTA",
+              "dialogChecks": [],
+              "pickerOnEditorThread": [
+                false,
+                false
+              ],
+              "readerPickerTiming": [
+                {
+                  "submitMs": 404,
+                  "dismissedMs": 10907
+                },
+                {
+                  "submitMs": 1447,
+                  "dismissedMs": 1945
+                }
+              ],
+              "outcome": "completed",
+              "nvdaUtteranceMatches": 11,
+              "matchingSpeechLines": 11
+            }
+          ],
+          "status": "intermittent",
+          "directPaths": {
+            "invoke": {
+              "logSha256": "d90823257d6fe7c49e364d48a38a9cf0b68a7f8f6700e3d36d3489e6f9e2ed68",
+              "uiAutomationClient": "MTA",
+              "fieldTiming": [
+                {
+                  "focusedMs": 6,
+                  "submittedMs": 7713
+                },
+                {
+                  "focusedMs": 20,
+                  "submittedMs": 7659
+                }
+              ],
+              "pathAnnouncements": [
+                "Enter file paths directly",
+                "File path",
+                "Use path"
+              ],
+              "outcome": "completed",
+              "nvdaUtteranceMatches": 11,
+              "matchingSpeechLines": 12
+            },
+            "enter": {
+              "logSha256": "195813900b8e65ae58e19be99b6e507ca66b1c5861f4d009a4a89882f83a384a",
+              "uiAutomationClient": "MTA",
+              "buttonsActivatedByEnter": 19,
+              "fieldTiming": [
+                {
+                  "focusedMs": 14,
+                  "submittedMs": 5881
+                },
+                {
+                  "focusedMs": 14,
+                  "submittedMs": 5825
+                }
+              ],
+              "pathAnnouncements": [
+                "Enter file paths directly",
+                "File path",
+                "Use path"
+              ],
+              "outcome": "completed",
+              "nvdaUtteranceMatches": 11,
+              "matchingSpeechLines": 12
+            }
+          },
+          "nativeControls": {
+            "invoke": {
+              "logSha256": "612861bae76839ffbe5e1be7060f1f7ab24b10a6e026ba2c01b3b0199cce3306",
+              "uiAutomationClient": "MTA",
+              "dialogChecks": [],
+              "pickerOnEditorThread": [
+                false,
+                false
+              ],
+              "readerPickerTiming": [
+                {
+                  "submitMs": 369,
+                  "dismissedMs": 891
+                },
+                {
+                  "submitMs": 268,
+                  "dismissedMs": 754
+                }
+              ],
+              "outcome": "completed",
+              "readerRunning": false
+            },
+            "enter": {
+              "logSha256": "dcda0a73590f6a78ea7a34faa6cc91bfcb48064021a6785344c5a84d85a190f5",
+              "uiAutomationClient": "MTA",
+              "buttonsActivatedByEnter": 16,
+              "dialogChecks": [],
+              "pickerOnEditorThread": [
+                false,
+                false
+              ],
+              "readerPickerTiming": [
+                {
+                  "submitMs": 308,
+                  "dismissedMs": 818
+                },
+                {
+                  "submitMs": 278,
+                  "dismissedMs": 765
+                }
+              ],
+              "outcome": "completed",
+              "readerRunning": false
+            }
+          }
+        },
+        "controls": [
+          "Windows OLE single-file drop imported the unmodified PNG",
+          "Windows text client showed preedit, canceled it and inserted a mixed commit without leaking into history",
+          "Windows resize, minimize, restore and apply one pending edit",
+          "Windows OLE multi-file drop, choice and both cancellation points",
+          "simulated monitor change restored both actual Windows frames",
+          "Windows simulated DPI at 100, 150 and 200 percent, zoom, anchored pan, Compare, Cancel and 23040 identical pixels",
+          "Windows multi-file drop opened the chosen second file and preserved both sources",
+          "Windows finished loading Home and reopened both recovery drafts before cleanup"
+        ],
+        "interactionHistory": {
+          "completedRuns": [
+            {
+              "logSha256": "8df836e77838593f16cee83507f5fcd95edaffa9d6c3e372a43aeaffcae03f90",
+              "reopenedDrafts": 2,
+              "exitCode": 0
+            },
+            {
+              "logSha256": "2404bbcaa67b256ecb2b1c57fd001a9fa11df0eae6d03cc78ed6bb2a1430e0dd",
+              "reopenedDrafts": 2,
+              "exitCode": 0
+            },
+            {
+              "logSha256": "179d9ac4dd91ee6087a711e208b1021521c809953e1d8a5940d2bc09c75f106e",
+              "reopenedDrafts": 2,
+              "exitCode": 0
+            },
+            {
+              "logSha256": "150a8eafa68772057cd75d59c9fd9dc823e50cd304346d2eb03f13bbb6bf824a",
+              "reopenedDrafts": 2,
+              "exitCode": 0
+            },
+            {
+              "logSha256": "70562c9151349e4e54c617213aee22bd57b82711d08cf44e7dd785f0813ee781",
+              "reopenedDrafts": 2,
+              "exitCode": 0
+            }
+          ],
+          "firstAttempt": {
+            "logSha256": "3c75ef5e446afca5d5e2a479ea39a81244fd6c08258b5d028703969bf69c237e",
+            "outcome": "seven interaction checks completed before the additional recovery check"
+          }
+        },
+        "textEntry": [
+          "native Windows multiline English and Arabic character input",
+          "Windows committed IME character message",
+          "Windows native Save dialog and independently read Unicode project text"
+        ],
+        "fileDialogs": {
+          "directTextEntry": [
+            "enabled direct file paths from the View menu",
+            "native Windows multiline English and Arabic character input",
+            "Windows committed IME character message",
+            "direct Save dialog and independently read Unicode project text"
+          ],
+          "fieldTiming": [
+            {
+              "focusedMs": 10,
+              "submittedMs": 7120
+            },
+            {
+              "focusedMs": 19,
+              "submittedMs": 7205
+            }
+          ],
+          "nativeRotation": {
+            "pixels": 23040,
+            "maxAlphaError": 0,
+            "maxPremultipliedColorError": 0
+          }
+        },
+        "projectsOpened": [
+          "preview",
+          "debian-x11-cross",
+          "debian-xwayland-cross",
+          "ubuntu-x11-cross",
+          "ubuntu-xwayland-cross"
+        ],
+        "packagedWorkflow": [
+          "Windows PowerShell verified all 236 package payload hashes.",
+          "packaged import, bilingual text, zoom, recovery, project and all four export modes."
+        ],
+        "displayScale": 1.0,
+        "adapterAvailable": true,
+        "sdkDetected": true
+      }
+    },
+    "linux": {
+      "debian-x11": {
+        "kernel": "6.12.117+deb13-amd64",
+        "gnome": "48.7",
+        "mutter": "48.7",
+        "xwaylandPackage": "24.1.6",
+        "assertions": {
+          "engine": 587,
+          "desktop": 67,
+          "workflow": 172,
+          "accessibility": 43,
+          "roundtrip": 121,
+          "recoveryInteraction": 55
+        },
+        "previewPixels": {
+          "renders": 77,
+          "pixels": 69216380,
+          "canceled": 8,
+          "errors": 0
+        },
+        "nativePixels": {
+          "renders": 71,
+          "pixels": 46639904,
+          "canceled": 5,
+          "errors": 0
+        },
+        "recoveryLifetime": {
+          "empty": {
+            "detached": 20,
+            "reachable": 0
+          },
+          "populated": {
+            "detached": 20,
+            "reachable": 0
+          }
+        },
+        "applicationScales": [
+          1.0,
+          1.5,
+          2.0
+        ],
+        "crossPlatformChecks": 2,
+        "projectSha256": "fa5b2cdb4fce8e2973cbc48da5050645a931ed6da83ecd5ac5d043baacb18731",
+        "directPaths": {
+          "pathAnnouncements": [
+            "Enter file paths directly",
+            "File path",
+            "Use path"
+          ],
+          "focusedPastes": 4
+        },
+        "dropHistory": {
+          "completedRuns": [
+            {
+              "logSha256": "81a2de93d199cff656c6418df53df94d8abc9d5d7a55adb8157cfaa676f9ccca",
+              "waitedForSourceEvents": false,
+              "offeredFiles": [
+                2,
+                1
+              ],
+              "passed": 9
+            },
+            {
+              "logSha256": "586fb80b45d21d2bccd44d04b252af4e40fdce28dcdb3aa142f63a138bf0b7cc",
+              "waitedForSourceEvents": true,
+              "offeredFiles": [
+                2,
+                1
+              ],
+              "passed": 9
+            }
+          ]
+        },
+        "orcaUtteranceMatches": 9,
+        "brightnessValueWithFocus": 24,
+        "testGroups": {
+          "test": [
+            "crop mapping, D4 transforms, visible-axis flips and rounded dimensions",
+            "sessions, commit limits, undo, redo and complexity rejection",
+            "all eight encoded JPEG orientations",
+            "color matrices, clamp order, filters and alpha",
+            "JPEG, BMP, PNG, lossy and lossless WebP",
+            "retained source, project integrity, conflicts, locks and corrupt recovery",
+            "archive names, malformed content, future schemas, animation and oversized inputs",
+            "destination races, rejection, cancellation and journal",
+            "archive directory, CRC, complexity, text and integrity limits",
+            "bilingual layout, alignment, zoom-independent text and memory suggestions",
+            "unmounted volume",
+            "multiline English and Arabic, off-thread rendering and editable objects",
+            "progressive JPEG, P3, PNG, BMP variants, metadata, malformed and animated files",
+            "confirmed replacements, real locks, aliases and interrupted imports",
+            "provider staging, stream failure, verification and late cancellation",
+            "forced process termination during recovery and publication",
+            "12 MP and 48 MP bounded export",
+            "portable cross-platform rendering",
+            "desktop workspace",
+            "clipboard DIBV5 directions=2 alphaModes=2 rejected=25 budget=1",
+            "direct file paths, saved settings, keyboard, RTL, project, export and original protection",
+            "save, export dialog, clipboard and close",
+            "keyboard, contrast, 200% text, RTL, reset and retention",
+            "independent decode, dimensions, profile colors, metadata, alpha and edge checks for 12 outputs"
+          ],
+          "formats": [
+            "all eight EXIF orientations through four export modes and reimport",
+            "cropped text export, undo, project expansion and editing",
+            "serial and parallel preview pixels and cancellation",
+            "native JPEG rows and cancellation",
+            "detached recovery cards and live theme",
+            "preview cost isolation",
+            "blocked recovery, stay, failed retry, successful retry and fresh history",
+            "changed project and second writer offer Save As without replacing the other copy",
+            "explicit leave after recovery failure keeps the last durable revision",
+            "recovery failure, retry and project conflict dialogs",
+            "independent orientation, metadata and corner checks for 32 exports"
+          ],
+          "package": [
+            "Linux entry point preserved relative paths, symlinks, arguments and allocator overrides",
+            "verified 237 published files",
+            "native library resolution",
+            "menu launch from a Unicode path with an editable project",
+            "package opened and dismissed export settings",
+            "packaged project opened and edited workspace closed",
+            "package offline launch, install, reinstall, project MIME, user data, default associations and removal"
+          ],
+          "ui": [
+            "native chooser import",
+            "multiline Unicode paste into text field",
+            "IBus text composition",
+            "pointer capture across canvas edge and independent strokes",
+            "named save from native chooser",
+            "native export and independent decode",
+            "multi-file cancel preserved edits",
+            "single file drop and modified transition",
+            "file-manager handoff to existing process"
+          ],
+          "assist": [
+            "clipboard size, edge colors and alpha",
+            "copy of committed edits and repeated paste cancellation",
+            "selecting the editable annotation",
+            "native export and independent decode",
+            "reader session exported actual edits",
+            "Orca announced Adjust",
+            "Orca announced Brightness slider 24",
+            "Orca announced Apply",
+            "Orca announced Shapes",
+            "Orca announced Add centered shape",
+            "Orca announced Rectangle",
+            "Orca announced Compare original",
+            "Orca announced Export image",
+            "Orca announced Open image or project"
+          ],
+          "displays": [
+            "adjust session survived resize and minimize",
+            "live monitor removal with open dialog, restore, apply and undo"
+          ],
+          "actions": [
+            "isolated file and folder handlers",
+            "Open image received the exact Unicode path as one argument",
+            "Show in folder received the exact Unicode path as one argument",
+            "rename, canceled deletion and reopening a recovery draft with edits",
+            "confirmed draft deletion preserved both exports and the external original"
+          ],
+          "paths": [
+            "focused path field accepted an exact pasted value",
+            "Orca path entry, bilingual filenames, rotated PNG, project reopen and original protection",
+            "Orca announced Enter file paths directly",
+            "Orca announced File path",
+            "Orca announced Use path"
+          ]
+        },
+        "workflowRecheck": {
+          "logSha256": "957a45da6b2d3889cace67f3574ee055240b271f454ac4acc620a306634a01be",
+          "assertions": {
+            "engine": 587,
+            "desktop": 67,
+            "workflow": 172,
+            "accessibility": 43
+          }
+        }
+      },
+      "debian-xwayland": {
+        "kernel": "6.12.117+deb13-amd64",
+        "gnome": "48.7",
+        "mutter": "48.7",
+        "xwaylandPackage": "24.1.6",
+        "assertions": {
+          "engine": 587,
+          "desktop": 67,
+          "workflow": 172,
+          "accessibility": 43,
+          "roundtrip": 121,
+          "recoveryInteraction": 55
+        },
+        "previewPixels": {
+          "renders": 77,
+          "pixels": 69216380,
+          "canceled": 8,
+          "errors": 0
+        },
+        "nativePixels": {
+          "renders": 71,
+          "pixels": 46639904,
+          "canceled": 5,
+          "errors": 0
+        },
+        "recoveryLifetime": {
+          "empty": {
+            "detached": 20,
+            "reachable": 0
+          },
+          "populated": {
+            "detached": 20,
+            "reachable": 0
+          }
+        },
+        "applicationScales": [
+          1.0,
+          1.5,
+          2.0
+        ],
+        "crossPlatformChecks": 2,
+        "projectSha256": "cf1060e4e74c8a4bab214e6af6a2ccd094fa9fbde6277d14e9318e7018072980",
+        "directPaths": {
+          "pathAnnouncements": [
+            "Enter file paths directly",
+            "File path",
+            "Use path"
+          ],
+          "focusedPastes": 4
+        },
+        "dropHistory": {
+          "completedRuns": [
+            {
+              "logSha256": "54b68281a5d062ca64670b0ad2b6bf57eb6c6b1bcb421b2227d2af7edadd519d",
+              "waitedForSourceEvents": false,
+              "offeredFiles": [
+                2,
+                1
+              ],
+              "passed": 9
+            },
+            {
+              "logSha256": "f886b14348e0e572e874b53a74042c85e926837c61d96032ded5b96cb75822ac",
+              "waitedForSourceEvents": true,
+              "offeredFiles": [
+                2,
+                1
+              ],
+              "passed": 9
+            }
+          ]
+        },
+        "orcaUtteranceMatches": 9,
+        "brightnessValueWithFocus": 24,
+        "testGroups": {
+          "test": [
+            "crop mapping, D4 transforms, visible-axis flips and rounded dimensions",
+            "sessions, commit limits, undo, redo and complexity rejection",
+            "all eight encoded JPEG orientations",
+            "color matrices, clamp order, filters and alpha",
+            "JPEG, BMP, PNG, lossy and lossless WebP",
+            "retained source, project integrity, conflicts, locks and corrupt recovery",
+            "archive names, malformed content, future schemas, animation and oversized inputs",
+            "destination races, rejection, cancellation and journal",
+            "archive directory, CRC, complexity, text and integrity limits",
+            "bilingual layout, alignment, zoom-independent text and memory suggestions",
+            "unmounted volume",
+            "multiline English and Arabic, off-thread rendering and editable objects",
+            "progressive JPEG, P3, PNG, BMP variants, metadata, malformed and animated files",
+            "confirmed replacements, real locks, aliases and interrupted imports",
+            "provider staging, stream failure, verification and late cancellation",
+            "forced process termination during recovery and publication",
+            "12 MP and 48 MP bounded export",
+            "portable cross-platform rendering",
+            "desktop workspace",
+            "clipboard DIBV5 directions=2 alphaModes=2 rejected=25 budget=1",
+            "direct file paths, saved settings, keyboard, RTL, project, export and original protection",
+            "save, export dialog, clipboard and close",
+            "keyboard, contrast, 200% text, RTL, reset and retention",
+            "independent decode, dimensions, profile colors, metadata, alpha and edge checks for 12 outputs"
+          ],
+          "formats": [
+            "all eight EXIF orientations through four export modes and reimport",
+            "cropped text export, undo, project expansion and editing",
+            "serial and parallel preview pixels and cancellation",
+            "native JPEG rows and cancellation",
+            "detached recovery cards and live theme",
+            "preview cost isolation",
+            "blocked recovery, stay, failed retry, successful retry and fresh history",
+            "changed project and second writer offer Save As without replacing the other copy",
+            "explicit leave after recovery failure keeps the last durable revision",
+            "recovery failure, retry and project conflict dialogs",
+            "independent orientation, metadata and corner checks for 32 exports"
+          ],
+          "package": [
+            "Linux entry point preserved relative paths, symlinks, arguments and allocator overrides",
+            "verified 237 published files",
+            "native library resolution",
+            "menu launch from a Unicode path with an editable project",
+            "package opened and dismissed export settings",
+            "packaged project opened and edited workspace closed",
+            "package offline launch, install, reinstall, project MIME, user data, default associations and removal"
+          ],
+          "ui": [
+            "native chooser import",
+            "multiline Unicode paste into text field",
+            "IBus text composition",
+            "pointer capture across canvas edge and independent strokes",
+            "named save from native chooser",
+            "native export and independent decode",
+            "multi-file cancel preserved edits",
+            "single file drop and modified transition",
+            "file-manager handoff to existing process"
+          ],
+          "assist": [
+            "clipboard size, edge colors and alpha",
+            "copy of committed edits and repeated paste cancellation",
+            "selecting the editable annotation",
+            "native export and independent decode",
+            "reader session exported actual edits",
+            "Orca announced Adjust",
+            "Orca announced Brightness slider 24",
+            "Orca announced Apply",
+            "Orca announced Shapes",
+            "Orca announced Add centered shape",
+            "Orca announced Rectangle",
+            "Orca announced Compare original",
+            "Orca announced Export image",
+            "Orca announced Open image or project"
+          ],
+          "displays": [
+            "adjust session survived resize and minimize",
+            "live monitor removal with open dialog, restore, apply and undo"
+          ],
+          "actions": [
+            "isolated file and folder handlers",
+            "Open image received the exact Unicode path as one argument",
+            "Show in folder received the exact Unicode path as one argument",
+            "rename, canceled deletion and reopening a recovery draft with edits",
+            "confirmed draft deletion preserved both exports and the external original"
+          ],
+          "paths": [
+            "focused path field accepted an exact pasted value",
+            "Orca path entry, bilingual filenames, rotated PNG, project reopen and original protection",
+            "Orca announced Enter file paths directly",
+            "Orca announced File path",
+            "Orca announced Use path"
+          ],
+          "scale": [
+            "native export and independent decode",
+            "active edit across GNOME monitors at 150 percent",
+            "active edit across GNOME monitors at 200 percent",
+            "active edit across GNOME monitors at 100 percent",
+            "unchanged project recipe and all 480000 exported pixels after mixed monitor scales"
+          ]
+        },
+        "delayedDesktop": {
+          "logSha256": "26d087de0a823e3350ca4f7119c0b16b8bab484861a27f74987598886a6b82c1",
+          "additionalChecks": 3,
+          "projectsOpened": 2
+        },
+        "workflowRecheck": {
+          "logSha256": "c50ab751d2d6f3d0991e8d2f4f92334e4fbd524f6492987776b9dd817737fa5c",
+          "assertions": {
+            "engine": 587,
+            "desktop": 67,
+            "workflow": 172,
+            "accessibility": 43
+          }
+        }
+      },
+      "ubuntu-x11": {
+        "kernel": "6.8.0-31-generic",
+        "gnome": "46.0",
+        "mutter": "46.0",
+        "xwaylandPackage": "23.2.6",
+        "assertions": {
+          "engine": 587,
+          "desktop": 67,
+          "workflow": 172,
+          "accessibility": 43,
+          "roundtrip": 121,
+          "recoveryInteraction": 55
+        },
+        "previewPixels": {
+          "renders": 77,
+          "pixels": 69216380,
+          "canceled": 8,
+          "errors": 0
+        },
+        "nativePixels": {
+          "renders": 71,
+          "pixels": 46639904,
+          "canceled": 5,
+          "errors": 0
+        },
+        "recoveryLifetime": {
+          "empty": {
+            "detached": 20,
+            "reachable": 0
+          },
+          "populated": {
+            "detached": 20,
+            "reachable": 0
+          }
+        },
+        "applicationScales": [
+          1.0,
+          1.5,
+          2.0
+        ],
+        "crossPlatformChecks": 2,
+        "projectSha256": "4cd85945650cda71541f058ca5728884bf9b930f7a3e5948d245b8464b54dd2d",
+        "directPaths": {
+          "pathAnnouncements": [
+            "Enter file paths directly",
+            "File path",
+            "Use path"
+          ],
+          "focusedPastes": 4
+        },
+        "dropHistory": {
+          "completedRuns": [
+            {
+              "logSha256": "2f3fe213fd1f91cdba301a56b3344f82a1005288e8bf5cb03191b53e1bbb9a7e",
+              "waitedForSourceEvents": false,
+              "offeredFiles": [
+                2,
+                1
+              ],
+              "passed": 9
+            },
+            {
+              "logSha256": "7596bf41a7fd6d5ca9d7e48c306362a4763eac8291b7448f21978f5e886301da",
+              "waitedForSourceEvents": true,
+              "offeredFiles": [
+                2,
+                1
+              ],
+              "passed": 9
+            }
+          ]
+        },
+        "orcaUtteranceMatches": 9,
+        "brightnessValueWithFocus": 24,
+        "testGroups": {
+          "test": [
+            "crop mapping, D4 transforms, visible-axis flips and rounded dimensions",
+            "sessions, commit limits, undo, redo and complexity rejection",
+            "all eight encoded JPEG orientations",
+            "color matrices, clamp order, filters and alpha",
+            "JPEG, BMP, PNG, lossy and lossless WebP",
+            "retained source, project integrity, conflicts, locks and corrupt recovery",
+            "archive names, malformed content, future schemas, animation and oversized inputs",
+            "destination races, rejection, cancellation and journal",
+            "archive directory, CRC, complexity, text and integrity limits",
+            "bilingual layout, alignment, zoom-independent text and memory suggestions",
+            "unmounted volume",
+            "multiline English and Arabic, off-thread rendering and editable objects",
+            "progressive JPEG, P3, PNG, BMP variants, metadata, malformed and animated files",
+            "confirmed replacements, real locks, aliases and interrupted imports",
+            "provider staging, stream failure, verification and late cancellation",
+            "forced process termination during recovery and publication",
+            "12 MP and 48 MP bounded export",
+            "portable cross-platform rendering",
+            "desktop workspace",
+            "clipboard DIBV5 directions=2 alphaModes=2 rejected=25 budget=1",
+            "direct file paths, saved settings, keyboard, RTL, project, export and original protection",
+            "save, export dialog, clipboard and close",
+            "keyboard, contrast, 200% text, RTL, reset and retention",
+            "independent decode, dimensions, profile colors, metadata, alpha and edge checks for 12 outputs"
+          ],
+          "formats": [
+            "all eight EXIF orientations through four export modes and reimport",
+            "cropped text export, undo, project expansion and editing",
+            "serial and parallel preview pixels and cancellation",
+            "native JPEG rows and cancellation",
+            "detached recovery cards and live theme",
+            "preview cost isolation",
+            "blocked recovery, stay, failed retry, successful retry and fresh history",
+            "changed project and second writer offer Save As without replacing the other copy",
+            "explicit leave after recovery failure keeps the last durable revision",
+            "recovery failure, retry and project conflict dialogs",
+            "independent orientation, metadata and corner checks for 32 exports"
+          ],
+          "package": [
+            "Linux entry point preserved relative paths, symlinks, arguments and allocator overrides",
+            "verified 237 published files",
+            "native library resolution",
+            "menu launch from a Unicode path with an editable project",
+            "package opened and dismissed export settings",
+            "packaged project opened and edited workspace closed",
+            "package offline launch, install, reinstall, project MIME, user data, default associations and removal"
+          ],
+          "ui": [
+            "native chooser import",
+            "multiline Unicode paste into text field",
+            "IBus text composition",
+            "pointer capture across canvas edge and independent strokes",
+            "named save from native chooser",
+            "native export and independent decode",
+            "multi-file cancel preserved edits",
+            "single file drop and modified transition",
+            "file-manager handoff to existing process"
+          ],
+          "assist": [
+            "clipboard size, edge colors and alpha",
+            "copy of committed edits and repeated paste cancellation",
+            "selecting the editable annotation",
+            "native export and independent decode",
+            "reader session exported actual edits",
+            "Orca announced Adjust",
+            "Orca announced Brightness slider 24",
+            "Orca announced Apply",
+            "Orca announced Shapes",
+            "Orca announced Add centered shape",
+            "Orca announced Rectangle",
+            "Orca announced Compare original",
+            "Orca announced Export image",
+            "Orca announced Open image or project"
+          ],
+          "displays": [
+            "adjust session survived resize and minimize",
+            "live monitor removal with open dialog, restore, apply and undo"
+          ],
+          "actions": [
+            "isolated file and folder handlers",
+            "Open image received the exact Unicode path as one argument",
+            "Show in folder received the exact Unicode path as one argument",
+            "rename, canceled deletion and reopening a recovery draft with edits",
+            "confirmed draft deletion preserved both exports and the external original"
+          ],
+          "paths": [
+            "focused path field accepted an exact pasted value",
+            "Orca path entry, bilingual filenames, rotated PNG, project reopen and original protection",
+            "Orca announced Enter file paths directly",
+            "Orca announced File path",
+            "Orca announced Use path"
+          ]
+        },
+        "workflowRecheck": {
+          "logSha256": "294543f100ceed548acd5581dccc6445e1b71933873de97d488c7b7122e7a916",
+          "assertions": {
+            "engine": 587,
+            "desktop": 67,
+            "workflow": 172,
+            "accessibility": 43
+          }
+        }
+      },
+      "ubuntu-xwayland": {
+        "kernel": "6.8.0-31-generic",
+        "gnome": "46.0",
+        "mutter": "46.0",
+        "xwaylandPackage": "23.2.6",
+        "assertions": {
+          "engine": 587,
+          "desktop": 67,
+          "workflow": 172,
+          "accessibility": 43,
+          "roundtrip": 121,
+          "recoveryInteraction": 55
+        },
+        "previewPixels": {
+          "renders": 77,
+          "pixels": 69216380,
+          "canceled": 8,
+          "errors": 0
+        },
+        "nativePixels": {
+          "renders": 71,
+          "pixels": 46639904,
+          "canceled": 5,
+          "errors": 0
+        },
+        "recoveryLifetime": {
+          "empty": {
+            "detached": 20,
+            "reachable": 0
+          },
+          "populated": {
+            "detached": 20,
+            "reachable": 0
+          }
+        },
+        "applicationScales": [
+          1.0,
+          1.5,
+          2.0
+        ],
+        "crossPlatformChecks": 2,
+        "projectSha256": "aef4f43368640a9d961f559f500e9b2deb14cb9f673a37e72b63bfd9a307ac75",
+        "directPaths": {
+          "pathAnnouncements": [
+            "Enter file paths directly",
+            "File path",
+            "Use path"
+          ],
+          "focusedPastes": 4
+        },
+        "dropHistory": {
+          "firstAttempt": {
+            "logSha256": "e078e914373247f48f7b0e189c1cbe0d8366c99dd53a3ecd2cc1d438c0cc6261",
+            "outcome": "no single-file offer logged before timeout"
+          },
+          "completedRuns": [
+            {
+              "logSha256": "cc3204fd6d4975a0ad42eae4a4a1ba809726a5df92b903b46bad1af6863b8af2",
+              "waitedForSourceEvents": true,
+              "offeredFiles": [
+                2,
+                1
+              ],
+              "passed": 9
+            },
+            {
+              "logSha256": "f67bffa320d52aad9b0af6e671780529e797a21b3b9ef9c5af304176db4b18bb",
+              "waitedForSourceEvents": true,
+              "offeredFiles": [
+                2,
+                1
+              ],
+              "passed": 9
+            }
+          ]
+        },
+        "orcaUtteranceMatches": 9,
+        "brightnessValueWithFocus": 24,
+        "testGroups": {
+          "test": [
+            "crop mapping, D4 transforms, visible-axis flips and rounded dimensions",
+            "sessions, commit limits, undo, redo and complexity rejection",
+            "all eight encoded JPEG orientations",
+            "color matrices, clamp order, filters and alpha",
+            "JPEG, BMP, PNG, lossy and lossless WebP",
+            "retained source, project integrity, conflicts, locks and corrupt recovery",
+            "archive names, malformed content, future schemas, animation and oversized inputs",
+            "destination races, rejection, cancellation and journal",
+            "archive directory, CRC, complexity, text and integrity limits",
+            "bilingual layout, alignment, zoom-independent text and memory suggestions",
+            "unmounted volume",
+            "multiline English and Arabic, off-thread rendering and editable objects",
+            "progressive JPEG, P3, PNG, BMP variants, metadata, malformed and animated files",
+            "confirmed replacements, real locks, aliases and interrupted imports",
+            "provider staging, stream failure, verification and late cancellation",
+            "forced process termination during recovery and publication",
+            "12 MP and 48 MP bounded export",
+            "portable cross-platform rendering",
+            "desktop workspace",
+            "clipboard DIBV5 directions=2 alphaModes=2 rejected=25 budget=1",
+            "direct file paths, saved settings, keyboard, RTL, project, export and original protection",
+            "save, export dialog, clipboard and close",
+            "keyboard, contrast, 200% text, RTL, reset and retention",
+            "independent decode, dimensions, profile colors, metadata, alpha and edge checks for 12 outputs"
+          ],
+          "formats": [
+            "all eight EXIF orientations through four export modes and reimport",
+            "cropped text export, undo, project expansion and editing",
+            "serial and parallel preview pixels and cancellation",
+            "native JPEG rows and cancellation",
+            "detached recovery cards and live theme",
+            "preview cost isolation",
+            "blocked recovery, stay, failed retry, successful retry and fresh history",
+            "changed project and second writer offer Save As without replacing the other copy",
+            "explicit leave after recovery failure keeps the last durable revision",
+            "recovery failure, retry and project conflict dialogs",
+            "independent orientation, metadata and corner checks for 32 exports"
+          ],
+          "package": [
+            "Linux entry point preserved relative paths, symlinks, arguments and allocator overrides",
+            "verified 237 published files",
+            "native library resolution",
+            "menu launch from a Unicode path with an editable project",
+            "package opened and dismissed export settings",
+            "packaged project opened and edited workspace closed",
+            "package offline launch, install, reinstall, project MIME, user data, default associations and removal"
+          ],
+          "ui": [
+            "native chooser import",
+            "multiline Unicode paste into text field",
+            "IBus text composition",
+            "pointer capture across canvas edge and independent strokes",
+            "named save from native chooser",
+            "native export and independent decode",
+            "multi-file cancel preserved edits",
+            "single file drop and modified transition",
+            "file-manager handoff to existing process"
+          ],
+          "assist": [
+            "clipboard size, edge colors and alpha",
+            "copy of committed edits and repeated paste cancellation",
+            "selecting the editable annotation",
+            "native export and independent decode",
+            "reader session exported actual edits",
+            "Orca announced Adjust",
+            "Orca announced Brightness slider 24",
+            "Orca announced Apply",
+            "Orca announced Shapes",
+            "Orca announced Add centered shape",
+            "Orca announced Rectangle",
+            "Orca announced Compare original",
+            "Orca announced Export image",
+            "Orca announced Open image or project"
+          ],
+          "displays": [
+            "adjust session survived resize and minimize",
+            "live monitor removal with open dialog, restore, apply and undo"
+          ],
+          "actions": [
+            "isolated file and folder handlers",
+            "Open image received the exact Unicode path as one argument",
+            "Show in folder received the exact Unicode path as one argument",
+            "rename, canceled deletion and reopening a recovery draft with edits",
+            "confirmed draft deletion preserved both exports and the external original"
+          ],
+          "paths": [
+            "focused path field accepted an exact pasted value",
+            "Orca path entry, bilingual filenames, rotated PNG, project reopen and original protection",
+            "Orca announced Enter file paths directly",
+            "Orca announced File path",
+            "Orca announced Use path"
+          ],
+          "scale": [
+            "native export and independent decode",
+            "active edit across GNOME monitors at 150 percent",
+            "active edit across GNOME monitors at 200 percent",
+            "active edit across GNOME monitors at 100 percent",
+            "unchanged project recipe and all 480000 exported pixels after mixed monitor scales"
+          ]
+        },
+        "delayedDesktop": {
+          "logSha256": "d4522dd727fd0f0e4b2e74c7fb1a5fe59ecc2dd7d5aeb6eae2d20ddf525d8dea",
+          "additionalChecks": 3,
+          "projectsOpened": 2
+        },
+        "workflowRecheck": {
+          "logSha256": "b1ca1ad082bd2adc0c80d0ec61e99bff49122570ed31be88fca00b0bac70d522",
+          "assertions": {
+            "engine": 587,
+            "desktop": 67,
+            "workflow": 172,
+            "accessibility": 43
+          }
+        }
+      }
+    },
+    "sharedLayout": "layoutHeight=181 inkBounds=205,226,597,372 output=800x600"
+  }
+}

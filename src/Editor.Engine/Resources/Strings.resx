@@ -1,0 +1,1285 @@
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="About" xml:space="preserve">
+    <value>About Image Editor</value>
+  </data>
+  <data name="AboutText" xml:space="preserve">
+    <value>Offline image editing for Windows and Linux.
+
+Keeps the original image in a recovery draft. Save a project to keep editable objects or export a flattened image to share. Projects include the original file and its metadata.
+
+Built with Avalonia, SkiaSharp and Noto fonts.</value>
+  </data>
+  <data name="Action" xml:space="preserve">
+    <value>Action</value>
+  </data>
+  <data name="Actual" xml:space="preserve">
+    <value>Actual pixels</value>
+  </data>
+  <data name="ActualTip" xml:space="preserve">
+    <value>Actual pixels  Ctrl+1</value>
+  </data>
+  <data name="Adjust" xml:space="preserve">
+    <value>Adjust</value>
+  </data>
+  <data name="Alignment" xml:space="preserve">
+    <value>Alignment</value>
+  </data>
+  <data name="AllObjects" xml:space="preserve">
+    <value>Select from all objects…</value>
+  </data>
+  <data name="Angle" xml:space="preserve">
+    <value>Angle</value>
+  </data>
+  <data name="AnotherName" xml:space="preserve">
+    <value>Choose another name</value>
+  </data>
+  <data name="AnotherWriter" xml:space="preserve">
+    <value>Another window is writing this project. Choose a new name.</value>
+  </data>
+  <data name="Any" xml:space="preserve">
+    <value>Images and projects</value>
+  </data>
+  <data name="App" xml:space="preserve">
+    <value>Image Editor</value>
+  </data>
+  <data name="AppPixels" xml:space="preserve">
+    <value>100% application pixels</value>
+  </data>
+  <data name="Apply" xml:space="preserve">
+    <value>Apply</value>
+  </data>
+  <data name="ApplyOrDiscard" xml:space="preserve">
+    <value>Apply the preview or discard it before continuing.</value>
+  </data>
+  <data name="ApplyTip" xml:space="preserve">
+    <value>Apply changes</value>
+  </data>
+  <data name="Arrow" xml:space="preserve">
+    <value>Arrow</value>
+  </data>
+  <data name="Aspect" xml:space="preserve">
+    <value>Aspect ratio</value>
+  </data>
+  <data name="Attention" xml:space="preserve">
+    <value>Recovery needs attention</value>
+  </data>
+  <data name="BackToEdit" xml:space="preserve">
+    <value>Return to edited image</value>
+  </data>
+  <data name="Background" xml:space="preserve">
+    <value>Background for transparency</value>
+  </data>
+  <data name="Backup" xml:space="preserve">
+    <value>Backup restored</value>
+  </data>
+  <data name="Backward" xml:space="preserve">
+    <value>Send backward</value>
+  </data>
+  <data name="Bold" xml:space="preserve">
+    <value>Bold</value>
+  </data>
+  <data name="Box" xml:space="preserve">
+    <value>Text box width</value>
+  </data>
+  <data name="BoxWidth" xml:space="preserve">
+    <value>Box width</value>
+  </data>
+  <data name="Brightness" xml:space="preserve">
+    <value>Brightness</value>
+  </data>
+  <data name="Brush" xml:space="preserve">
+    <value>Width (screen px)</value>
+  </data>
+  <data name="CacheCleared" xml:space="preserve">
+    <value>Preview cache cleared</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="CancelExport" xml:space="preserve">
+    <value>Cancel export</value>
+  </data>
+  <data name="CancelTip" xml:space="preserve">
+    <value>Cancel  Esc</value>
+  </data>
+  <data name="Canceled" xml:space="preserve">
+    <value>Canceled</value>
+  </data>
+  <data name="Canceling" xml:space="preserve">
+    <value>Canceling…</value>
+  </data>
+  <data name="CannotClose" xml:space="preserve">
+    <value>Cannot close</value>
+  </data>
+  <data name="Canvas" xml:space="preserve">
+    <value>Image canvas</value>
+  </data>
+  <data name="Center" xml:space="preserve">
+    <value>Center</value>
+  </data>
+  <data name="CenterX" xml:space="preserve">
+    <value>Center X</value>
+  </data>
+  <data name="CenterY" xml:space="preserve">
+    <value>Center Y</value>
+  </data>
+  <data name="Centered" xml:space="preserve">
+    <value>Add centered shape</value>
+  </data>
+  <data name="ChangesSession" xml:space="preserve">
+    <value>Display changes apply to this session only.</value>
+  </data>
+  <data name="ChooseFile" xml:space="preserve">
+    <value>Choose file</value>
+  </data>
+  <data name="ChooseLocal" xml:space="preserve">
+    <value>Select one local file</value>
+  </data>
+  <data name="ChooseOne" xml:space="preserve">
+    <value>Choose one file</value>
+  </data>
+  <data name="ChooseSize" xml:space="preserve">
+    <value>Choose size</value>
+  </data>
+  <data name="Clear" xml:space="preserve">
+    <value>Clear cache</value>
+  </data>
+  <data name="ClearExplanation" xml:space="preserve">
+    <value>This releases preview memory and removes temporary preview files. Your drafts, projects and original images are kept.</value>
+  </data>
+  <data name="ClearQuestion" xml:space="preserve">
+    <value>Clear preview cache?</value>
+  </data>
+  <data name="Clipboard" xml:space="preserve">
+    <value>Clipboard </value>
+  </data>
+  <data name="ClipboardHint" xml:space="preserve">
+    <value>Copy an image to the clipboard first.</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Close project</value>
+  </data>
+  <data name="CloseTip" xml:space="preserve">
+    <value>Close project  Ctrl+W</value>
+  </data>
+  <data name="Color" xml:space="preserve">
+    <value>Color</value>
+  </data>
+  <data name="ColorHint" xml:space="preserve">
+    <value>Enter six hex digits, such as #FFFFFF.</value>
+  </data>
+  <data name="Compare" xml:space="preserve">
+    <value>Compare</value>
+  </data>
+  <data name="CompareOriginal" xml:space="preserve">
+    <value>Compare original</value>
+  </data>
+  <data name="CompareTip" xml:space="preserve">
+    <value>Show the original image</value>
+  </data>
+  <data name="Contrast" xml:space="preserve">
+    <value>Contrast</value>
+  </data>
+  <data name="Converted" xml:space="preserve">
+    <value>Converted to sRGB for editing. Your original color profile stays in the project.</value>
+  </data>
+  <data name="Cool" xml:space="preserve">
+    <value>Cool</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>Copied {0} px</value>
+  </data>
+  <data name="CopyFlattened" xml:space="preserve">
+    <value>Copy flattened image</value>
+  </data>
+  <data name="CopyImage" xml:space="preserve">
+    <value>Copy image</value>
+  </data>
+  <data name="CopyMemory" xml:space="preserve">
+    <value>The clipboard needs another pixel buffer. Choose a smaller size.</value>
+  </data>
+  <data name="Copying" xml:space="preserve">
+    <value>Copying image…</value>
+  </data>
+  <data name="Correct" xml:space="preserve">
+    <value>Correct the edit or cancel before continuing.</value>
+  </data>
+  <data name="Crop" xml:space="preserve">
+    <value>Crop</value>
+  </data>
+  <data name="CropHeight" xml:space="preserve">
+    <value>Crop height</value>
+  </data>
+  <data name="CropHint" xml:space="preserve">
+    <value>Drag a new crop on the image or use the corner handles. Pixels outside the crop stay editable.</value>
+  </data>
+  <data name="CropInfo" xml:space="preserve">
+    <value>Native crop   {0} px   ·   Aspect ratio locked</value>
+  </data>
+  <data name="CropWidth" xml:space="preserve">
+    <value>Crop width</value>
+  </data>
+  <data name="Dark" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="DarkTheme" xml:space="preserve">
+    <value>Dark theme</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Delete object</value>
+  </data>
+  <data name="DeleteDraft" xml:space="preserve">
+    <value>Delete draft</value>
+  </data>
+  <data name="DeleteExplanation" xml:space="preserve">
+    <value>This removes the local copy and its edit history. Your original, saved projects and exported images will stay in place.</value>
+  </data>
+  <data name="DeleteQuestion" xml:space="preserve">
+    <value>Delete this draft?</value>
+  </data>
+  <data name="DeleteRecovery" xml:space="preserve">
+    <value>Delete recovery draft</value>
+  </data>
+  <data name="Denied" xml:space="preserve">
+    <value>Access denied. Choose a writable local folder or a different name.</value>
+  </data>
+  <data name="Discard" xml:space="preserve">
+    <value>Discard</value>
+  </data>
+  <data name="Dismiss" xml:space="preserve">
+    <value>Dismiss</value>
+  </data>
+  <data name="DisplayInfo" xml:space="preserve">
+    <value>These options only affect the editor interface.</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Done</value>
+  </data>
+  <data name="DraftBackup" xml:space="preserve">
+    <value>   ·   Backup</value>
+  </data>
+  <data name="DraftInfo" xml:space="preserve">
+    <value>When you open an image, a local copy and your applied edits will appear here.</value>
+  </data>
+  <data name="DraftName" xml:space="preserve">
+    <value>Draft name</value>
+  </data>
+  <data name="DraftStats" xml:space="preserve">
+    <value>{0} saved locally   ·   {1} in source images</value>
+  </data>
+  <data name="Drafts" xml:space="preserve">
+    <value>Recovery drafts</value>
+  </data>
+  <data name="Draw" xml:space="preserve">
+    <value>Draw</value>
+  </data>
+  <data name="Drawing" xml:space="preserve">
+    <value>Drawing at {0:0}, {1:0} · Enter to finish</value>
+  </data>
+  <data name="DropPrompt" xml:space="preserve">
+    <value>Drop a photo or screenshot here</value>
+  </data>
+  <data name="EditText" xml:space="preserve">
+    <value>Edit text</value>
+  </data>
+  <data name="Edited" xml:space="preserve">
+    <value>Edited</value>
+  </data>
+  <data name="Ellipse" xml:space="preserve">
+    <value>Ellipse</value>
+  </data>
+  <data name="Encoding" xml:space="preserve">
+    <value>Encoding…</value>
+  </data>
+  <data name="EnterText" xml:space="preserve">
+    <value>Enter text or cancel the edit.</value>
+  </data>
+  <data name="ErrorActiveEdit" xml:space="preserve">
+    <value>Finish the active edit.</value>
+  </data>
+  <data name="ErrorAlias" xml:space="preserve">
+    <value>The destination refers to a protected file. Choose a new filename.</value>
+  </data>
+  <data name="ErrorAliasName" xml:space="preserve">
+    <value>The destination refers to a protected file. Choose a new name.</value>
+  </data>
+  <data name="ErrorAllocation" xml:space="preserve">
+    <value>Image allocation failed. Choose a smaller size.</value>
+  </data>
+  <data name="ErrorAnimation" xml:space="preserve">
+    <value>Animated images are not supported.</value>
+  </data>
+  <data name="ErrorAnimationHint" xml:space="preserve">
+    <value>Animated or multi-image files are not supported. Choose a still image.</value>
+  </data>
+  <data name="ErrorAppeared" xml:space="preserve">
+    <value>Another file appeared here. Choose a new name.</value>
+  </data>
+  <data name="ErrorBitmapHeader" xml:space="preserve">
+    <value>Unsupported bitmap header.</value>
+  </data>
+  <data name="ErrorBusy" xml:space="preserve">
+    <value>That destination is busy. Choose a different file.</value>
+  </data>
+  <data name="ErrorCacheFolder" xml:space="preserve">
+    <value>Cannot verify the cache folder.</value>
+  </data>
+  <data name="ErrorChanged" xml:space="preserve">
+    <value>The retained source has changed.</value>
+  </data>
+  <data name="ErrorCmyk" xml:space="preserve">
+    <value>CMYK JPEG is not supported.</value>
+  </data>
+  <data name="ErrorCompatibility" xml:space="preserve">
+    <value>Use a build with the same renderer and font set as this project.</value>
+  </data>
+  <data name="ErrorComplexity" xml:space="preserve">
+    <value>The project is too complex to save. Shorten the stroke or remove some objects.</value>
+  </data>
+  <data name="ErrorContainer" xml:space="preserve">
+    <value>The image container is damaged or incomplete.</value>
+  </data>
+  <data name="ErrorCrop" xml:space="preserve">
+    <value>Invalid crop coordinates.</value>
+  </data>
+  <data name="ErrorDecode" xml:space="preserve">
+    <value>This file cannot be decoded. </value>
+  </data>
+  <data name="ErrorDecodeData" xml:space="preserve">
+    <value>Image data is incomplete or unsupported (</value>
+  </data>
+  <data name="ErrorDestination" xml:space="preserve">
+    <value>Cannot verify the destination file.</value>
+  </data>
+  <data name="ErrorDimensions" xml:space="preserve">
+    <value>This image exceeds the limit of 32,768 pixels per side or 200 megapixels.</value>
+  </data>
+  <data name="ErrorDirection" xml:space="preserve">
+    <value>Invalid image orientation.</value>
+  </data>
+  <data name="ErrorDraftChanged" xml:space="preserve">
+    <value>The recovery source has changed.</value>
+  </data>
+  <data name="ErrorDraftDirectory" xml:space="preserve">
+    <value>Invalid recovery folder.</value>
+  </data>
+  <data name="ErrorDraftMissing" xml:space="preserve">
+    <value>The recovery source is missing.</value>
+  </data>
+  <data name="ErrorDrive" xml:space="preserve">
+    <value>The drive did not confirm the save. Check the destination before retrying.</value>
+  </data>
+  <data name="ErrorEditSettings" xml:space="preserve">
+    <value>Invalid edit settings.</value>
+  </data>
+  <data name="ErrorEmptyProject" xml:space="preserve">
+    <value>Empty project.</value>
+  </data>
+  <data name="ErrorEncodedFormat" xml:space="preserve">
+    <value>Unexpected encoded format or dimensions.</value>
+  </data>
+  <data name="ErrorEncodedSize" xml:space="preserve">
+    <value>The source must be at most 256 MiB.</value>
+  </data>
+  <data name="ErrorEncoderMemory" xml:space="preserve">
+    <value>The selected encoder needs more memory. Choose a smaller output size.</value>
+  </data>
+  <data name="ErrorEncoding" xml:space="preserve">
+    <value>Encoding failed. Check the format and free disk space.</value>
+  </data>
+  <data name="ErrorEntries" xml:space="preserve">
+    <value>Unexpected project entries.</value>
+  </data>
+  <data name="ErrorExif" xml:space="preserve">
+    <value>Unknown image orientation.</value>
+  </data>
+  <data name="ErrorExisting" xml:space="preserve">
+    <value>This file already exists. Choose another name or confirm replacement.</value>
+  </data>
+  <data name="ErrorFileChanged" xml:space="preserve">
+    <value>The destination has changed. Choose another name.</value>
+  </data>
+  <data name="ErrorFileSize" xml:space="preserve">
+    <value>The file exceeds the allowed size.</value>
+  </data>
+  <data name="ErrorFilename" xml:space="preserve">
+    <value>Choose a regular filename.</value>
+  </data>
+  <data name="ErrorFolder" xml:space="preserve">
+    <value>Cannot verify this folder. Choose an accessible local folder.</value>
+  </data>
+  <data name="ErrorFolderChanged" xml:space="preserve">
+    <value>The destination folder has changed. Choose it again.</value>
+  </data>
+  <data name="ErrorFontSet" xml:space="preserve">
+    <value>This project requires a different version of the bundled fonts.</value>
+  </data>
+  <data name="ErrorFormatExtension" xml:space="preserve">
+    <value>Use the selected format’s file extension.</value>
+  </data>
+  <data name="ErrorFormats" xml:space="preserve">
+    <value>Open a still JPEG, PNG, WebP or BMP image.</value>
+  </data>
+  <data name="ErrorGainMap" xml:space="preserve">
+    <value>Multiple images and HDR gain maps are not supported.</value>
+  </data>
+  <data name="ErrorGeometry" xml:space="preserve">
+    <value>Invalid annotation geometry.</value>
+  </data>
+  <data name="ErrorHardLinks" xml:space="preserve">
+    <value>This file has multiple links. Choose a new name.</value>
+  </data>
+  <data name="ErrorHdr" xml:space="preserve">
+    <value>Unsupported HDR or explicit transfer function.</value>
+  </data>
+  <data name="ErrorHdrPng" xml:space="preserve">
+    <value>HDR PNG is not supported.</value>
+  </data>
+  <data name="ErrorIllegalEntry" xml:space="preserve">
+    <value>Unexpected, duplicate, encrypted or oversized project entry.</value>
+  </data>
+  <data name="ErrorImageMemory" xml:space="preserve">
+    <value>This operation exceeds the image memory budget. Choose a smaller output or a smaller source.</value>
+  </data>
+  <data name="ErrorImported" xml:space="preserve">
+    <value>The destination refers to the imported file. Choose a new name.</value>
+  </data>
+  <data name="ErrorIncompleteOutput" xml:space="preserve">
+    <value>The encoded image is incomplete.</value>
+  </data>
+  <data name="ErrorIncompleteProject" xml:space="preserve">
+    <value>Incomplete or oversized project.</value>
+  </data>
+  <data name="ErrorIncompleteSave" xml:space="preserve">
+    <value>Incomplete project save.</value>
+  </data>
+  <data name="ErrorJpegDepth" xml:space="preserve">
+    <value>Only single-frame 8-bit JPEG images are supported.</value>
+  </data>
+  <data name="ErrorLargeExisting" xml:space="preserve">
+    <value>Choose a new filename instead of replacing this large file.</value>
+  </data>
+  <data name="ErrorLengthMismatch" xml:space="preserve">
+    <value>The destination length differs from the staged file.</value>
+  </data>
+  <data name="ErrorLinkedProfile" xml:space="preserve">
+    <value>Linked bitmap color profiles are not supported.</value>
+  </data>
+  <data name="ErrorLocalCopy" xml:space="preserve">
+    <value>The local copy could not be verified.</value>
+  </data>
+  <data name="ErrorManifestSize" xml:space="preserve">
+    <value>The project manifest exceeds 16 MiB.</value>
+  </data>
+  <data name="ErrorMark" xml:space="preserve">
+    <value>Unsupported annotation size, position or style.</value>
+  </data>
+  <data name="ErrorMarkCount" xml:space="preserve">
+    <value>Too many annotations.</value>
+  </data>
+  <data name="ErrorMetadata" xml:space="preserve">
+    <value>Image metadata exceeds the supported size.</value>
+  </data>
+  <data name="ErrorMissingMark" xml:space="preserve">
+    <value>Missing annotation.</value>
+  </data>
+  <data name="ErrorMissingProject" xml:space="preserve">
+    <value>Missing project data.</value>
+  </data>
+  <data name="ErrorNoSession" xml:space="preserve">
+    <value>No tool session.</value>
+  </data>
+  <data name="ErrorOccupied" xml:space="preserve">
+    <value>This file is occupied. Choose a new name.</value>
+  </data>
+  <data name="ErrorOutputBusy" xml:space="preserve">
+    <value>This destination is in use. Choose a different file.</value>
+  </data>
+  <data name="ErrorOutputChanged" xml:space="preserve">
+    <value>Output dimensions changed.</value>
+  </data>
+  <data name="ErrorOutputOptions" xml:space="preserve">
+    <value>Invalid export options.</value>
+  </data>
+  <data name="ErrorOutputSize" xml:space="preserve">
+    <value>Invalid output size.</value>
+  </data>
+  <data name="ErrorOwnership" xml:space="preserve">
+    <value>Cannot establish file ownership. Choose a new name.</value>
+  </data>
+  <data name="ErrorPackageSize" xml:space="preserve">
+    <value>The project exceeds 300 MiB.</value>
+  </data>
+  <data name="ErrorPngDepth" xml:space="preserve">
+    <value>Only 8-bit or lower PNG images are supported.</value>
+  </data>
+  <data name="ErrorPrivateFolder" xml:space="preserve">
+    <value>Choose a location outside the editor’s private folders.</value>
+  </data>
+  <data name="ErrorProfile" xml:space="preserve">
+    <value>This image has an invalid or unsupported color profile.</value>
+  </data>
+  <data name="ErrorProjectConflict" xml:space="preserve">
+    <value>This file has changed outside Image Editor. Use Save As to keep both versions.</value>
+  </data>
+  <data name="ErrorProjectExtension" xml:space="preserve">
+    <value>Use the .imedproj file extension.</value>
+  </data>
+  <data name="ErrorProjectId" xml:space="preserve">
+    <value>Invalid project identity or revision.</value>
+  </data>
+  <data name="ErrorProjectVerification" xml:space="preserve">
+    <value>Project verification failed.</value>
+  </data>
+  <data name="ErrorProjectVersion" xml:space="preserve">
+    <value>Unsupported project version. Open this file in a compatible Image Editor.</value>
+  </data>
+  <data name="ErrorProportions" xml:space="preserve">
+    <value>Choose a smaller size that preserves the image proportions.</value>
+  </data>
+  <data name="ErrorProtected" xml:space="preserve">
+    <value>The imported file is protected. Choose a new name.</value>
+  </data>
+  <data name="ErrorProviderInterrupted" xml:space="preserve">
+    <value>The provider could not confirm the save. A partial file may remain. Inspect it before retrying.</value>
+  </data>
+  <data name="ErrorProviderMismatch" xml:space="preserve">
+    <value>The destination contents differ from the staged file.</value>
+  </data>
+  <data name="ErrorProviderReplacement" xml:space="preserve">
+    <value>This provider cannot safely replace an existing file. Choose a new name.</value>
+  </data>
+  <data name="ErrorReadPixels" xml:space="preserve">
+    <value>Cannot read rendered pixels.</value>
+  </data>
+  <data name="ErrorRegular" xml:space="preserve">
+    <value>Choose a regular file.</value>
+  </data>
+  <data name="ErrorRegularOutput" xml:space="preserve">
+    <value>Choose a regular destination file.</value>
+  </data>
+  <data name="ErrorReopen" xml:space="preserve">
+    <value>Cannot reopen the encoded image.</value>
+  </data>
+  <data name="ErrorRotation" xml:space="preserve">
+    <value>Invalid rotation.</value>
+  </data>
+  <data name="ErrorSavedFolder" xml:space="preserve">
+    <value>The saved file’s folder is unavailable. Check the destination.</value>
+  </data>
+  <data name="ErrorSchema" xml:space="preserve">
+    <value>Unsupported project version. This build opens schema 1.</value>
+  </data>
+  <data name="ErrorSelectProvider" xml:space="preserve">
+    <value>Choose a file through a storage provider.</value>
+  </data>
+  <data name="ErrorSourceActive" xml:space="preserve">
+    <value>The source and active project are protected. Choose a new filename.</value>
+  </data>
+  <data name="ErrorSourceInfo" xml:space="preserve">
+    <value>Invalid image description.</value>
+  </data>
+  <data name="ErrorSourceMismatch" xml:space="preserve">
+    <value>The project source does not match its description.</value>
+  </data>
+  <data name="ErrorSourceOpen" xml:space="preserve">
+    <value>The retained image cannot be opened.</value>
+  </data>
+  <data name="ErrorSourceSize" xml:space="preserve">
+    <value>Incorrect source size.</value>
+  </data>
+  <data name="ErrorSourceVerification" xml:space="preserve">
+    <value>Source verification failed.</value>
+  </data>
+  <data name="ErrorSymlink" xml:space="preserve">
+    <value>Choose a regular file, not a symbolic link.</value>
+  </data>
+  <data name="ErrorTamper" xml:space="preserve">
+    <value>The retained source changed. Project save stopped.</value>
+  </data>
+  <data name="ErrorTextRender" xml:space="preserve">
+    <value>Text rendering is unavailable.</value>
+  </data>
+  <data name="ErrorTextSize" xml:space="preserve">
+    <value>This text object is too large. Reduce the font size or line count.</value>
+  </data>
+  <data name="ErrorTextSurface" xml:space="preserve">
+    <value>This text surface format is unavailable.</value>
+  </data>
+  <data name="ErrorUntitled" xml:space="preserve">
+    <value>Untitled</value>
+  </data>
+  <data name="ErrorVerify" xml:space="preserve">
+    <value>The saved file could not be verified. Check the destination before retrying.</value>
+  </data>
+  <data name="ErrorWritable" xml:space="preserve">
+    <value>Choose a writable regular file or a new name.</value>
+  </data>
+  <data name="Exists" xml:space="preserve">
+    <value>File already exists</value>
+  </data>
+  <data name="ExistsExplanation" xml:space="preserve">
+    <value> already exists. Choose another name to keep both files.</value>
+  </data>
+  <data name="Export" xml:space="preserve">
+    <value>Export</value>
+  </data>
+  <data name="ExportImage" xml:space="preserve">
+    <value>Export image</value>
+  </data>
+  <data name="ExportTip" xml:space="preserve">
+    <value>Export image  Ctrl+Shift+E</value>
+  </data>
+  <data name="Exported" xml:space="preserve">
+    <value>Exported   </value>
+  </data>
+  <data name="Exporting" xml:space="preserve">
+    <value>Export in progress</value>
+  </data>
+  <data name="Extension" xml:space="preserve">
+    <value>Use the selected file extension.</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Save failed</value>
+  </data>
+  <data name="FailedRecovery" xml:space="preserve">
+    <value>Recovery failed · retry</value>
+  </data>
+  <data name="FileFormat" xml:space="preserve">
+    <value>File format</value>
+  </data>
+  <data name="Filters" xml:space="preserve">
+    <value>Filters</value>
+  </data>
+  <data name="Finish" xml:space="preserve">
+    <value>Finish this edit?</value>
+  </data>
+  <data name="Fit" xml:space="preserve">
+    <value>Fit</value>
+  </data>
+  <data name="FitImage" xml:space="preserve">
+    <value>Fit image</value>
+  </data>
+  <data name="FitTip" xml:space="preserve">
+    <value>Fit image  Ctrl+0</value>
+  </data>
+  <data name="FlipH" xml:space="preserve">
+    <value>Flip horizontal</value>
+  </data>
+  <data name="FlipHorizontal" xml:space="preserve">
+    <value>Flip horizontally</value>
+  </data>
+  <data name="FlipV" xml:space="preserve">
+    <value>Flip vertical</value>
+  </data>
+  <data name="FlipVertical" xml:space="preserve">
+    <value>Flip vertically</value>
+  </data>
+  <data name="Folder" xml:space="preserve">
+    <value>Show in folder</value>
+  </data>
+  <data name="FontSize" xml:space="preserve">
+    <value>Font size</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>Format</value>
+  </data>
+  <data name="Forward" xml:space="preserve">
+    <value>Bring forward</value>
+  </data>
+  <data name="Free" xml:space="preserve">
+    <value>Free</value>
+  </data>
+  <data name="Full" xml:space="preserve">
+    <value>Full image</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>Height</value>
+  </data>
+  <data name="Here" xml:space="preserve">
+    <value>ON THIS DEVICE</value>
+  </data>
+  <data name="Hex" xml:space="preserve">
+    <value>Hex color</value>
+  </data>
+  <data name="HighContrast" xml:space="preserve">
+    <value>High contrast</value>
+  </data>
+  <data name="Image" xml:space="preserve">
+    <value>Image</value>
+  </data>
+  <data name="ImageExported" xml:space="preserve">
+    <value>Image exported</value>
+  </data>
+  <data name="ImageSent" xml:space="preserve">
+    <value>Image sent to provider</value>
+  </data>
+  <data name="Incomplete" xml:space="preserve">
+    <value>This file is incomplete. Choose another image.</value>
+  </data>
+  <data name="Interrupted" xml:space="preserve">
+    <value>The previous save was interrupted or its result is unknown. Inspect the destination before retrying.</value>
+  </data>
+  <data name="Invalid" xml:space="preserve">
+    <value>The project data is invalid or incompatible. The original file was left unchanged.</value>
+  </data>
+  <data name="InvalidColor" xml:space="preserve">
+    <value>Invalid color</value>
+  </data>
+  <data name="Keep" xml:space="preserve">
+    <value>Keep recovery draft</value>
+  </data>
+  <data name="KeyboardHint" xml:space="preserve">
+    <value>Draw with arrows · Shift for 10 px · Enter to finish · Esc to cancel</value>
+  </data>
+  <data name="KeyboardPen" xml:space="preserve">
+    <value>Draw with keyboard</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="Leave" xml:space="preserve">
+    <value>Leave without saving</value>
+  </data>
+  <data name="Left" xml:space="preserve">
+    <value>Left</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="LightTheme" xml:space="preserve">
+    <value>Light theme</value>
+  </data>
+  <data name="Locked" xml:space="preserve">
+    <value>Read only · Save As to edit a copy</value>
+  </data>
+  <data name="LowMemory" xml:space="preserve">
+    <value>There is not enough memory. Try a smaller image or close other applications.</value>
+  </data>
+  <data name="Matte" xml:space="preserve">
+    <value>JPEG background hex color</value>
+  </data>
+  <data name="MenuActual" xml:space="preserve">
+    <value>_Actual pixels</value>
+  </data>
+  <data name="MenuClear" xml:space="preserve">
+    <value>Clear preview cache…</value>
+  </data>
+  <data name="MenuClose" xml:space="preserve">
+    <value>_Close project</value>
+  </data>
+  <data name="MenuCompare" xml:space="preserve">
+    <value>_Compare original</value>
+  </data>
+  <data name="MenuCopy" xml:space="preserve">
+    <value>_Copy flattened image</value>
+  </data>
+  <data name="MenuDelete" xml:space="preserve">
+    <value>_Delete object</value>
+  </data>
+  <data name="MenuEdit" xml:space="preserve">
+    <value>_Edit</value>
+  </data>
+  <data name="MenuExit" xml:space="preserve">
+    <value>E_xit</value>
+  </data>
+  <data name="MenuExport" xml:space="preserve">
+    <value>_Export image…</value>
+  </data>
+  <data name="MenuFile" xml:space="preserve">
+    <value>_File</value>
+  </data>
+  <data name="MenuFit" xml:space="preserve">
+    <value>_Fit to window</value>
+  </data>
+  <data name="MenuHelp" xml:space="preserve">
+    <value>_Help</value>
+  </data>
+  <data name="MenuOpen" xml:space="preserve">
+    <value>_Open…</value>
+  </data>
+  <data name="MenuPaste" xml:space="preserve">
+    <value>_Paste image</value>
+  </data>
+  <data name="MenuProject" xml:space="preserve">
+    <value>Open _project…</value>
+  </data>
+  <data name="MenuRedo" xml:space="preserve">
+    <value>_Redo</value>
+  </data>
+  <data name="MenuReset" xml:space="preserve">
+    <value>Reset _all…</value>
+  </data>
+  <data name="MenuSave" xml:space="preserve">
+    <value>_Save project</value>
+  </data>
+  <data name="MenuSaveAs" xml:space="preserve">
+    <value>Save project _as…</value>
+  </data>
+  <data name="MenuSettings" xml:space="preserve">
+    <value>Display settings…</value>
+  </data>
+  <data name="MenuTools" xml:space="preserve">
+    <value>_Tools</value>
+  </data>
+  <data name="MenuUndo" xml:space="preserve">
+    <value>_Undo</value>
+  </data>
+  <data name="MenuView" xml:space="preserve">
+    <value>_View</value>
+  </data>
+  <data name="Modified" xml:space="preserve">
+    <value>Project modified</value>
+  </data>
+  <data name="Monochrome" xml:space="preserve">
+    <value>Monochrome</value>
+  </data>
+  <data name="NewName" xml:space="preserve">
+    <value>Choose new name</value>
+  </data>
+  <data name="NoClipboard" xml:space="preserve">
+    <value>Clipboard unavailable.</value>
+  </data>
+  <data name="NoDrafts" xml:space="preserve">
+    <value>No drafts yet</value>
+  </data>
+  <data name="NoObjects" xml:space="preserve">
+    <value>Text, drawings and shapes appear here.</value>
+  </data>
+  <data name="NoPicker" xml:space="preserve">
+    <value>This desktop has no file picker. Drop a local image onto the window.</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>None</value>
+  </data>
+  <data name="Objects" xml:space="preserve">
+    <value>Objects</value>
+  </data>
+  <data name="Okay" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="OneAtTime" xml:space="preserve">
+    <value>You can edit one image or project at a time.</value>
+  </data>
+  <data name="Opacity" xml:space="preserve">
+    <value>Opacity</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="OpenAnything" xml:space="preserve">
+    <value>Open image or project</value>
+  </data>
+  <data name="OpenFirst" xml:space="preserve">
+    <value>Open an image first.</value>
+  </data>
+  <data name="OpenImage" xml:space="preserve">
+    <value>Open image</value>
+  </data>
+  <data name="OpenProject" xml:space="preserve">
+    <value>Open project</value>
+  </data>
+  <data name="OpenTip" xml:space="preserve">
+    <value>Open  Ctrl+O</value>
+  </data>
+  <data name="Opening" xml:space="preserve">
+    <value>Opening image…</value>
+  </data>
+  <data name="Original" xml:space="preserve">
+    <value>Original</value>
+  </data>
+  <data name="OriginalsKept" xml:space="preserve">
+    <value>Your original files stay unchanged.</value>
+  </data>
+  <data name="OutHeight" xml:space="preserve">
+    <value>Height  (px)</value>
+  </data>
+  <data name="OutWidth" xml:space="preserve">
+    <value>Width  (px)</value>
+  </data>
+  <data name="Outside" xml:space="preserve">
+    <value>This project is locked or has been changed outside Image Editor. Save a separate copy.</value>
+  </data>
+  <data name="Paste" xml:space="preserve">
+    <value>Paste image</value>
+  </data>
+  <data name="PasteTip" xml:space="preserve">
+    <value>Paste from clipboard  Ctrl+V</value>
+  </data>
+  <data name="Pen" xml:space="preserve">
+    <value>Pen</value>
+  </data>
+  <data name="PenHint" xml:space="preserve">
+    <value>Drag to draw. Each stroke stays editable.</value>
+  </data>
+  <data name="Pictures" xml:space="preserve">
+    <value>Still images</value>
+  </data>
+  <data name="PixelHeight" xml:space="preserve">
+    <value>Height in pixels</value>
+  </data>
+  <data name="PixelWidth" xml:space="preserve">
+    <value>Width in pixels</value>
+  </data>
+  <data name="Png" xml:space="preserve">
+    <value>PNG  ·  lossless</value>
+  </data>
+  <data name="Preparing" xml:space="preserve">
+    <value>Preparing…</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Previous save</value>
+  </data>
+  <data name="ProjectChanged" xml:space="preserve">
+    <value>The project changed while opening. Try again.</value>
+  </data>
+  <data name="ProjectSaved" xml:space="preserve">
+    <value>Project saved</value>
+  </data>
+  <data name="Projects" xml:space="preserve">
+    <value>Image Editor project</value>
+  </data>
+  <data name="ProviderExplanation" xml:space="preserve">
+    <value>Use a new, empty file. The editor will verify a local copy before sending it. An interruption may leave a partial file at the destination.</value>
+  </data>
+  <data name="ProviderQuestion" xml:space="preserve">
+    <value>Save through provider?</value>
+  </data>
+  <data name="ProviderSaved" xml:space="preserve">
+    <value>Project sent · verify it in your provider</value>
+  </data>
+  <data name="ProviderUnverified" xml:space="preserve">
+    <value>
+The provider did not allow verification. Check the file before sharing.</value>
+  </data>
+  <data name="Publishing" xml:space="preserve">
+    <value>Publishing…</value>
+  </data>
+  <data name="Quality" xml:space="preserve">
+    <value>Quality</value>
+  </data>
+  <data name="ReadOnly" xml:space="preserve">
+    <value>  (read only)</value>
+  </data>
+  <data name="RecoveryExplanation" xml:space="preserve">
+    <value>Your latest changes are not on disk. Check available storage and try again.</value>
+  </data>
+  <data name="RecoveryFailed" xml:space="preserve">
+    <value>Recovery failed</value>
+  </data>
+  <data name="Rectangle" xml:space="preserve">
+    <value>Rectangle</value>
+  </data>
+  <data name="Redo" xml:space="preserve">
+    <value>Redo</value>
+  </data>
+  <data name="RedoTip" xml:space="preserve">
+    <value>Redo  Ctrl+Y</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>Refresh drafts</value>
+  </data>
+  <data name="Rename" xml:space="preserve">
+    <value>Rename</value>
+  </data>
+  <data name="RenameDraft" xml:space="preserve">
+    <value>Rename draft</value>
+  </data>
+  <data name="Rendering" xml:space="preserve">
+    <value>Rendering…</value>
+  </data>
+  <data name="Replace" xml:space="preserve">
+    <value>Replace</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Reset </value>
+  </data>
+  <data name="ResetAdjustments" xml:space="preserve">
+    <value>Reset adjustments</value>
+  </data>
+  <data name="ResetAll" xml:space="preserve">
+    <value>Reset all</value>
+  </data>
+  <data name="ResetEdits" xml:space="preserve">
+    <value>Reset all edits</value>
+  </data>
+  <data name="ResetExplanation" xml:space="preserve">
+    <value>This restores the imported image and removes every annotation. You can undo this change.</value>
+  </data>
+  <data name="ResetQuestion" xml:space="preserve">
+    <value>Reset all edits?</value>
+  </data>
+  <data name="Restored" xml:space="preserve">
+    <value>Restored the last valid backup</value>
+  </data>
+  <data name="Restoring" xml:space="preserve">
+    <value>Restoring draft…</value>
+  </data>
+  <data name="Retry" xml:space="preserve">
+    <value>Retry</value>
+  </data>
+  <data name="RetrySave" xml:space="preserve">
+    <value>Save recovery again</value>
+  </data>
+  <data name="Return" xml:space="preserve">
+    <value>Return to editor</value>
+  </data>
+  <data name="Review" xml:space="preserve">
+    <value>Review later</value>
+  </data>
+  <data name="Right" xml:space="preserve">
+    <value>Right</value>
+  </data>
+  <data name="RotateLeft" xml:space="preserve">
+    <value>Rotate left</value>
+  </data>
+  <data name="RotateRight" xml:space="preserve">
+    <value>Rotate right</value>
+  </data>
+  <data name="Saturation" xml:space="preserve">
+    <value>Saturation</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Save project</value>
+  </data>
+  <data name="SaveAs" xml:space="preserve">
+    <value>Save As</value>
+  </data>
+  <data name="SaveAsHint" xml:space="preserve">
+    <value>Use Save As</value>
+  </data>
+  <data name="SaveCopy" xml:space="preserve">
+    <value>Save copy</value>
+  </data>
+  <data name="SaveExplanation" xml:space="preserve">
+    <value>Save a portable project or keep these edits in a local recovery draft.</value>
+  </data>
+  <data name="SaveQuestion" xml:space="preserve">
+    <value>Save your project?</value>
+  </data>
+  <data name="SaveTip" xml:space="preserve">
+    <value>Save editable project  Ctrl+S</value>
+  </data>
+  <data name="Saved" xml:space="preserve">
+    <value>Recovery saved</value>
+  </data>
+  <data name="Saving" xml:space="preserve">
+    <value>Saving project…</value>
+  </data>
+  <data name="SavingRecovery" xml:space="preserve">
+    <value>Saving recovery…</value>
+  </data>
+  <data name="Select" xml:space="preserve">
+    <value>Select</value>
+  </data>
+  <data name="SelectHint" xml:space="preserve">
+    <value>Select an object to edit it. Drag with Space to pan, or use the mouse wheel to zoom.</value>
+  </data>
+  <data name="SelectObject" xml:space="preserve">
+    <value>Select object</value>
+  </data>
+  <data name="Selected" xml:space="preserve">
+    <value>Selected</value>
+  </data>
+  <data name="Sent" xml:space="preserve">
+    <value>Sent · verify in your provider   </value>
+  </data>
+  <data name="Sepia" xml:space="preserve">
+    <value>Sepia</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Display settings</value>
+  </data>
+  <data name="ShapeHint" xml:space="preserve">
+    <value>Drag on the image to place a shape.</value>
+  </data>
+  <data name="Shapes" xml:space="preserve">
+    <value>Shapes</value>
+  </data>
+  <data name="Shortcuts" xml:space="preserve">
+    <value>Keyboard shortcuts</value>
+  </data>
+  <data name="ShortcutsText" xml:space="preserve">
+    <value>Ctrl+,    Display settings and file paths
+Ctrl+O    Open image or project
+Ctrl+S    Save project
+Ctrl+Shift+S    Save as
+Ctrl+Shift+E    Export
+Ctrl+Shift+C    Copy flattened image
+Ctrl+V    Paste
+Ctrl+Z / Ctrl+Y    Undo / redo
+Ctrl+0 / Ctrl+1    Fit / 100%
+Ctrl+W    Close project
+
+Space + drag or middle mouse    Pan
+Wheel    Zoom at pointer
+Arrows    Move object (Shift for 10 px)
+Delete    Remove object
+Enter / Esc    Apply / cancel</value>
+  </data>
+  <data name="Soft" xml:space="preserve">
+    <value>Soft</value>
+  </data>
+  <data name="Solid" xml:space="preserve">
+    <value>Solid fill</value>
+  </data>
+  <data name="Start" xml:space="preserve">
+    <value>Start editing</value>
+  </data>
+  <data name="Stay" xml:space="preserve">
+    <value>Stay</value>
+  </data>
+  <data name="Strength" xml:space="preserve">
+    <value>Strength</value>
+  </data>
+  <data name="Stroke" xml:space="preserve">
+    <value>Stroke width</value>
+  </data>
+  <data name="StrokeAdded" xml:space="preserve">
+    <value>Stroke added</value>
+  </data>
+  <data name="StrokeLimit" xml:space="preserve">
+    <value>Stroke limit reached. Press Enter to finish.</value>
+  </data>
+  <data name="Succeeded" xml:space="preserve">
+    <value>Saved</value>
+  </data>
+  <data name="SwitchAppearance" xml:space="preserve">
+    <value>Switch appearance</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>System</value>
+  </data>
+  <data name="SystemTheme" xml:space="preserve">
+    <value>System theme</value>
+  </data>
+  <data name="Text" xml:space="preserve">
+    <value>Text</value>
+  </data>
+  <data name="TextAlign" xml:space="preserve">
+    <value>Text alignment</value>
+  </data>
+  <data name="TextContent" xml:space="preserve">
+    <value>Text content</value>
+  </data>
+  <data name="TextLimit" xml:space="preserve">
+    <value>Reduce the text size or line count.</value>
+  </data>
+  <data name="TextSize" xml:space="preserve">
+    <value>Interface text size</value>
+  </data>
+  <data name="Theme" xml:space="preserve">
+    <value>Theme</value>
+  </data>
+  <data name="Tint" xml:space="preserve">
+    <value>Tint</value>
+  </data>
+  <data name="TooLarge" xml:space="preserve">
+    <value>Image is too large</value>
+  </data>
+  <data name="TooLong" xml:space="preserve">
+    <value>Stroke too long. Draw shorter strokes.</value>
+  </data>
+  <data name="Top" xml:space="preserve">
+    <value>Top</value>
+  </data>
+  <data name="Unavailable" xml:space="preserve">
+    <value>Saving is unavailable on this desktop.</value>
+  </data>
+  <data name="Undo" xml:space="preserve">
+    <value>Undo</value>
+  </data>
+  <data name="UndoStroke" xml:space="preserve">
+    <value>Undo stroke</value>
+  </data>
+  <data name="UndoTip" xml:space="preserve">
+    <value>Undo  Ctrl+Z</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Outcome unknown</value>
+  </data>
+  <data name="Unusable" xml:space="preserve">
+    <value>Unavailable draft • open for details</value>
+  </data>
+  <data name="UseFull" xml:space="preserve">
+    <value>Use full crop size</value>
+  </data>
+  <data name="Verified" xml:space="preserve">
+    <value>Saved and verified.</value>
+  </data>
+  <data name="Wait" xml:space="preserve">
+    <value>Wait</value>
+  </data>
+  <data name="WaitExplanation" xml:space="preserve">
+    <value>Choose whether to finish the export before closing.</value>
+  </data>
+  <data name="Warm" xml:space="preserve">
+    <value>Warm</value>
+  </data>
+  <data name="Warmth" xml:space="preserve">
+    <value>Warmth</value>
+  </data>
+  <data name="WebpLossless" xml:space="preserve">
+    <value>WebP  ·  lossless</value>
+  </data>
+  <data name="WebpLossy" xml:space="preserve">
+    <value>WebP  ·  lossy</value>
+  </data>
+  <data name="Width" xml:space="preserve">
+    <value>Width</value>
+  </data>
+  <data name="YourText" xml:space="preserve">
+    <value>Your text</value>
+  </data>
+  <data name="ZoomIn" xml:space="preserve">
+    <value>Zoom in</value>
+  </data>
+  <data name="ZoomOut" xml:space="preserve">
+    <value>Zoom out</value>
+  </data>
+  <data name="NoSize" xml:space="preserve">
+    <value>This source cannot be rendered within the available memory. Close other applications or open a smaller original. Your project is unchanged.</value>
+  </data>
+  <data name="TrySize" xml:space="preserve">
+    <value>There is not enough memory for {0} pixels. Review {1} pixels or choose a different size. Nothing has been saved.</value>
+  </data>
+  <data name="GlyphProblem" xml:space="preserve">
+    <value>Some characters are missing from the bundled fonts. Use characters supported by Noto Sans or Noto Sans Arabic.</value>
+  </data>
+  <data name="DirectPaths" xml:space="preserve">
+    <value>Enter file paths directly</value>
+  </data>
+  <data name="FilePath" xml:space="preserve">
+    <value>File path</value>
+  </data>
+  <data name="EnterPath" xml:space="preserve">
+    <value>Type or paste the full path to a local file.</value>
+  </data>
+  <data name="OutputPath" xml:space="preserve">
+    <value>Enter a full path. If you leave out the extension, the editor adds {0}.</value>
+  </data>
+  <data name="UsePath" xml:space="preserve">
+    <value>Use path</value>
+  </data>
+  <data name="BrowsePath" xml:space="preserve">
+    <value>Browse…</value>
+  </data>
+  <data name="PathRequired" xml:space="preserve">
+    <value>Enter a full local path including the file name.</value>
+  </data>
+  <data name="PathMissing" xml:space="preserve">
+    <value>The file could not be found. Check the path and try again.</value>
+  </data>
+</root>

@@ -1,0 +1,1285 @@
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="About" xml:space="preserve">
+    <value>حول محرر الصور</value>
+  </data>
+  <data name="AboutText" xml:space="preserve">
+    <value>تحرير الصور دون اتصال على Windows وLinux.
+
+يحتفظ المحرر بالصورة الأصلية في مسودة استرداد. احفظ مشروعًا لتحرير عناصره لاحقًا أو صدّر صورة مدمجة لمشاركتها. يتضمن المشروع الملف الأصلي وبياناته الوصفية.
+
+باستخدام Avalonia وSkiaSharp وخطوط Noto.</value>
+  </data>
+  <data name="Action" xml:space="preserve">
+    <value>إجراء</value>
+  </data>
+  <data name="Actual" xml:space="preserve">
+    <value>وحدات البكسل الفعلية</value>
+  </data>
+  <data name="ActualTip" xml:space="preserve">
+    <value>وحدات البكسل الفعلية  Ctrl+1</value>
+  </data>
+  <data name="Adjust" xml:space="preserve">
+    <value>ضبط</value>
+  </data>
+  <data name="Alignment" xml:space="preserve">
+    <value>المحاذاة</value>
+  </data>
+  <data name="AllObjects" xml:space="preserve">
+    <value>اختيار من كل العناصر…</value>
+  </data>
+  <data name="Angle" xml:space="preserve">
+    <value>الزاوية</value>
+  </data>
+  <data name="AnotherName" xml:space="preserve">
+    <value>اختيار اسم آخر</value>
+  </data>
+  <data name="AnotherWriter" xml:space="preserve">
+    <value>نافذة أخرى تعدّل هذا المشروع. اختر اسمًا جديدًا.</value>
+  </data>
+  <data name="Any" xml:space="preserve">
+    <value>الصور والمشاريع</value>
+  </data>
+  <data name="App" xml:space="preserve">
+    <value>محرر الصور</value>
+  </data>
+  <data name="AppPixels" xml:space="preserve">
+    <value>بكسل التطبيق بنسبة 100٪</value>
+  </data>
+  <data name="Apply" xml:space="preserve">
+    <value>تطبيق</value>
+  </data>
+  <data name="ApplyOrDiscard" xml:space="preserve">
+    <value>طبّق المعاينة أو تجاهلها قبل المتابعة.</value>
+  </data>
+  <data name="ApplyTip" xml:space="preserve">
+    <value>تطبيق التغييرات</value>
+  </data>
+  <data name="Arrow" xml:space="preserve">
+    <value>سهم</value>
+  </data>
+  <data name="Aspect" xml:space="preserve">
+    <value>نسبة الأبعاد</value>
+  </data>
+  <data name="Attention" xml:space="preserve">
+    <value>الاسترداد يحتاج إلى مراجعة</value>
+  </data>
+  <data name="BackToEdit" xml:space="preserve">
+    <value>العودة إلى الصورة المعدلة</value>
+  </data>
+  <data name="Background" xml:space="preserve">
+    <value>خلفية المناطق الشفافة</value>
+  </data>
+  <data name="Backup" xml:space="preserve">
+    <value>استُعيدت النسخة الاحتياطية</value>
+  </data>
+  <data name="Backward" xml:space="preserve">
+    <value>نقل للخلف</value>
+  </data>
+  <data name="Bold" xml:space="preserve">
+    <value>عريض</value>
+  </data>
+  <data name="Box" xml:space="preserve">
+    <value>عرض مربع النص</value>
+  </data>
+  <data name="BoxWidth" xml:space="preserve">
+    <value>عرض المربع</value>
+  </data>
+  <data name="Brightness" xml:space="preserve">
+    <value>السطوع</value>
+  </data>
+  <data name="Brush" xml:space="preserve">
+    <value>العرض ببكسل الشاشة</value>
+  </data>
+  <data name="CacheCleared" xml:space="preserve">
+    <value>مُسحت ذاكرة المعاينة</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>إلغاء</value>
+  </data>
+  <data name="CancelExport" xml:space="preserve">
+    <value>إلغاء التصدير</value>
+  </data>
+  <data name="CancelTip" xml:space="preserve">
+    <value>إلغاء  Esc</value>
+  </data>
+  <data name="Canceled" xml:space="preserve">
+    <value>أُلغي</value>
+  </data>
+  <data name="Canceling" xml:space="preserve">
+    <value>جارٍ الإلغاء…</value>
+  </data>
+  <data name="CannotClose" xml:space="preserve">
+    <value>تعذّر الإغلاق</value>
+  </data>
+  <data name="Canvas" xml:space="preserve">
+    <value>مساحة الصورة</value>
+  </data>
+  <data name="Center" xml:space="preserve">
+    <value>وسط</value>
+  </data>
+  <data name="CenterX" xml:space="preserve">
+    <value>المركز الأفقي</value>
+  </data>
+  <data name="CenterY" xml:space="preserve">
+    <value>المركز العمودي</value>
+  </data>
+  <data name="Centered" xml:space="preserve">
+    <value>إضافة شكل في الوسط</value>
+  </data>
+  <data name="ChangesSession" xml:space="preserve">
+    <value>تغييرات العرض سارية لهذه الجلسة فقط.</value>
+  </data>
+  <data name="ChooseFile" xml:space="preserve">
+    <value>اختيار الملف</value>
+  </data>
+  <data name="ChooseLocal" xml:space="preserve">
+    <value>حدّد ملفًا محليًا واحدًا</value>
+  </data>
+  <data name="ChooseOne" xml:space="preserve">
+    <value>اختر ملفًا واحدًا</value>
+  </data>
+  <data name="ChooseSize" xml:space="preserve">
+    <value>اختيار الحجم</value>
+  </data>
+  <data name="Clear" xml:space="preserve">
+    <value>مسح الذاكرة</value>
+  </data>
+  <data name="ClearExplanation" xml:space="preserve">
+    <value>سيُحرّر هذا ذاكرة المعاينة ويحذف ملفات المعاينة المؤقتة. ستبقى المسودات والمشاريع والصور الأصلية.</value>
+  </data>
+  <data name="ClearQuestion" xml:space="preserve">
+    <value>مسح ذاكرة المعاينة؟</value>
+  </data>
+  <data name="Clipboard" xml:space="preserve">
+    <value>الحافظة </value>
+  </data>
+  <data name="ClipboardHint" xml:space="preserve">
+    <value>انسخ صورة إلى الحافظة أولاً.</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>إغلاق المشروع</value>
+  </data>
+  <data name="CloseTip" xml:space="preserve">
+    <value>إغلاق المشروع  Ctrl+W</value>
+  </data>
+  <data name="Color" xml:space="preserve">
+    <value>اللون</value>
+  </data>
+  <data name="ColorHint" xml:space="preserve">
+    <value>أدخل ست خانات ست عشرية مثل #FFFFFF.</value>
+  </data>
+  <data name="Compare" xml:space="preserve">
+    <value>مقارنة</value>
+  </data>
+  <data name="CompareOriginal" xml:space="preserve">
+    <value>مقارنة بالأصل</value>
+  </data>
+  <data name="CompareTip" xml:space="preserve">
+    <value>إظهار الصورة الأصلية</value>
+  </data>
+  <data name="Contrast" xml:space="preserve">
+    <value>التباين</value>
+  </data>
+  <data name="Converted" xml:space="preserve">
+    <value>حُوّلت الألوان إلى sRGB للتحرير. يبقى ملف الألوان الأصلي داخل المشروع.</value>
+  </data>
+  <data name="Cool" xml:space="preserve">
+    <value>بارد</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>نُسخت الصورة بأبعاد {0} بكسل</value>
+  </data>
+  <data name="CopyFlattened" xml:space="preserve">
+    <value>نسخ الصورة المدمجة</value>
+  </data>
+  <data name="CopyImage" xml:space="preserve">
+    <value>نسخ الصورة</value>
+  </data>
+  <data name="CopyMemory" xml:space="preserve">
+    <value>تحتاج الحافظة إلى ذاكرة إضافية. اختر حجمًا أصغر.</value>
+  </data>
+  <data name="Copying" xml:space="preserve">
+    <value>جارٍ نسخ الصورة…</value>
+  </data>
+  <data name="Correct" xml:space="preserve">
+    <value>صحّح التعديل أو ألغِه قبل المتابعة.</value>
+  </data>
+  <data name="Crop" xml:space="preserve">
+    <value>قص</value>
+  </data>
+  <data name="CropHeight" xml:space="preserve">
+    <value>ارتفاع القص</value>
+  </data>
+  <data name="CropHint" xml:space="preserve">
+    <value>اسحب فوق الصورة للقص أو استخدم مقابض الزوايا. يمكنك تعديل الأجزاء الخارجة عن القص لاحقًا.</value>
+  </data>
+  <data name="CropInfo" xml:space="preserve">
+    <value>أبعاد القص   {0} بكسل   ·   نسبة الأبعاد ثابتة</value>
+  </data>
+  <data name="CropWidth" xml:space="preserve">
+    <value>عرض القص</value>
+  </data>
+  <data name="Dark" xml:space="preserve">
+    <value>داكن</value>
+  </data>
+  <data name="DarkTheme" xml:space="preserve">
+    <value>المظهر الداكن</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>حذف العنصر</value>
+  </data>
+  <data name="DeleteDraft" xml:space="preserve">
+    <value>حذف المسودة</value>
+  </data>
+  <data name="DeleteExplanation" xml:space="preserve">
+    <value>سيُحذف سجل التعديلات والنسخة المحلية. ستبقى الصورة الأصلية والمشاريع المحفوظة والصور المصدّرة.</value>
+  </data>
+  <data name="DeleteQuestion" xml:space="preserve">
+    <value>حذف هذه المسودة؟</value>
+  </data>
+  <data name="DeleteRecovery" xml:space="preserve">
+    <value>حذف مسودة الاسترداد</value>
+  </data>
+  <data name="Denied" xml:space="preserve">
+    <value>تعذّر الوصول. اختر مجلدًا محليًا قابلًا للكتابة أو اسمًا آخر.</value>
+  </data>
+  <data name="Discard" xml:space="preserve">
+    <value>تجاهل</value>
+  </data>
+  <data name="Dismiss" xml:space="preserve">
+    <value>إغلاق</value>
+  </data>
+  <data name="DisplayInfo" xml:space="preserve">
+    <value>تؤثر هذه الخيارات في واجهة المحرر فقط.</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>تم</value>
+  </data>
+  <data name="DraftBackup" xml:space="preserve">
+    <value>   ·   احتياطي</value>
+  </data>
+  <data name="DraftInfo" xml:space="preserve">
+    <value>عند فتح صورة، تظهر هنا نسخة محلية منها مع التعديلات التي تطبّقها.</value>
+  </data>
+  <data name="DraftName" xml:space="preserve">
+    <value>اسم المسودة</value>
+  </data>
+  <data name="DraftStats" xml:space="preserve">
+    <value>محفوظ محليًا {0}   ·   حجم الصور {1}</value>
+  </data>
+  <data name="Drafts" xml:space="preserve">
+    <value>مسودات الاسترداد</value>
+  </data>
+  <data name="Draw" xml:space="preserve">
+    <value>رسم</value>
+  </data>
+  <data name="Drawing" xml:space="preserve">
+    <value>الرسم عند {0:0}، {1:0} · Enter للإنهاء</value>
+  </data>
+  <data name="DropPrompt" xml:space="preserve">
+    <value>أفلت صورة أو لقطة شاشة هنا</value>
+  </data>
+  <data name="EditText" xml:space="preserve">
+    <value>تحرير النص</value>
+  </data>
+  <data name="Edited" xml:space="preserve">
+    <value>بعد التحرير</value>
+  </data>
+  <data name="Ellipse" xml:space="preserve">
+    <value>شكل بيضاوي</value>
+  </data>
+  <data name="Encoding" xml:space="preserve">
+    <value>جارٍ ترميز الصورة…</value>
+  </data>
+  <data name="EnterText" xml:space="preserve">
+    <value>أدخل نصًا أو ألغِ التعديل.</value>
+  </data>
+  <data name="ErrorActiveEdit" xml:space="preserve">
+    <value>أنه التعديل الحالي.</value>
+  </data>
+  <data name="ErrorAlias" xml:space="preserve">
+    <value>تشير الوجهة إلى ملف محمي. اختر اسم ملف جديدًا.</value>
+  </data>
+  <data name="ErrorAliasName" xml:space="preserve">
+    <value>تشير الوجهة إلى ملف محمي. اختر اسمًا جديدًا.</value>
+  </data>
+  <data name="ErrorAllocation" xml:space="preserve">
+    <value>تعذّر حجز ذاكرة للصورة. اختر حجمًا أصغر.</value>
+  </data>
+  <data name="ErrorAnimation" xml:space="preserve">
+    <value>الصور المتحركة غير مدعومة.</value>
+  </data>
+  <data name="ErrorAnimationHint" xml:space="preserve">
+    <value>الملفات المتحركة ومتعددة الصور غير مدعومة. اختر صورة ثابتة.</value>
+  </data>
+  <data name="ErrorAppeared" xml:space="preserve">
+    <value>ظهر ملف آخر في هذا الموقع. اختر اسمًا جديدًا.</value>
+  </data>
+  <data name="ErrorBitmapHeader" xml:space="preserve">
+    <value>ترويسة الصورة النقطية غير مدعومة.</value>
+  </data>
+  <data name="ErrorBusy" xml:space="preserve">
+    <value>الوجهة مشغولة. اختر ملفًا آخر.</value>
+  </data>
+  <data name="ErrorCacheFolder" xml:space="preserve">
+    <value>تعذّر التحقق من مجلد الذاكرة المؤقتة.</value>
+  </data>
+  <data name="ErrorChanged" xml:space="preserve">
+    <value>تغيّر المصدر المحفوظ.</value>
+  </data>
+  <data name="ErrorCmyk" xml:space="preserve">
+    <value>صور JPEG بنظام CMYK غير مدعومة.</value>
+  </data>
+  <data name="ErrorCompatibility" xml:space="preserve">
+    <value>استخدم إصدارًا بنفس محرك العرض ومجموعة خطوط المشروع.</value>
+  </data>
+  <data name="ErrorComplexity" xml:space="preserve">
+    <value>المشروع معقّد جدًا للحفظ. قصّر الخط أو احذف بعض العناصر.</value>
+  </data>
+  <data name="ErrorContainer" xml:space="preserve">
+    <value>ملف الصورة تالف أو غير مكتمل.</value>
+  </data>
+  <data name="ErrorCrop" xml:space="preserve">
+    <value>إحداثيات القص غير صالحة.</value>
+  </data>
+  <data name="ErrorDecode" xml:space="preserve">
+    <value>تعذّر فك ترميز هذا الملف. </value>
+  </data>
+  <data name="ErrorDecodeData" xml:space="preserve">
+    <value>بيانات الصورة غير مكتملة أو غير مدعومة (</value>
+  </data>
+  <data name="ErrorDestination" xml:space="preserve">
+    <value>تعذّر التحقق من ملف الوجهة.</value>
+  </data>
+  <data name="ErrorDimensions" xml:space="preserve">
+    <value>تتجاوز الصورة حد 32768 بكسل لكل جانب أو 200 ميغابكسل.</value>
+  </data>
+  <data name="ErrorDirection" xml:space="preserve">
+    <value>اتجاه الصورة غير صالح.</value>
+  </data>
+  <data name="ErrorDraftChanged" xml:space="preserve">
+    <value>تغيّر مصدر المسودة.</value>
+  </data>
+  <data name="ErrorDraftDirectory" xml:space="preserve">
+    <value>مجلد الاسترداد غير صالح.</value>
+  </data>
+  <data name="ErrorDraftMissing" xml:space="preserve">
+    <value>مصدر المسودة مفقود.</value>
+  </data>
+  <data name="ErrorDrive" xml:space="preserve">
+    <value>لم يؤكد القرص الحفظ. تحقق من الوجهة قبل إعادة المحاولة.</value>
+  </data>
+  <data name="ErrorEditSettings" xml:space="preserve">
+    <value>إعدادات التحرير غير صالحة.</value>
+  </data>
+  <data name="ErrorEmptyProject" xml:space="preserve">
+    <value>المشروع فارغ.</value>
+  </data>
+  <data name="ErrorEncodedFormat" xml:space="preserve">
+    <value>صيغة الصورة الناتجة أو أبعادها غير متوقعة.</value>
+  </data>
+  <data name="ErrorEncodedSize" xml:space="preserve">
+    <value>يجب ألّا يتجاوز حجم المصدر 256 ميبيبايت.</value>
+  </data>
+  <data name="ErrorEncoderMemory" xml:space="preserve">
+    <value>يحتاج المرمّز المحدد إلى ذاكرة أكبر. اختر حجمًا أصغر.</value>
+  </data>
+  <data name="ErrorEncoding" xml:space="preserve">
+    <value>تعذّر الترميز. تحقق من الصيغة ومساحة القرص المتاحة.</value>
+  </data>
+  <data name="ErrorEntries" xml:space="preserve">
+    <value>يتضمن المشروع ملفات غير متوقعة.</value>
+  </data>
+  <data name="ErrorExif" xml:space="preserve">
+    <value>اتجاه الصورة غير معروف.</value>
+  </data>
+  <data name="ErrorExisting" xml:space="preserve">
+    <value>الملف موجود بالفعل. اختر اسمًا آخر أو أكّد الاستبدال.</value>
+  </data>
+  <data name="ErrorFileChanged" xml:space="preserve">
+    <value>تغيّرت الوجهة. اختر اسمًا آخر.</value>
+  </data>
+  <data name="ErrorFileSize" xml:space="preserve">
+    <value>يتجاوز الملف الحجم المسموح به.</value>
+  </data>
+  <data name="ErrorFilename" xml:space="preserve">
+    <value>اختر اسم ملف عاديًا.</value>
+  </data>
+  <data name="ErrorFolder" xml:space="preserve">
+    <value>تعذّر التحقق من المجلد. اختر مجلدًا محليًا متاحًا.</value>
+  </data>
+  <data name="ErrorFolderChanged" xml:space="preserve">
+    <value>تغيّر مجلد الوجهة. اختره مجددًا.</value>
+  </data>
+  <data name="ErrorFontSet" xml:space="preserve">
+    <value>يتطلب المشروع إصدارًا آخر من الخطوط المرفقة.</value>
+  </data>
+  <data name="ErrorFormatExtension" xml:space="preserve">
+    <value>استخدم الامتداد الخاص بالصيغة المحددة.</value>
+  </data>
+  <data name="ErrorFormats" xml:space="preserve">
+    <value>افتح صورة ثابتة بصيغة JPEG أو PNG أو WebP أو BMP.</value>
+  </data>
+  <data name="ErrorGainMap" xml:space="preserve">
+    <value>الملفات متعددة الصور وخرائط السطوع بنطاق ديناميكي عالٍ غير مدعومة.</value>
+  </data>
+  <data name="ErrorGeometry" xml:space="preserve">
+    <value>أبعاد العنصر غير صالحة.</value>
+  </data>
+  <data name="ErrorHardLinks" xml:space="preserve">
+    <value>للملف عدة روابط. اختر اسمًا جديدًا.</value>
+  </data>
+  <data name="ErrorHdr" xml:space="preserve">
+    <value>صيغة النطاق الديناميكي العالي أو دالة النقل غير مدعومة.</value>
+  </data>
+  <data name="ErrorHdrPng" xml:space="preserve">
+    <value>صور PNG بنطاق ديناميكي عالٍ غير مدعومة.</value>
+  </data>
+  <data name="ErrorIllegalEntry" xml:space="preserve">
+    <value>أحد ملفات المشروع غير متوقع أو مكرر أو مشفّر أو كبير جدًا.</value>
+  </data>
+  <data name="ErrorImageMemory" xml:space="preserve">
+    <value>تتجاوز هذه العملية الذاكرة المتاحة للصور. اختر حجمًا أصغر أو صورة أصغر.</value>
+  </data>
+  <data name="ErrorImported" xml:space="preserve">
+    <value>تشير الوجهة إلى الملف المستورد. اختر اسمًا جديدًا.</value>
+  </data>
+  <data name="ErrorIncompleteOutput" xml:space="preserve">
+    <value>الصورة الناتجة غير مكتملة.</value>
+  </data>
+  <data name="ErrorIncompleteProject" xml:space="preserve">
+    <value>المشروع غير مكتمل أو حجمه كبير جدًا.</value>
+  </data>
+  <data name="ErrorIncompleteSave" xml:space="preserve">
+    <value>لم يكتمل حفظ المشروع.</value>
+  </data>
+  <data name="ErrorJpegDepth" xml:space="preserve">
+    <value>يُدعم JPEG بعمق 8 بت وإطار واحد فقط.</value>
+  </data>
+  <data name="ErrorLargeExisting" xml:space="preserve">
+    <value>اختر اسمًا جديدًا لتجنب استبدال هذا الملف الكبير.</value>
+  </data>
+  <data name="ErrorLengthMismatch" xml:space="preserve">
+    <value>حجم ملف الوجهة مختلف عن النسخة المحلية.</value>
+  </data>
+  <data name="ErrorLinkedProfile" xml:space="preserve">
+    <value>ملفات الألوان المرتبطة بصور BMP غير مدعومة.</value>
+  </data>
+  <data name="ErrorLocalCopy" xml:space="preserve">
+    <value>تعذّر التحقق من النسخة المحلية.</value>
+  </data>
+  <data name="ErrorManifestSize" xml:space="preserve">
+    <value>يتجاوز حجم بيانات المشروع 16 ميبيبايت.</value>
+  </data>
+  <data name="ErrorMark" xml:space="preserve">
+    <value>حجم العنصر أو موضعه أو نمطه غير مدعوم.</value>
+  </data>
+  <data name="ErrorMarkCount" xml:space="preserve">
+    <value>عدد العناصر كبير جدًا.</value>
+  </data>
+  <data name="ErrorMetadata" xml:space="preserve">
+    <value>حجم البيانات الوصفية للصورة يتجاوز الحد المدعوم.</value>
+  </data>
+  <data name="ErrorMissingMark" xml:space="preserve">
+    <value>هناك عنصر مفقود.</value>
+  </data>
+  <data name="ErrorMissingProject" xml:space="preserve">
+    <value>بيانات المشروع مفقودة.</value>
+  </data>
+  <data name="ErrorNoSession" xml:space="preserve">
+    <value>لا توجد أداة نشطة.</value>
+  </data>
+  <data name="ErrorOccupied" xml:space="preserve">
+    <value>الملف مشغول. اختر اسمًا جديدًا.</value>
+  </data>
+  <data name="ErrorOutputBusy" xml:space="preserve">
+    <value>الوجهة قيد الاستخدام. اختر ملفًا آخر.</value>
+  </data>
+  <data name="ErrorOutputChanged" xml:space="preserve">
+    <value>تغيّرت أبعاد الصورة الناتجة.</value>
+  </data>
+  <data name="ErrorOutputOptions" xml:space="preserve">
+    <value>خيارات التصدير غير صالحة.</value>
+  </data>
+  <data name="ErrorOutputSize" xml:space="preserve">
+    <value>حجم الصورة الناتجة غير صالح.</value>
+  </data>
+  <data name="ErrorOwnership" xml:space="preserve">
+    <value>تعذّر التحقق من هوية الملف. اختر اسمًا جديدًا.</value>
+  </data>
+  <data name="ErrorPackageSize" xml:space="preserve">
+    <value>يتجاوز حجم المشروع 300 ميبيبايت.</value>
+  </data>
+  <data name="ErrorPngDepth" xml:space="preserve">
+    <value>الحد الأقصى لعمق ألوان PNG هو 8 بت لكل قناة.</value>
+  </data>
+  <data name="ErrorPrivateFolder" xml:space="preserve">
+    <value>اختر موقعًا خارج مجلدات المحرر الخاصة.</value>
+  </data>
+  <data name="ErrorProfile" xml:space="preserve">
+    <value>ملف الألوان تالف أو غير مدعوم.</value>
+  </data>
+  <data name="ErrorProjectConflict" xml:space="preserve">
+    <value>تغيّر الملف خارج المحرر. استخدم حفظ باسم للاحتفاظ بالنسختين.</value>
+  </data>
+  <data name="ErrorProjectExtension" xml:space="preserve">
+    <value>استخدم امتداد ‎.imedproj للمشروع.</value>
+  </data>
+  <data name="ErrorProjectId" xml:space="preserve">
+    <value>معرّف المشروع أو رقم مراجعته غير صالح.</value>
+  </data>
+  <data name="ErrorProjectVerification" xml:space="preserve">
+    <value>تعذّر التحقق من المشروع.</value>
+  </data>
+  <data name="ErrorProjectVersion" xml:space="preserve">
+    <value>إصدار المشروع غير مدعوم. افتحه بإصدار متوافق من المحرر.</value>
+  </data>
+  <data name="ErrorProportions" xml:space="preserve">
+    <value>اختر حجمًا أصغر يحافظ على نسبة أبعاد الصورة.</value>
+  </data>
+  <data name="ErrorProtected" xml:space="preserve">
+    <value>الملف المستورد محمي. اختر اسمًا جديدًا.</value>
+  </data>
+  <data name="ErrorProviderInterrupted" xml:space="preserve">
+    <value>تعذّر تأكيد الحفظ. قد يبقى ملف غير مكتمل. تحقق منه قبل المحاولة مجددًا.</value>
+  </data>
+  <data name="ErrorProviderMismatch" xml:space="preserve">
+    <value>محتوى الوجهة مختلف عن النسخة المحلية.</value>
+  </data>
+  <data name="ErrorProviderReplacement" xml:space="preserve">
+    <value>يتعذّر استبدال الملف بأمان عبر هذا الموفّر. اختر اسمًا جديدًا.</value>
+  </data>
+  <data name="ErrorReadPixels" xml:space="preserve">
+    <value>تعذّرت قراءة بكسلات الصورة.</value>
+  </data>
+  <data name="ErrorRegular" xml:space="preserve">
+    <value>اختر ملفًا عاديًا.</value>
+  </data>
+  <data name="ErrorRegularOutput" xml:space="preserve">
+    <value>اختر ملفًا عاديًا للحفظ.</value>
+  </data>
+  <data name="ErrorReopen" xml:space="preserve">
+    <value>تعذّرت إعادة فتح الصورة المرمزة.</value>
+  </data>
+  <data name="ErrorRotation" xml:space="preserve">
+    <value>التدوير غير صالح.</value>
+  </data>
+  <data name="ErrorSavedFolder" xml:space="preserve">
+    <value>مجلد الحفظ غير متاح. تحقق من الوجهة.</value>
+  </data>
+  <data name="ErrorSchema" xml:space="preserve">
+    <value>إصدار المشروع غير مدعوم. يفتح هذا الإصدار مخطط البيانات 1.</value>
+  </data>
+  <data name="ErrorSelectProvider" xml:space="preserve">
+    <value>اختر ملفًا عبر موفر التخزين.</value>
+  </data>
+  <data name="ErrorSourceActive" xml:space="preserve">
+    <value>المصدر والمشروع الحالي محميان. اختر اسم ملف جديدًا.</value>
+  </data>
+  <data name="ErrorSourceInfo" xml:space="preserve">
+    <value>وصف الصورة غير صالح.</value>
+  </data>
+  <data name="ErrorSourceMismatch" xml:space="preserve">
+    <value>لا يتطابق مصدر المشروع مع وصفه.</value>
+  </data>
+  <data name="ErrorSourceOpen" xml:space="preserve">
+    <value>تعذّر فتح الصورة المحفوظة.</value>
+  </data>
+  <data name="ErrorSourceSize" xml:space="preserve">
+    <value>حجم المصدر غير صحيح.</value>
+  </data>
+  <data name="ErrorSourceVerification" xml:space="preserve">
+    <value>تعذّر التحقق من المصدر.</value>
+  </data>
+  <data name="ErrorSymlink" xml:space="preserve">
+    <value>اختر ملفًا عاديًا بدلًا من رابط رمزي.</value>
+  </data>
+  <data name="ErrorTamper" xml:space="preserve">
+    <value>تغيّر المصدر المحفوظ. توقّف حفظ المشروع.</value>
+  </data>
+  <data name="ErrorTextRender" xml:space="preserve">
+    <value>عرض النص غير متاح.</value>
+  </data>
+  <data name="ErrorTextSize" xml:space="preserve">
+    <value>عنصر النص كبير جدًا. قلّل حجم الخط أو عدد الأسطر.</value>
+  </data>
+  <data name="ErrorTextSurface" xml:space="preserve">
+    <value>صيغة عرض النص غير متاحة.</value>
+  </data>
+  <data name="ErrorUntitled" xml:space="preserve">
+    <value>بلا عنوان</value>
+  </data>
+  <data name="ErrorVerify" xml:space="preserve">
+    <value>تعذّر التحقق من الملف المحفوظ. تحقق من الوجهة قبل المحاولة مجددًا.</value>
+  </data>
+  <data name="ErrorWritable" xml:space="preserve">
+    <value>اختر ملفًا عاديًا قابلًا للكتابة أو اسمًا جديدًا.</value>
+  </data>
+  <data name="Exists" xml:space="preserve">
+    <value>الملف موجود</value>
+  </data>
+  <data name="ExistsExplanation" xml:space="preserve">
+    <value> موجود بالفعل. اختر اسمًا آخر للاحتفاظ بالملفّين.</value>
+  </data>
+  <data name="Export" xml:space="preserve">
+    <value>تصدير</value>
+  </data>
+  <data name="ExportImage" xml:space="preserve">
+    <value>تصدير الصورة</value>
+  </data>
+  <data name="ExportTip" xml:space="preserve">
+    <value>تصدير الصورة  Ctrl+Shift+E</value>
+  </data>
+  <data name="Exported" xml:space="preserve">
+    <value>تم التصدير   </value>
+  </data>
+  <data name="Exporting" xml:space="preserve">
+    <value>التصدير جارٍ</value>
+  </data>
+  <data name="Extension" xml:space="preserve">
+    <value>استخدم امتداد الملف المحدد.</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>تعذّر الحفظ</value>
+  </data>
+  <data name="FailedRecovery" xml:space="preserve">
+    <value>تعذّر الحفظ · أعد المحاولة</value>
+  </data>
+  <data name="FileFormat" xml:space="preserve">
+    <value>صيغة الملف</value>
+  </data>
+  <data name="Filters" xml:space="preserve">
+    <value>فلاتر</value>
+  </data>
+  <data name="Finish" xml:space="preserve">
+    <value>إنهاء التعديل؟</value>
+  </data>
+  <data name="Fit" xml:space="preserve">
+    <value>ملاءمة</value>
+  </data>
+  <data name="FitImage" xml:space="preserve">
+    <value>ملاءمة الصورة</value>
+  </data>
+  <data name="FitTip" xml:space="preserve">
+    <value>ملاءمة الصورة  Ctrl+0</value>
+  </data>
+  <data name="FlipH" xml:space="preserve">
+    <value>قلب أفقي</value>
+  </data>
+  <data name="FlipHorizontal" xml:space="preserve">
+    <value>قلب أفقيًا</value>
+  </data>
+  <data name="FlipV" xml:space="preserve">
+    <value>قلب عمودي</value>
+  </data>
+  <data name="FlipVertical" xml:space="preserve">
+    <value>قلب عموديًا</value>
+  </data>
+  <data name="Folder" xml:space="preserve">
+    <value>إظهار في المجلد</value>
+  </data>
+  <data name="FontSize" xml:space="preserve">
+    <value>حجم الخط</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>الصيغة</value>
+  </data>
+  <data name="Forward" xml:space="preserve">
+    <value>نقل للأمام</value>
+  </data>
+  <data name="Free" xml:space="preserve">
+    <value>حر</value>
+  </data>
+  <data name="Full" xml:space="preserve">
+    <value>الصورة الكاملة</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>الارتفاع</value>
+  </data>
+  <data name="Here" xml:space="preserve">
+    <value>على هذا الجهاز</value>
+  </data>
+  <data name="Hex" xml:space="preserve">
+    <value>لون ست عشري</value>
+  </data>
+  <data name="HighContrast" xml:space="preserve">
+    <value>تباين عالٍ</value>
+  </data>
+  <data name="Image" xml:space="preserve">
+    <value>صورة</value>
+  </data>
+  <data name="ImageExported" xml:space="preserve">
+    <value>تم تصدير الصورة</value>
+  </data>
+  <data name="ImageSent" xml:space="preserve">
+    <value>أُرسلت الصورة إلى موفر التخزين</value>
+  </data>
+  <data name="Incomplete" xml:space="preserve">
+    <value>الملف غير مكتمل. اختر صورة أخرى.</value>
+  </data>
+  <data name="Interrupted" xml:space="preserve">
+    <value>توقّف الحفظ السابق أو تعذّر تأكيد نتيجته. تحقق من الملف قبل إعادة المحاولة.</value>
+  </data>
+  <data name="Invalid" xml:space="preserve">
+    <value>بيانات المشروع تالفة أو غير متوافقة. لم يتغيّر الملف الأصلي.</value>
+  </data>
+  <data name="InvalidColor" xml:space="preserve">
+    <value>لون غير صالح</value>
+  </data>
+  <data name="Keep" xml:space="preserve">
+    <value>الاحتفاظ بالمسودة</value>
+  </data>
+  <data name="KeyboardHint" xml:space="preserve">
+    <value>ارسم بالأسهم · Shift لعشر بكسلات · Enter للإنهاء · Esc للإلغاء</value>
+  </data>
+  <data name="KeyboardPen" xml:space="preserve">
+    <value>الرسم بلوحة المفاتيح</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>اللغة</value>
+  </data>
+  <data name="Leave" xml:space="preserve">
+    <value>مغادرة دون حفظ</value>
+  </data>
+  <data name="Left" xml:space="preserve">
+    <value>يسار</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>فاتح</value>
+  </data>
+  <data name="LightTheme" xml:space="preserve">
+    <value>المظهر الفاتح</value>
+  </data>
+  <data name="Locked" xml:space="preserve">
+    <value>للقراءة فقط · استخدم حفظ باسم لتحرير نسخة</value>
+  </data>
+  <data name="LowMemory" xml:space="preserve">
+    <value>الذاكرة غير كافية. جرّب صورة أصغر أو أغلق بعض التطبيقات.</value>
+  </data>
+  <data name="Matte" xml:space="preserve">
+    <value>لون خلفية JPEG بالنظام الست عشري</value>
+  </data>
+  <data name="MenuActual" xml:space="preserve">
+    <value>ال_بكسل الفعلي</value>
+  </data>
+  <data name="MenuClear" xml:space="preserve">
+    <value>مسح ذاكرة المعاينة…</value>
+  </data>
+  <data name="MenuClose" xml:space="preserve">
+    <value>إ_غلاق المشروع</value>
+  </data>
+  <data name="MenuCompare" xml:space="preserve">
+    <value>م_قارنة بالأصل</value>
+  </data>
+  <data name="MenuCopy" xml:space="preserve">
+    <value>_نسخ الصورة المدمجة</value>
+  </data>
+  <data name="MenuDelete" xml:space="preserve">
+    <value>_حذف العنصر</value>
+  </data>
+  <data name="MenuEdit" xml:space="preserve">
+    <value>ت_حرير</value>
+  </data>
+  <data name="MenuExit" xml:space="preserve">
+    <value>_خروج</value>
+  </data>
+  <data name="MenuExport" xml:space="preserve">
+    <value>_تصدير الصورة…</value>
+  </data>
+  <data name="MenuFile" xml:space="preserve">
+    <value>_ملف</value>
+  </data>
+  <data name="MenuFit" xml:space="preserve">
+    <value>_ملاءمة النافذة</value>
+  </data>
+  <data name="MenuHelp" xml:space="preserve">
+    <value>م_ساعدة</value>
+  </data>
+  <data name="MenuOpen" xml:space="preserve">
+    <value>_فتح…</value>
+  </data>
+  <data name="MenuPaste" xml:space="preserve">
+    <value>_لصق صورة</value>
+  </data>
+  <data name="MenuProject" xml:space="preserve">
+    <value>فتح م_شروع…</value>
+  </data>
+  <data name="MenuRedo" xml:space="preserve">
+    <value>إ_عادة</value>
+  </data>
+  <data name="MenuReset" xml:space="preserve">
+    <value>إعادة _ضبط الكل…</value>
+  </data>
+  <data name="MenuSave" xml:space="preserve">
+    <value>_حفظ المشروع</value>
+  </data>
+  <data name="MenuSaveAs" xml:space="preserve">
+    <value>حفظ المشروع _باسم…</value>
+  </data>
+  <data name="MenuSettings" xml:space="preserve">
+    <value>إعدادات العرض…</value>
+  </data>
+  <data name="MenuTools" xml:space="preserve">
+    <value>أ_دوات</value>
+  </data>
+  <data name="MenuUndo" xml:space="preserve">
+    <value>_تراجع</value>
+  </data>
+  <data name="MenuView" xml:space="preserve">
+    <value>_عرض</value>
+  </data>
+  <data name="Modified" xml:space="preserve">
+    <value>المشروع معدّل</value>
+  </data>
+  <data name="Monochrome" xml:space="preserve">
+    <value>أبيض وأسود</value>
+  </data>
+  <data name="NewName" xml:space="preserve">
+    <value>اختيار اسم جديد</value>
+  </data>
+  <data name="NoClipboard" xml:space="preserve">
+    <value>الحافظة غير متاحة.</value>
+  </data>
+  <data name="NoDrafts" xml:space="preserve">
+    <value>لا توجد مسودات بعد</value>
+  </data>
+  <data name="NoObjects" xml:space="preserve">
+    <value>تظهر النصوص والرسومات والأشكال هنا.</value>
+  </data>
+  <data name="NoPicker" xml:space="preserve">
+    <value>لا يتوفر منتقي ملفات. أفلت صورة محلية في النافذة.</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>بلا</value>
+  </data>
+  <data name="Objects" xml:space="preserve">
+    <value>العناصر</value>
+  </data>
+  <data name="Okay" xml:space="preserve">
+    <value>حسنًا</value>
+  </data>
+  <data name="OneAtTime" xml:space="preserve">
+    <value>يمكنك تحرير صورة أو مشروع واحد في كل مرة.</value>
+  </data>
+  <data name="Opacity" xml:space="preserve">
+    <value>العتامة</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>فتح</value>
+  </data>
+  <data name="OpenAnything" xml:space="preserve">
+    <value>فتح صورة أو مشروع</value>
+  </data>
+  <data name="OpenFirst" xml:space="preserve">
+    <value>افتح صورة أولاً.</value>
+  </data>
+  <data name="OpenImage" xml:space="preserve">
+    <value>فتح صورة</value>
+  </data>
+  <data name="OpenProject" xml:space="preserve">
+    <value>فتح مشروع</value>
+  </data>
+  <data name="OpenTip" xml:space="preserve">
+    <value>فتح  Ctrl+O</value>
+  </data>
+  <data name="Opening" xml:space="preserve">
+    <value>جارٍ فتح الصورة…</value>
+  </data>
+  <data name="Original" xml:space="preserve">
+    <value>الأصل</value>
+  </data>
+  <data name="OriginalsKept" xml:space="preserve">
+    <value>تبقى ملفاتك الأصلية دون تغيير.</value>
+  </data>
+  <data name="OutHeight" xml:space="preserve">
+    <value>الارتفاع (بكسل)</value>
+  </data>
+  <data name="OutWidth" xml:space="preserve">
+    <value>العرض (بكسل)</value>
+  </data>
+  <data name="Outside" xml:space="preserve">
+    <value>المشروع مقفل أو عُدّل خارج المحرر. احفظ نسخة منفصلة.</value>
+  </data>
+  <data name="Paste" xml:space="preserve">
+    <value>لصق صورة</value>
+  </data>
+  <data name="PasteTip" xml:space="preserve">
+    <value>لصق من الحافظة  Ctrl+V</value>
+  </data>
+  <data name="Pen" xml:space="preserve">
+    <value>قلم</value>
+  </data>
+  <data name="PenHint" xml:space="preserve">
+    <value>اسحب للرسم. يبقى كل خط قابلًا للتحرير.</value>
+  </data>
+  <data name="Pictures" xml:space="preserve">
+    <value>الصور الثابتة</value>
+  </data>
+  <data name="PixelHeight" xml:space="preserve">
+    <value>الارتفاع بالبكسل</value>
+  </data>
+  <data name="PixelWidth" xml:space="preserve">
+    <value>العرض بالبكسل</value>
+  </data>
+  <data name="Png" xml:space="preserve">
+    <value>PNG  ·  دون فقد</value>
+  </data>
+  <data name="Preparing" xml:space="preserve">
+    <value>جارٍ التحضير…</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>الحفظ السابق</value>
+  </data>
+  <data name="ProjectChanged" xml:space="preserve">
+    <value>تغيّر المشروع أثناء فتحه. حاول مجددًا.</value>
+  </data>
+  <data name="ProjectSaved" xml:space="preserve">
+    <value>تم حفظ المشروع</value>
+  </data>
+  <data name="Projects" xml:space="preserve">
+    <value>مشروع محرر الصور</value>
+  </data>
+  <data name="ProviderExplanation" xml:space="preserve">
+    <value>استخدم ملفًا جديدًا فارغًا. سيتحقق المحرر من نسخة محلية قبل إرسالها. قد يؤدي الانقطاع إلى ترك ملف غير مكتمل.</value>
+  </data>
+  <data name="ProviderQuestion" xml:space="preserve">
+    <value>الحفظ عبر موفر التخزين؟</value>
+  </data>
+  <data name="ProviderSaved" xml:space="preserve">
+    <value>أُرسل المشروع · تحقق منه لدى موفر التخزين</value>
+  </data>
+  <data name="ProviderUnverified" xml:space="preserve">
+    <value>
+لم يسمح موفر التخزين بالتحقق من الملف. تحقّق منه قبل مشاركته.</value>
+  </data>
+  <data name="Publishing" xml:space="preserve">
+    <value>جارٍ حفظ الملف…</value>
+  </data>
+  <data name="Quality" xml:space="preserve">
+    <value>الجودة</value>
+  </data>
+  <data name="ReadOnly" xml:space="preserve">
+    <value>  (للقراءة فقط)</value>
+  </data>
+  <data name="RecoveryExplanation" xml:space="preserve">
+    <value>لم تُحفظ آخر تعديلاتك على القرص. تحقق من المساحة المتاحة ثم حاول مجددًا.</value>
+  </data>
+  <data name="RecoveryFailed" xml:space="preserve">
+    <value>تعذّر حفظ المسودة</value>
+  </data>
+  <data name="Rectangle" xml:space="preserve">
+    <value>مستطيل</value>
+  </data>
+  <data name="Redo" xml:space="preserve">
+    <value>إعادة</value>
+  </data>
+  <data name="RedoTip" xml:space="preserve">
+    <value>إعادة  Ctrl+Y</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>تحديث المسودات</value>
+  </data>
+  <data name="Rename" xml:space="preserve">
+    <value>إعادة تسمية</value>
+  </data>
+  <data name="RenameDraft" xml:space="preserve">
+    <value>إعادة تسمية المسودة</value>
+  </data>
+  <data name="Rendering" xml:space="preserve">
+    <value>جارٍ إنشاء الصورة…</value>
+  </data>
+  <data name="Replace" xml:space="preserve">
+    <value>استبدال</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>إعادة ضبط </value>
+  </data>
+  <data name="ResetAdjustments" xml:space="preserve">
+    <value>إعادة ضبط التعديلات</value>
+  </data>
+  <data name="ResetAll" xml:space="preserve">
+    <value>إعادة ضبط الكل</value>
+  </data>
+  <data name="ResetEdits" xml:space="preserve">
+    <value>إعادة ضبط كل التعديلات</value>
+  </data>
+  <data name="ResetExplanation" xml:space="preserve">
+    <value>تعود الصورة المستوردة وتُزال كل العناصر المضافة. يمكنك التراجع عن هذا التغيير.</value>
+  </data>
+  <data name="ResetQuestion" xml:space="preserve">
+    <value>إعادة ضبط كل التعديلات؟</value>
+  </data>
+  <data name="Restored" xml:space="preserve">
+    <value>استُعيدت آخر نسخة احتياطية سليمة</value>
+  </data>
+  <data name="Restoring" xml:space="preserve">
+    <value>جارٍ استرداد المسودة…</value>
+  </data>
+  <data name="Retry" xml:space="preserve">
+    <value>إعادة المحاولة</value>
+  </data>
+  <data name="RetrySave" xml:space="preserve">
+    <value>إعادة حفظ نسخة الاسترداد</value>
+  </data>
+  <data name="Return" xml:space="preserve">
+    <value>العودة للمحرر</value>
+  </data>
+  <data name="Review" xml:space="preserve">
+    <value>مراجعة لاحقًا</value>
+  </data>
+  <data name="Right" xml:space="preserve">
+    <value>يمين</value>
+  </data>
+  <data name="RotateLeft" xml:space="preserve">
+    <value>تدوير لليسار</value>
+  </data>
+  <data name="RotateRight" xml:space="preserve">
+    <value>تدوير لليمين</value>
+  </data>
+  <data name="Saturation" xml:space="preserve">
+    <value>التشبع</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>حفظ المشروع</value>
+  </data>
+  <data name="SaveAs" xml:space="preserve">
+    <value>حفظ باسم</value>
+  </data>
+  <data name="SaveAsHint" xml:space="preserve">
+    <value>استخدم حفظ باسم</value>
+  </data>
+  <data name="SaveCopy" xml:space="preserve">
+    <value>حفظ نسخة</value>
+  </data>
+  <data name="SaveExplanation" xml:space="preserve">
+    <value>احفظ مشروعًا قابلًا للنقل أو احتفظ بالتعديلات في مسودة استرداد محلية.</value>
+  </data>
+  <data name="SaveQuestion" xml:space="preserve">
+    <value>حفظ المشروع؟</value>
+  </data>
+  <data name="SaveTip" xml:space="preserve">
+    <value>حفظ مشروع قابل للتحرير  Ctrl+S</value>
+  </data>
+  <data name="Saved" xml:space="preserve">
+    <value>تم حفظ المسودة</value>
+  </data>
+  <data name="Saving" xml:space="preserve">
+    <value>جارٍ حفظ المشروع…</value>
+  </data>
+  <data name="SavingRecovery" xml:space="preserve">
+    <value>جارٍ حفظ المسودة…</value>
+  </data>
+  <data name="Select" xml:space="preserve">
+    <value>تحديد</value>
+  </data>
+  <data name="SelectHint" xml:space="preserve">
+    <value>حدّد عنصرًا لتحريره. اسحب مع ضغط مفتاح المسافة للتحريك، واستخدم عجلة الفأرة للتكبير.</value>
+  </data>
+  <data name="SelectObject" xml:space="preserve">
+    <value>تحديد عنصر</value>
+  </data>
+  <data name="Selected" xml:space="preserve">
+    <value>محدد</value>
+  </data>
+  <data name="Sent" xml:space="preserve">
+    <value>تم الإرسال · تحقق من الملف   </value>
+  </data>
+  <data name="Sepia" xml:space="preserve">
+    <value>بني داكن</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>إعدادات العرض</value>
+  </data>
+  <data name="ShapeHint" xml:space="preserve">
+    <value>اسحب على الصورة لإضافة شكل.</value>
+  </data>
+  <data name="Shapes" xml:space="preserve">
+    <value>أشكال</value>
+  </data>
+  <data name="Shortcuts" xml:space="preserve">
+    <value>اختصارات لوحة المفاتيح</value>
+  </data>
+  <data name="ShortcutsText" xml:space="preserve">
+    <value>Ctrl+,    إعدادات العرض ومسارات الملفات
+Ctrl+O    فتح صورة أو مشروع
+Ctrl+S    حفظ المشروع
+Ctrl+Shift+S    حفظ باسم
+Ctrl+Shift+E    تصدير
+Ctrl+Shift+C    نسخ الصورة المدمجة
+Ctrl+V    لصق
+Ctrl+Z / Ctrl+Y    تراجع / إعادة
+Ctrl+0 / Ctrl+1    ملاءمة / 100٪
+Ctrl+W    إغلاق المشروع
+
+المسافة مع السحب أو الزر الأوسط    تحريك
+العجلة    تكبير عند المؤشر
+الأسهم    تحريك العنصر (Shift لعشر بكسلات)
+Delete    حذف العنصر
+Enter / Esc    تطبيق / إلغاء</value>
+  </data>
+  <data name="Soft" xml:space="preserve">
+    <value>ناعم</value>
+  </data>
+  <data name="Solid" xml:space="preserve">
+    <value>تعبئة بلون ثابت</value>
+  </data>
+  <data name="Start" xml:space="preserve">
+    <value>ابدأ التحرير</value>
+  </data>
+  <data name="Stay" xml:space="preserve">
+    <value>بقاء</value>
+  </data>
+  <data name="Strength" xml:space="preserve">
+    <value>القوة</value>
+  </data>
+  <data name="Stroke" xml:space="preserve">
+    <value>عرض الخط</value>
+  </data>
+  <data name="StrokeAdded" xml:space="preserve">
+    <value>أضيف الخط</value>
+  </data>
+  <data name="StrokeLimit" xml:space="preserve">
+    <value>بلغ الخط الحد الأقصى. اضغط Enter للإنهاء.</value>
+  </data>
+  <data name="Succeeded" xml:space="preserve">
+    <value>تم الحفظ</value>
+  </data>
+  <data name="SwitchAppearance" xml:space="preserve">
+    <value>تغيير المظهر</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>النظام</value>
+  </data>
+  <data name="SystemTheme" xml:space="preserve">
+    <value>مظهر النظام</value>
+  </data>
+  <data name="Text" xml:space="preserve">
+    <value>نص</value>
+  </data>
+  <data name="TextAlign" xml:space="preserve">
+    <value>محاذاة النص</value>
+  </data>
+  <data name="TextContent" xml:space="preserve">
+    <value>محتوى النص</value>
+  </data>
+  <data name="TextLimit" xml:space="preserve">
+    <value>قلّل حجم النص أو عدد الأسطر.</value>
+  </data>
+  <data name="TextSize" xml:space="preserve">
+    <value>حجم نص الواجهة</value>
+  </data>
+  <data name="Theme" xml:space="preserve">
+    <value>المظهر</value>
+  </data>
+  <data name="Tint" xml:space="preserve">
+    <value>الصبغة</value>
+  </data>
+  <data name="TooLarge" xml:space="preserve">
+    <value>الصورة كبيرة جدًا</value>
+  </data>
+  <data name="TooLong" xml:space="preserve">
+    <value>الخط طويل جدًا. ارسم خطوطًا أقصر.</value>
+  </data>
+  <data name="Top" xml:space="preserve">
+    <value>أعلى</value>
+  </data>
+  <data name="Unavailable" xml:space="preserve">
+    <value>الحفظ غير متاح على هذا النظام.</value>
+  </data>
+  <data name="Undo" xml:space="preserve">
+    <value>تراجع</value>
+  </data>
+  <data name="UndoStroke" xml:space="preserve">
+    <value>تراجع عن الخط</value>
+  </data>
+  <data name="UndoTip" xml:space="preserve">
+    <value>تراجع  Ctrl+Z</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>نتيجة الحفظ غير معروفة</value>
+  </data>
+  <data name="Unusable" xml:space="preserve">
+    <value>مسودة غير متاحة · افتحها للتفاصيل</value>
+  </data>
+  <data name="UseFull" xml:space="preserve">
+    <value>استخدام أبعاد القص الكاملة</value>
+  </data>
+  <data name="Verified" xml:space="preserve">
+    <value>تم الحفظ والتحقق.</value>
+  </data>
+  <data name="Wait" xml:space="preserve">
+    <value>انتظار</value>
+  </data>
+  <data name="WaitExplanation" xml:space="preserve">
+    <value>اختر ما إذا كنت تريد إنهاء التصدير قبل الإغلاق.</value>
+  </data>
+  <data name="Warm" xml:space="preserve">
+    <value>دافئ</value>
+  </data>
+  <data name="Warmth" xml:space="preserve">
+    <value>الدفء</value>
+  </data>
+  <data name="WebpLossless" xml:space="preserve">
+    <value>WebP  ·  دون فقد</value>
+  </data>
+  <data name="WebpLossy" xml:space="preserve">
+    <value>WebP  ·  مع فقد</value>
+  </data>
+  <data name="Width" xml:space="preserve">
+    <value>العرض</value>
+  </data>
+  <data name="YourText" xml:space="preserve">
+    <value>النص هنا</value>
+  </data>
+  <data name="ZoomIn" xml:space="preserve">
+    <value>تكبير</value>
+  </data>
+  <data name="ZoomOut" xml:space="preserve">
+    <value>تصغير</value>
+  </data>
+  <data name="NoSize" xml:space="preserve">
+    <value>لا تكفي الذاكرة المتاحة لعرض هذا المصدر. أغلق تطبيقات أخرى أو افتح صورة أصلية أصغر. لم يتغير المشروع.</value>
+  </data>
+  <data name="TrySize" xml:space="preserve">
+    <value>لا تكفي الذاكرة لإخراج {0} بكسل. راجع المقاس {1} بكسل أو اختر مقاسًا مختلفًا. لم يتم حفظ أي ملف.</value>
+  </data>
+  <data name="GlyphProblem" xml:space="preserve">
+    <value>بعض الأحرف غير متوفرة في الخطوط المرفقة. استخدم الأحرف التي يدعمها خط Noto Sans أو Noto Sans Arabic.</value>
+  </data>
+  <data name="DirectPaths" xml:space="preserve">
+    <value>إدخال مسارات الملفات مباشرة</value>
+  </data>
+  <data name="FilePath" xml:space="preserve">
+    <value>مسار الملف</value>
+  </data>
+  <data name="EnterPath" xml:space="preserve">
+    <value>اكتب المسار الكامل لملف محلي أو الصقه.</value>
+  </data>
+  <data name="OutputPath" xml:space="preserve">
+    <value>أدخل المسار الكامل. إذا لم تكتب الامتداد، فسيضيف المحرر {0}.</value>
+  </data>
+  <data name="UsePath" xml:space="preserve">
+    <value>استخدام المسار</value>
+  </data>
+  <data name="BrowsePath" xml:space="preserve">
+    <value>استعراض…</value>
+  </data>
+  <data name="PathRequired" xml:space="preserve">
+    <value>أدخل مسارًا محليًا كاملًا يتضمن اسم الملف.</value>
+  </data>
+  <data name="PathMissing" xml:space="preserve">
+    <value>تعذّر العثور على الملف. تحقّق من المسار وحاول مرة أخرى.</value>
+  </data>
+</root>

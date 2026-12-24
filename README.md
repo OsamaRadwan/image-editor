@@ -1,0 +1,53 @@
+# Image Editor 1.0.0
+
+A local, reversible still-image editor for Windows 11 x64 and Linux x64. Open a photo, crop or adjust it, add editable text and drawings, then save a portable project or export a finished image. The app includes English and Arabic interfaces and the fonts it needs for annotations. Editing works offline.
+
+## Get started
+
+| Download | How to run |
+| --- | --- |
+| [Windows setup](dist/ImageEditor-Setup.exe) | Run the installer as your normal user. Desktop shortcut and Open with are optional. |
+| [Windows portable ZIP](dist/ImageEditor-1.0.0-win-x64.zip) | Extract the entire folder and run `ImageEditor.exe`. A ready-to-run [local copy](dist/Windows/ImageEditor.exe) accompanies the ZIP. |
+| [Linux archive](dist/ImageEditor-1.0.0-linux-x64.tar.gz) | Extract and run `./ImageEditor` in the resulting folder. The desktop needs X11 or XWayland. |
+| [SHA-256 checksums](dist/SHA256SUMS.txt) | Check the exact file you downloaded. The Windows files are unsigned. |
+
+**Local release candidate.** The [acceptance report](docs/Validation.md) covers all 20 requirements. Of 32 acceptance cases, 23 passed and 9 need further testing. See the [release notes](docs/Release-notes.md) for setup, updates and formats, and the [performance report](docs/Performance.md) for measured results and missed targets.
+
+To test both Windows downloads on a disconnected PC, use the [Windows check kit](artifacts/ImageEditor-1.0.0-Windows-checks.zip) and [checklist](docs/Windows-checks.md). The kit uses the PowerShell included with Windows. The [test instructions](docs/Testing.md#recheck-an-installed-copy-without-a-developer-sdk) explain how to verify or rebuild it.
+
+![Home screen and recovery drafts](docs/Home.png)
+
+## Everyday use
+
+1. Open a still JPEG, PNG, WebP or BMP. Drag local files onto the window or press **Ctrl+O**. With multiple files, choose one or cancel. **Ctrl+V** on Home or the canvas starts an image from the clipboard.
+2. Use **Crop**, **Adjust**, **Filters**, or **Text**. **Apply** commits the entire tool session. **Cancel** returns to its opening state. You can rotate, flip, pan, zoom, or compare with the original.
+3. Draw a stroke or place a rectangle, ellipse, or arrow. Use **Select** or **Objects** to adjust position, size, rotation, color, opacity, or stacking. Text stays editable. Use **Ctrl+Z** for Undo and **Ctrl+Y** for Redo.
+4. **Ctrl+S** saves an editable `.imedproj`, including the complete original. **Ctrl+Shift+S** saves a separate project. **Ctrl+Shift+E** exports a flattened PNG, JPEG or WebP. **Ctrl+Shift+C** copies the committed image at the crop's native dimensions when it fits. The clipboard may require the app to remain open.
+5. **Ctrl+W** closes the document. Use **Keep recovery draft** to return to it later. Wait for **Recovery saved** before relying on the latest committed revision. Exporting never marks an edited project as saved.
+
+Press **Ctrl+,** or choose **View → Display settings** to change the interface language, text size up to 200%, theme, or high contrast. Enable **Enter file paths directly** to type or paste a full local path for Open, Save As or Export. **Browse…** still opens the system dialog when available. Help lists shortcuts. **Ctrl+0** fits the image, **Ctrl+1** uses one image pixel per application-buffer pixel, and **Space+drag** pans. On a scaled Linux desktop the compositor may scale the buffer again.
+
+## Build from source
+
+Use PowerShell 7.2+, Python 3.11+ and the exact .NET SDK in [global.json](global.json). Windows setup creation requires Windows and the Inno Setup 6.7.3 compiler. The runtime is bundled in the published application. Only a build machine needs those tools.
+
+```powershell
+./build.ps1 -Test
+./build.ps1 -Offline -Test -Package
+# Windows setup, ZIP, Linux archive, portable Windows folder and checksums
+./build.ps1 -Offline -Test -Setup -Compiler 'C:\Path\To\ISCC.exe'
+```
+
+The first build uses locked dependency resolution. The self-contained apps use ReadyToRun precompilation to reduce startup work. An offline build requires the exact packages, both runtime packs and the host's Crossgen2 compiler pack in the local NuGet cache. The script uses a private SDK under `%LOCALAPPDATA%\ImageEditor.Build` when already present, or the SDK on PATH. `ImageEditorArtifacts` can redirect intermediate files. Reuse an unmodified output for the same version or set `-OutputDirectory` to a fresh folder for a separate candidate. Run the setup build again when updating an output that includes the installer.
+
+[Testing instructions](docs/Testing.md) cover the integration suites, independent image verification, two Linux guests, isolated Windows tests, and release checks. [Project format](docs/Project-format.md) covers limits, migrations, retained data and publication guarantees.
+
+## Source map
+
+| Location | Purpose |
+| --- | --- |
+| [Editor.Engine](src/Editor.Engine) | Geometry, recipes, history, color transforms, codecs, memory admission, storage and publication |
+| [Editor.Desktop](src/Editor.Desktop) | Avalonia windows, controls, gestures, file services, typography and localization |
+| [Tests](tests) | Synthetic fixtures, renderer checks, failure injection, UI workflows, integration and timing |
+| [Packaging](packaging) | Windows setup, Linux launcher, archives, redistributable notices and end-user instructions |
+| [Original specification](docs/Specification.md) | Unmodified requirements, acceptance criteria and proposed performance targets |

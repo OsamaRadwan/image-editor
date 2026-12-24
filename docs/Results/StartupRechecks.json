@@ -1,0 +1,678 @@
+{
+  "version": "1.0.0",
+  "session": "ubuntu-xwayland-4096",
+  "linuxArchiveSha256": "34d23c8559d4e48098c7e2f4e15298bff6378d9ca2f66f16a45584b5ff2da14b",
+  "primaryLaunchMs": [
+    1161.325,
+    1542.629,
+    2684.692,
+    2210.673,
+    1789.031,
+    1220.735,
+    1267.768,
+    1281.65,
+    1016.992,
+    802.821,
+    1061.282,
+    1144.138,
+    964.776,
+    1150.721,
+    803.833,
+    814.609,
+    857.571,
+    765.669,
+    699.208,
+    721.292,
+    775.419,
+    1294.69,
+    923.3,
+    758.153,
+    757.443,
+    923.204,
+    940.208,
+    763.391,
+    781.435,
+    1080.804
+  ],
+  "runs": [
+    {
+      "logSha256": "948ddd5d2072b2ab0bcb0b18da3badf9ad0197dc99db187caf26792f070d5c05",
+      "launchMs": [
+        2797.638,
+        2328.76,
+        2085.552,
+        2563.872,
+        2389.083,
+        2624.59,
+        3424.111,
+        3218.914,
+        2152.303,
+        2667.086,
+        3310.19,
+        2844.135,
+        1271.903,
+        2379.586,
+        1270.737,
+        2025.025,
+        1939.919,
+        1834.465,
+        1607.403,
+        2052.521,
+        2471.265,
+        2148.939,
+        1345.474,
+        2563.961,
+        2754.899,
+        2237.372,
+        1227.958,
+        1813.588,
+        2411.934,
+        2121.3
+      ],
+      "childProcesses": [
+        {
+          "index": 1,
+          "cpuMs": 2812.286,
+          "majorFaults": 0,
+          "involuntarySwitches": 243
+        },
+        {
+          "index": 2,
+          "cpuMs": 2305.201,
+          "majorFaults": 0,
+          "involuntarySwitches": 394
+        },
+        {
+          "index": 3,
+          "cpuMs": 2027.03,
+          "majorFaults": 0,
+          "involuntarySwitches": 377
+        },
+        {
+          "index": 4,
+          "cpuMs": 2622.695,
+          "majorFaults": 0,
+          "involuntarySwitches": 269
+        },
+        {
+          "index": 5,
+          "cpuMs": 2307.363,
+          "majorFaults": 0,
+          "involuntarySwitches": 295
+        },
+        {
+          "index": 6,
+          "cpuMs": 2539.924,
+          "majorFaults": 0,
+          "involuntarySwitches": 391
+        },
+        {
+          "index": 7,
+          "cpuMs": 3088.548,
+          "majorFaults": 0,
+          "involuntarySwitches": 85
+        },
+        {
+          "index": 8,
+          "cpuMs": 2593.585,
+          "majorFaults": 0,
+          "involuntarySwitches": 390
+        },
+        {
+          "index": 9,
+          "cpuMs": 2095.458,
+          "majorFaults": 0,
+          "involuntarySwitches": 212
+        },
+        {
+          "index": 10,
+          "cpuMs": 2792.027,
+          "majorFaults": 0,
+          "involuntarySwitches": 492
+        },
+        {
+          "index": 11,
+          "cpuMs": 3408.968,
+          "majorFaults": 0,
+          "involuntarySwitches": 291
+        },
+        {
+          "index": 12,
+          "cpuMs": 2549.502,
+          "majorFaults": 0,
+          "involuntarySwitches": 235
+        },
+        {
+          "index": 13,
+          "cpuMs": 1382.691,
+          "majorFaults": 0,
+          "involuntarySwitches": 322
+        },
+        {
+          "index": 14,
+          "cpuMs": 2395.908,
+          "majorFaults": 0,
+          "involuntarySwitches": 409
+        },
+        {
+          "index": 15,
+          "cpuMs": 1299.732,
+          "majorFaults": 0,
+          "involuntarySwitches": 236
+        },
+        {
+          "index": 16,
+          "cpuMs": 2242.305,
+          "majorFaults": 0,
+          "involuntarySwitches": 178
+        },
+        {
+          "index": 17,
+          "cpuMs": 1795.581,
+          "majorFaults": 0,
+          "involuntarySwitches": 685
+        },
+        {
+          "index": 18,
+          "cpuMs": 1986.801,
+          "majorFaults": 0,
+          "involuntarySwitches": 241
+        },
+        {
+          "index": 19,
+          "cpuMs": 1602.095,
+          "majorFaults": 0,
+          "involuntarySwitches": 401
+        },
+        {
+          "index": 20,
+          "cpuMs": 2015.667,
+          "majorFaults": 0,
+          "involuntarySwitches": 430
+        },
+        {
+          "index": 21,
+          "cpuMs": 2390.98,
+          "majorFaults": 0,
+          "involuntarySwitches": 142
+        },
+        {
+          "index": 22,
+          "cpuMs": 2157.222,
+          "majorFaults": 0,
+          "involuntarySwitches": 228
+        },
+        {
+          "index": 23,
+          "cpuMs": 1481.3,
+          "majorFaults": 0,
+          "involuntarySwitches": 354
+        },
+        {
+          "index": 24,
+          "cpuMs": 2621.323,
+          "majorFaults": 0,
+          "involuntarySwitches": 232
+        },
+        {
+          "index": 25,
+          "cpuMs": 2623.115,
+          "majorFaults": 0,
+          "involuntarySwitches": 332
+        },
+        {
+          "index": 26,
+          "cpuMs": 2249.253,
+          "majorFaults": 0,
+          "involuntarySwitches": 859
+        },
+        {
+          "index": 27,
+          "cpuMs": 1360.367,
+          "majorFaults": 0,
+          "involuntarySwitches": 325
+        },
+        {
+          "index": 28,
+          "cpuMs": 1921.844,
+          "majorFaults": 0,
+          "involuntarySwitches": 166
+        },
+        {
+          "index": 29,
+          "cpuMs": 2442.087,
+          "majorFaults": 0,
+          "involuntarySwitches": 854
+        },
+        {
+          "index": 30,
+          "cpuMs": 2283.102,
+          "majorFaults": 0,
+          "involuntarySwitches": 1071
+        }
+      ],
+      "hostCpuPercent": [
+        73.367,
+        86.017,
+        92.348,
+        96.154,
+        95.128,
+        96.338,
+        98.205,
+        97.672,
+        63.647,
+        89.987,
+        81.901,
+        91.282,
+        98.177,
+        97.949,
+        93.229,
+        98.333,
+        97.949,
+        97.906,
+        79.534,
+        75.665,
+        92.866,
+        88.151,
+        92.057,
+        91.85,
+        97.111,
+        97.862,
+        97.98,
+        98.983,
+        100.0,
+        96.615,
+        80.256,
+        89.714,
+        79.297,
+        88.918,
+        96.811,
+        99.242,
+        100.0,
+        99.623,
+        98.718,
+        99.635,
+        87.603,
+        96.338,
+        77.474,
+        56.641,
+        68.88,
+        90.365,
+        53.36,
+        52.896,
+        77.865,
+        95.385,
+        97.949,
+        96.713,
+        99.74,
+        98.587,
+        98.635,
+        98.972,
+        83.653,
+        94.744,
+        67.539,
+        51.813,
+        96.026,
+        87.891,
+        85.156,
+        79.872,
+        90.365,
+        98.047,
+        98.333,
+        96.795,
+        99.611,
+        97.555,
+        94.444,
+        75.323,
+        88.411,
+        71.484,
+        91.667,
+        98.99,
+        94.231,
+        91.797,
+        88.281,
+        87.121,
+        97.564,
+        99.248,
+        97.287,
+        96.667,
+        98.846,
+        100.0,
+        82.107,
+        88.265,
+        86.282,
+        88.542,
+        96.615,
+        98.991,
+        98.926,
+        98.709,
+        97.982,
+        100.0,
+        97.26,
+        90.689,
+        77.684,
+        52.344,
+        95.256,
+        93.49,
+        85.807,
+        33.594,
+        83.333,
+        93.522,
+        91.45,
+        68.638,
+        74.805,
+        89.974,
+        88.205,
+        52.993,
+        87.273,
+        91.646,
+        93.734,
+        96.086,
+        94.792,
+        91.016,
+        55.078,
+        87.706,
+        98.409,
+        92.967,
+        96.795,
+        97.914,
+        91.677,
+        92.82,
+        83.984,
+        68.312,
+        54.557,
+        79.818,
+        89.575,
+        95.402,
+        83.724,
+        76.923,
+        87.468,
+        47.368
+      ]
+    },
+    {
+      "logSha256": "f8e158c88c62bedfe32c70d78835333dabfc6848bf5cdfbc03354ff81695ede2",
+      "launchMs": [
+        1031.589,
+        1227.591,
+        1032.01,
+        649.218,
+        804.12,
+        1043.528,
+        982.844,
+        979.206,
+        868.085,
+        803.524,
+        856.421,
+        850.941,
+        1043.668,
+        854.185,
+        820.086,
+        935.421,
+        811.181,
+        739.479,
+        677.448,
+        708.58,
+        881.646,
+        735.446,
+        686.237,
+        1014.472,
+        849.276,
+        1007.202,
+        900.562,
+        888.328,
+        796.865,
+        706.463
+      ],
+      "childProcesses": [
+        {
+          "index": 1,
+          "cpuMs": 1084.071,
+          "majorFaults": 0,
+          "involuntarySwitches": 75
+        },
+        {
+          "index": 2,
+          "cpuMs": 1353.678,
+          "majorFaults": 0,
+          "involuntarySwitches": 105
+        },
+        {
+          "index": 3,
+          "cpuMs": 1112.397,
+          "majorFaults": 0,
+          "involuntarySwitches": 102
+        },
+        {
+          "index": 4,
+          "cpuMs": 738.01,
+          "majorFaults": 0,
+          "involuntarySwitches": 84
+        },
+        {
+          "index": 5,
+          "cpuMs": 892.62,
+          "majorFaults": 0,
+          "involuntarySwitches": 454
+        },
+        {
+          "index": 6,
+          "cpuMs": 1145.534,
+          "majorFaults": 0,
+          "involuntarySwitches": 94
+        },
+        {
+          "index": 7,
+          "cpuMs": 1184.582,
+          "majorFaults": 0,
+          "involuntarySwitches": 267
+        },
+        {
+          "index": 8,
+          "cpuMs": 1129.097,
+          "majorFaults": 0,
+          "involuntarySwitches": 137
+        },
+        {
+          "index": 9,
+          "cpuMs": 951.222,
+          "majorFaults": 0,
+          "involuntarySwitches": 90
+        },
+        {
+          "index": 10,
+          "cpuMs": 882.891,
+          "majorFaults": 0,
+          "involuntarySwitches": 320
+        },
+        {
+          "index": 11,
+          "cpuMs": 973.094,
+          "majorFaults": 0,
+          "involuntarySwitches": 119
+        },
+        {
+          "index": 12,
+          "cpuMs": 944.351,
+          "majorFaults": 0,
+          "involuntarySwitches": 898
+        },
+        {
+          "index": 13,
+          "cpuMs": 1149.816,
+          "majorFaults": 0,
+          "involuntarySwitches": 145
+        },
+        {
+          "index": 14,
+          "cpuMs": 950.717,
+          "majorFaults": 0,
+          "involuntarySwitches": 443
+        },
+        {
+          "index": 15,
+          "cpuMs": 904.142,
+          "majorFaults": 0,
+          "involuntarySwitches": 83
+        },
+        {
+          "index": 16,
+          "cpuMs": 1028.073,
+          "majorFaults": 0,
+          "involuntarySwitches": 109
+        },
+        {
+          "index": 17,
+          "cpuMs": 886.853,
+          "majorFaults": 0,
+          "involuntarySwitches": 193
+        },
+        {
+          "index": 18,
+          "cpuMs": 865.991,
+          "majorFaults": 0,
+          "involuntarySwitches": 150
+        },
+        {
+          "index": 19,
+          "cpuMs": 753.878,
+          "majorFaults": 0,
+          "involuntarySwitches": 234
+        },
+        {
+          "index": 20,
+          "cpuMs": 791.126,
+          "majorFaults": 0,
+          "involuntarySwitches": 78
+        },
+        {
+          "index": 21,
+          "cpuMs": 979.42,
+          "majorFaults": 0,
+          "involuntarySwitches": 91
+        },
+        {
+          "index": 22,
+          "cpuMs": 809.437,
+          "majorFaults": 0,
+          "involuntarySwitches": 125
+        },
+        {
+          "index": 23,
+          "cpuMs": 774.827,
+          "majorFaults": 0,
+          "involuntarySwitches": 481
+        },
+        {
+          "index": 24,
+          "cpuMs": 1176.743,
+          "majorFaults": 0,
+          "involuntarySwitches": 120
+        },
+        {
+          "index": 25,
+          "cpuMs": 911.449,
+          "majorFaults": 0,
+          "involuntarySwitches": 213
+        },
+        {
+          "index": 26,
+          "cpuMs": 1143.432,
+          "majorFaults": 0,
+          "involuntarySwitches": 260
+        },
+        {
+          "index": 27,
+          "cpuMs": 994.721,
+          "majorFaults": 0,
+          "involuntarySwitches": 91
+        },
+        {
+          "index": 28,
+          "cpuMs": 966.897,
+          "majorFaults": 0,
+          "involuntarySwitches": 64
+        },
+        {
+          "index": 29,
+          "cpuMs": 880.585,
+          "majorFaults": 0,
+          "involuntarySwitches": 161
+        },
+        {
+          "index": 30,
+          "cpuMs": 783.112,
+          "majorFaults": 0,
+          "involuntarySwitches": 523
+        }
+      ],
+      "hostCpuPercent": [
+        66.961,
+        92.228,
+        84.245,
+        93.077,
+        58.831,
+        37.404,
+        72.096,
+        40.625,
+        87.051,
+        46.244,
+        37.061,
+        30.078,
+        22.947,
+        38.68,
+        37.743,
+        52.083,
+        32.161,
+        25.033,
+        27.308,
+        36.328,
+        52.344,
+        35.156,
+        42.188,
+        60.156,
+        39.922,
+        28.109,
+        33.377,
+        54.557,
+        63.021,
+        58.205,
+        44.792,
+        33.464,
+        20.182,
+        30.649,
+        25.835,
+        45.789,
+        54.651,
+        57.403,
+        50.654,
+        41.58,
+        34.121,
+        45.408,
+        42.133,
+        41.46,
+        39.142,
+        30.208,
+        35.547,
+        29.237,
+        50.581,
+        28.385,
+        35.294,
+        41.123,
+        29.818,
+        28.814,
+        29.845,
+        37.845,
+        28.719,
+        35.844,
+        41.016,
+        37.5,
+        44.141,
+        38.781,
+        30.39,
+        31.16,
+        20.0
+      ]
+    }
+  ]
+}

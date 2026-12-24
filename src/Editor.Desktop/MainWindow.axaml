@@ -1,0 +1,160 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:ui="using:Editor.Desktop"
+        x:Class="Editor.Desktop.MainWindow" x:DataType="ui:Workspace"
+        Title="{DynamicResource UIApp}" Icon="/Assets/ImageEditor.png" Width="1260" Height="810" MinWidth="590" MinHeight="410"
+        WindowStartupLocation="CenterScreen">
+  <Grid RowDefinitions="Auto,*,Auto">
+    <Border Background="{DynamicResource Surface}" BorderBrush="{DynamicResource Line}" BorderThickness="0,0,0,1" Padding="16,6">
+      <Grid ColumnDefinitions="Auto,Auto,*,Auto">
+        <StackPanel Name="Brand" Orientation="Horizontal" Spacing="9" VerticalAlignment="Center" Margin="0,0,22,0">
+          <Image Source="/Assets/ImageEditor.png" Width="30" Height="30" />
+          <TextBlock Text="{DynamicResource UIApp}" FontWeight="SemiBold" FontSize="{DynamicResource Type16}" VerticalAlignment="Center"/>
+        </StackPanel>
+        <Menu Name="TopMenu" Grid.Column="1" Background="Transparent" VerticalAlignment="Center">
+          <MenuItem Header="{DynamicResource UIMenuFile}" Name="FileMenu"/>
+          <MenuItem Header="{DynamicResource UIMenuEdit}" Name="EditMenu"/>
+          <MenuItem Header="{DynamicResource UIMenuView}" Name="ViewMenu"/>
+          <MenuItem Header="{DynamicResource UIMenuTools}" Name="ToolsMenu"/>
+          <MenuItem Header="{DynamicResource UIMenuHelp}" Name="HelpMenu"/>
+        </Menu>
+        <Button Grid.Column="3" Name="Appearance" Classes="flat" ToolTip.Tip="{DynamicResource UISwitchAppearance}" AutomationProperties.Name="{DynamicResource UISwitchAppearance}">
+          <ui:Glyph Kind="theme"/>
+        </Button>
+      </Grid>
+    </Border>
+
+    <ScrollViewer Name="HomeScroll" Grid.Row="1" VerticalScrollBarVisibility="Auto" HorizontalContentAlignment="Stretch" VerticalContentAlignment="Center">
+    <Grid Name="Home" ColumnDefinitions="1.42*,*" RowDefinitions="Auto,Auto" ColumnSpacing="34" RowSpacing="12" Margin="42,34" MaxWidth="1140" VerticalAlignment="Center">
+      <Border Name="StartCard" Background="{DynamicResource Surface}" CornerRadius="18" BorderBrush="{DynamicResource Line}" BorderThickness="1" Padding="24" VerticalAlignment="Center" MinHeight="350">
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Spacing="14" Margin="0,15">
+          <ui:Landscape Name="Illustration" Width="215" Height="144" HorizontalAlignment="Center"/>
+          <TextBlock Text="{DynamicResource UIStart}" FontSize="{DynamicResource Type32}" FontWeight="SemiBold" HorizontalAlignment="Center"/>
+          <TextBlock Text="{DynamicResource UIDropPrompt}" TextAlignment="Center" Foreground="{DynamicResource Mute}" FontSize="{DynamicResource Type15}"/>
+          <Button Name="HomeOpen" AutomationProperties.Name="{DynamicResource UIOpenImage}" Classes="primary wide" Margin="0,12,0,0" MinHeight="46">
+            <StackPanel Orientation="Horizontal" Spacing="10">
+              <ui:Glyph Kind="folder" Width="21" Height="21"/>
+              <TextBlock Text="{DynamicResource UIOpenImage}" VerticalAlignment="Center" FontSize="{DynamicResource Type15}"/>
+            </StackPanel>
+          </Button>
+          <Grid Name="HomeActions" ColumnDefinitions="*,*" RowDefinitions="Auto,Auto" RowSpacing="6" ColumnSpacing="10">
+            <Button Name="HomeProject" AutomationProperties.Name="{DynamicResource UIOpenProject}" Classes="wide" Padding="12,10">
+              <StackPanel Orientation="Horizontal" Spacing="7">
+                <ui:Glyph Kind="layers"/><TextBlock Text="{DynamicResource UIOpenProject}"/>
+              </StackPanel>
+            </Button>
+            <Button Grid.Column="1" Name="HomePaste" Classes="wide" Padding="12,10" ToolTip.Tip="{DynamicResource UIPasteTip}">
+              <StackPanel Orientation="Horizontal" Spacing="7">
+                <ui:Glyph Kind="paste"/><TextBlock Text="{DynamicResource UIPaste}"/>
+              </StackPanel>
+            </Button>
+          </Grid>
+          <TextBlock Classes="muted" Text="JPEG   ·   PNG   ·   WebP   ·   BMP" HorizontalAlignment="Center" Margin="0,9,0,0"/>
+        </StackPanel>
+      </Border>
+      <Grid Name="RecentCard" Grid.Column="1" RowDefinitions="Auto,Auto,*,Auto" VerticalAlignment="Center" MaxHeight="500" MinHeight="354" Margin="0,12">
+        <TextBlock Classes="kicker" Text="{DynamicResource UIHere}"/>
+        <Grid Grid.Row="1" ColumnDefinitions="*,Auto" Margin="0,8,0,22">
+          <TextBlock Text="{DynamicResource UIDrafts}" FontSize="{DynamicResource Type24}" FontWeight="SemiBold"/>
+          <Button Grid.Column="1" Name="ReloadDrafts" Classes="flat" ToolTip.Tip="{DynamicResource UIRefresh}" AutomationProperties.Name="{DynamicResource UIRefresh}">
+            <ui:Glyph Kind="rotate"/>
+          </Button>
+        </Grid>
+        <ScrollViewer Grid.Row="2" HorizontalScrollBarVisibility="Disabled">
+          <StackPanel Name="DraftItems" Spacing="8"/>
+        </ScrollViewer>
+        <TextBlock Grid.Row="3" Name="DraftSize" Classes="muted" Margin="0,18,0,0" TextWrapping="Wrap"/>
+      </Grid>
+    </Grid>
+
+    </ScrollViewer>
+    <Grid Name="EditorArea" Grid.Row="1" RowDefinitions="Auto,*" IsVisible="False">
+      <Border BorderBrush="{DynamicResource Line}" BorderThickness="0,0,0,1" Background="{DynamicResource Surface}" Padding="12,8">
+        <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="10">
+          <StackPanel Orientation="Horizontal" Spacing="5" VerticalAlignment="Center">
+            <Button Name="Open" Classes="flat" AutomationProperties.Name="{DynamicResource UIOpen}" ToolTip.Tip="{DynamicResource UIOpenTip}"><ui:Glyph Kind="folder"/></Button>
+            <Border Width="1" Margin="5,5" Background="{DynamicResource Line}"/>
+            <Button Name="Undo" Classes="flat" IsEnabled="{Binding CanUndo}" AutomationProperties.Name="{DynamicResource UIUndo}" ToolTip.Tip="{DynamicResource UIUndoTip}"><ui:Glyph Kind="undo"/></Button>
+            <Button Name="Redo" Classes="flat" IsEnabled="{Binding CanRedo}" AutomationProperties.Name="{DynamicResource UIRedo}" ToolTip.Tip="{DynamicResource UIRedoTip}"><ui:Glyph Kind="redo"/></Button>
+            <Border Width="1" Margin="5,5" Background="{DynamicResource Line}"/>
+            <Button Name="Rotate" Classes="flat" ToolTip.Tip="{DynamicResource UIRotateRight}" AutomationProperties.Name="{DynamicResource UIRotateRight}"><ui:Glyph Kind="rotate"/></Button>
+            <Button Name="Compare" AutomationProperties.Name="{DynamicResource UICompareOriginal}" Classes="flat" ToolTip.Tip="{DynamicResource UICompareTip}">
+              <StackPanel Orientation="Horizontal" Spacing="7"><ui:Glyph Kind="compare"/><TextBlock Name="CompareCaption" Text="{DynamicResource UICompare}"/></StackPanel>
+            </Button>
+          </StackPanel>
+          <TextBlock Grid.Column="1" Name="ProjectTitle" Text="{Binding Caption}" FontWeight="SemiBold" TextTrimming="CharacterEllipsis" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+          <StackPanel Grid.Column="2" Orientation="Horizontal" Spacing="9">
+            <Button Name="Save" AutomationProperties.Name="{DynamicResource UISave}" ToolTip.Tip="{DynamicResource UISaveTip}">
+              <StackPanel Orientation="Horizontal" Spacing="8"><ui:Glyph Kind="save"/><TextBlock Name="SaveCaption" Text="{DynamicResource UISave}"/></StackPanel>
+            </Button>
+            <Button Name="Export" AutomationProperties.Name="{DynamicResource UIExport}" Classes="primary" ToolTip.Tip="{DynamicResource UIExportTip}" Padding="18,8">
+              <StackPanel Orientation="Horizontal" Spacing="8"><ui:Glyph Kind="export"/><TextBlock Name="ExportCaption" Text="{DynamicResource UIExport}"/></StackPanel>
+            </Button>
+            <Button Name="CloseFile" Classes="flat" AutomationProperties.Name="{DynamicResource UIClose}" ToolTip.Tip="{DynamicResource UICloseTip}"><ui:Glyph Kind="close"/></Button>
+          </StackPanel>
+        </Grid>
+      </Border>
+      <Grid Grid.Row="1" ColumnDefinitions="Auto,*,Auto">
+        <Border Background="{DynamicResource Surface}" BorderBrush="{DynamicResource Line}" BorderThickness="0,0,1,0" Padding="7,12">
+          <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <StackPanel Name="Rail" Spacing="6"/>
+          </ScrollViewer>
+        </Border>
+        <Grid Grid.Column="1" Background="{DynamicResource Frame}" RowDefinitions="*,Auto">
+          <ui:CanvasView Name="Picture" FlowDirection="LeftToRight" Focusable="True" ClipToBounds="True" AutomationProperties.Name="{DynamicResource UICanvas}"/>
+          <Border Name="OriginalLabel" IsVisible="False" Background="#E6101519" CornerRadius="7" Margin="16" Padding="12,6" HorizontalAlignment="Center" VerticalAlignment="Top">
+            <TextBlock Foreground="White" Text="{DynamicResource UIOriginal}"/>
+          </Border>
+          <Border Grid.Row="1" HorizontalAlignment="Center" Margin="8,0,8,12" Padding="4" CornerRadius="9" Background="{DynamicResource Surface}" BorderBrush="{DynamicResource Line}" BorderThickness="1">
+            <StackPanel Name="ZoomControls" Orientation="Horizontal" Spacing="3" FlowDirection="LeftToRight">
+              <Button Name="ZoomOut" Classes="flat" AutomationProperties.Name="{DynamicResource UIZoomOut}" ToolTip.Tip="{DynamicResource UIZoomOut}"><ui:Glyph Kind="minus" Width="15" Height="15"/></Button>
+              <Button Name="ZoomValue" AutomationProperties.Name="{DynamicResource UIActual}" Classes="flat" MinWidth="67" ToolTip.Tip="{DynamicResource UIActualTip}"/>
+              <Button Name="ZoomIn" Classes="flat" AutomationProperties.Name="{DynamicResource UIZoomIn}" ToolTip.Tip="{DynamicResource UIZoomIn}"><ui:Glyph Kind="plus" Width="15" Height="15"/></Button>
+              <Border Width="1" Margin="5,6" Background="{DynamicResource Line}"/>
+              <Button Name="Fit" AutomationProperties.Name="{DynamicResource UIFitImage}" Classes="flat" ToolTip.Tip="{DynamicResource UIFitTip}">
+                <StackPanel Orientation="Horizontal" Spacing="7"><ui:Glyph Kind="fit"/><TextBlock Name="FitCaption" Text="{DynamicResource UIFit}"/></StackPanel>
+              </Button>
+            </StackPanel>
+          </Border>
+        </Grid>
+        <Border Grid.Column="2" Name="Inspector" Width="306" BorderBrush="{DynamicResource Line}" BorderThickness="1,0,0,0" Background="{DynamicResource Surface}">
+          <Grid RowDefinitions="Auto,*,Auto">
+            <TextBlock Name="PanelHeading" Text="{DynamicResource UISelect}" Margin="18,16,18,10" FontSize="{DynamicResource Type20}" FontWeight="SemiBold"/>
+            <ScrollViewer Grid.Row="1" Name="PanelScroll">
+              <StackPanel Margin="18,6,18,18" Spacing="16">
+                <StackPanel Name="Options" Spacing="13"/>
+                <Border Height="1" Background="{DynamicResource Line}"/>
+                <Expander Name="ObjectExpander" Header="{DynamicResource UIObjects}" IsExpanded="True" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" Padding="0" Background="Transparent" BorderThickness="0">
+                  <StackPanel Name="ObjectItems" Spacing="6"/>
+                </Expander>
+              </StackPanel>
+            </ScrollViewer>
+            <Grid Grid.Row="2" Name="SessionBar" IsVisible="False" ColumnDefinitions="*,*" ColumnSpacing="10" Margin="16,10,16,16">
+              <Button Name="Discard" Classes="wide" Content="{DynamicResource UICancel}" ToolTip.Tip="{DynamicResource UICancelTip}"/>
+              <Button Grid.Column="1" Name="Apply" Classes="wide primary" Content="{DynamicResource UIApply}" ToolTip.Tip="{DynamicResource UIApplyTip}"/>
+            </Grid>
+          </Grid>
+        </Border>
+      </Grid>
+    </Grid>
+    <Border Name="Footer" Grid.Row="2" BorderBrush="{DynamicResource Line}" BorderThickness="0,1,0,0" Padding="16,6" Background="{DynamicResource Surface}">
+      <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="16">
+        <TextBlock Name="SizeStatus" FlowDirection="LeftToRight" Classes="muted" Text="{DynamicResource UIApp}" VerticalAlignment="Center"/>
+        <TextBlock Grid.Column="1" Name="Message" AutomationProperties.LiveSetting="Polite" Classes="muted" VerticalAlignment="Center" HorizontalAlignment="Center" TextTrimming="CharacterEllipsis"/>
+        <StackPanel Name="States" Grid.Column="2" Orientation="Horizontal" Spacing="14" IsVisible="False">
+          <TextBlock Name="ProjectStatus" Classes="muted" Text="{Binding ProjectState}" VerticalAlignment="Center"/>
+          <Button Name="Recovery" AutomationProperties.LiveSetting="Polite" Classes="flat" Content="{Binding Recovery}" Foreground="{DynamicResource Accent}" Padding="3,0" FontSize="{DynamicResource Type12}" MinHeight="21" ToolTip.Tip="{DynamicResource UIRetrySave}"/>
+        </StackPanel>
+      </Grid>
+    </Border>
+    <Border Grid.RowSpan="3" Name="BusyPanel" Background="#990A1118" IsVisible="False">
+      <Border Background="{DynamicResource Surface}" CornerRadius="16" Padding="28" Width="310" VerticalAlignment="Center" HorizontalAlignment="Center">
+        <StackPanel Spacing="18">
+          <TextBlock Name="BusyText" TextWrapping="Wrap" AutomationProperties.LiveSetting="Polite" Classes="section" HorizontalAlignment="Center"/>
+          <ProgressBar IsIndeterminate="True" Height="5"/>
+          <Button Name="CancelWork" Content="{DynamicResource UICancel}" HorizontalAlignment="Center"/>
+        </StackPanel>
+      </Border>
+    </Border>
+  </Grid>
+</Window>

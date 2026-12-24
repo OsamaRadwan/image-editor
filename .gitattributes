@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.sh text eol=lf
+*.ps1 text eol=lf
+*.ttf binary
+*.ico binary
+*.png binary
+*.imedproj binary
+
+# Preserve original bytes in external notices, lockfiles and the specification.
+packaging/Notices/** -text
+packages.lock.json -text
+docs/Specification.md -text

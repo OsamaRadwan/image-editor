@@ -1,0 +1,187 @@
+{
+  "version": "1.0.0",
+  "specificationSha256": "d52587ea3959e3a5aea0a51e5c90f0829626a367ffe4e36865e1da874e27c5e5",
+  "windowsManifestSha256": "17cc500c83759b36774a69585609d9614935665e1691c102412a71a52bd357a8",
+  "packages": {
+    "ImageEditor-1.0.0-linux-x64.tar.gz": {
+      "sha256": "c38a237cd2bbb92884794723a0da2b79dcc8dd88b19512e384308537dadcf72a",
+      "downloadBytes": 52330889,
+      "payloadFiles": 238,
+      "payloadBytes": 124113365
+    },
+    "ImageEditor-1.0.0-win-x64.zip": {
+      "sha256": "8cddebd3d6fb0ba1395a3fa46eb5072cc33ba301a6cc95b0b0479ea158e1b9ed",
+      "downloadBytes": 54592605,
+      "payloadFiles": 237,
+      "payloadBytes": 127039896
+    },
+    "ImageEditor-Setup.exe": {
+      "sha256": "d92aadc3c8d0d193462c886742fda445b5f96a56e9373dc30b03faa7527bf0bb",
+      "downloadBytes": 42483727,
+      "payloadFiles": 237,
+      "payloadBytes": 127039896
+    }
+  },
+  "results": {
+    "12MP": {
+      "pairs": [
+        {
+          "first": {
+            "Method": "full",
+            "PixelsMiB": 45.78,
+            "PeakMiB": 152.62,
+            "Milliseconds": 473.45,
+            "RasterSha256": "8FAC7468F4E42654C9648FF7569EFC7AEB511F40BCED7E77C2FA60F0823FEAC2",
+            "JpegSha256": "E0D980095E7A970A89AECE82B36A69298DD2F45EDAE2A293867E0F462EA72F17"
+          },
+          "second": {
+            "Method": "rows",
+            "PixelsMiB": 0,
+            "PeakMiB": 138.34,
+            "Milliseconds": 462.34,
+            "RasterSha256": "8FAC7468F4E42654C9648FF7569EFC7AEB511F40BCED7E77C2FA60F0823FEAC2",
+            "JpegSha256": "E0D980095E7A970A89AECE82B36A69298DD2F45EDAE2A293867E0F462EA72F17"
+          }
+        },
+        {
+          "first": {
+            "Method": "rows",
+            "PixelsMiB": 0,
+            "PeakMiB": 138.25,
+            "Milliseconds": 485.69,
+            "RasterSha256": "8FAC7468F4E42654C9648FF7569EFC7AEB511F40BCED7E77C2FA60F0823FEAC2",
+            "JpegSha256": "E0D980095E7A970A89AECE82B36A69298DD2F45EDAE2A293867E0F462EA72F17"
+          },
+          "second": {
+            "Method": "full",
+            "PixelsMiB": 45.78,
+            "PeakMiB": 152.54,
+            "Milliseconds": 453.36,
+            "RasterSha256": "8FAC7468F4E42654C9648FF7569EFC7AEB511F40BCED7E77C2FA60F0823FEAC2",
+            "JpegSha256": "E0D980095E7A970A89AECE82B36A69298DD2F45EDAE2A293867E0F462EA72F17"
+          }
+        },
+        {
+          "first": {
+            "Method": "full",
+            "PixelsMiB": 45.78,
+            "PeakMiB": 152.48,
+            "Milliseconds": 482.34,
+            "RasterSha256": "8FAC7468F4E42654C9648FF7569EFC7AEB511F40BCED7E77C2FA60F0823FEAC2",
+            "JpegSha256": "E0D980095E7A970A89AECE82B36A69298DD2F45EDAE2A293867E0F462EA72F17"
+          },
+          "second": {
+            "Method": "rows",
+            "PixelsMiB": 0,
+            "PeakMiB": 139.68,
+            "Milliseconds": 438.36,
+            "RasterSha256": "8FAC7468F4E42654C9648FF7569EFC7AEB511F40BCED7E77C2FA60F0823FEAC2",
+            "JpegSha256": "E0D980095E7A970A89AECE82B36A69298DD2F45EDAE2A293867E0F462EA72F17"
+          }
+        },
+        {
+          "first": {
+            "Method": "rows",
+            "PixelsMiB": 0,
+            "PeakMiB": 140.71,
+            "Milliseconds": 407.14,
+            "RasterSha256": "8FAC7468F4E42654C9648FF7569EFC7AEB511F40BCED7E77C2FA60F0823FEAC2",
+            "JpegSha256": "E0D980095E7A970A89AECE82B36A69298DD2F45EDAE2A293867E0F462EA72F17"
+          },
+          "second": {
+            "Method": "full",
+            "PixelsMiB": 45.78,
+            "PeakMiB": 152.57,
+            "Milliseconds": 443.34,
+            "RasterSha256": "8FAC7468F4E42654C9648FF7569EFC7AEB511F40BCED7E77C2FA60F0823FEAC2",
+            "JpegSha256": "E0D980095E7A970A89AECE82B36A69298DD2F45EDAE2A293867E0F462EA72F17"
+          }
+        }
+      ],
+      "medianPeakMiB": {
+        "full": 152.555,
+        "rows": 139.01
+      }
+    },
+    "48MP": {
+      "pairs": [
+        {
+          "first": {
+            "Method": "full",
+            "PixelsMiB": 183.11,
+            "PeakMiB": 436.98,
+            "Milliseconds": 1570.73,
+            "RasterSha256": "75708EF58F90B2451233C164D7ED17047CECD24F3EB05DD0EE6F8E9E08E02FE1",
+            "JpegSha256": "139F319354E7FAAF49D8BEAF48DA624CFE453764B56719AF219134CF60613A7D"
+          },
+          "second": {
+            "Method": "rows",
+            "PixelsMiB": 0,
+            "PeakMiB": 386.23,
+            "Milliseconds": 1557.07,
+            "RasterSha256": "75708EF58F90B2451233C164D7ED17047CECD24F3EB05DD0EE6F8E9E08E02FE1",
+            "JpegSha256": "139F319354E7FAAF49D8BEAF48DA624CFE453764B56719AF219134CF60613A7D"
+          }
+        },
+        {
+          "first": {
+            "Method": "rows",
+            "PixelsMiB": 0,
+            "PeakMiB": 385.94,
+            "Milliseconds": 1531.16,
+            "RasterSha256": "75708EF58F90B2451233C164D7ED17047CECD24F3EB05DD0EE6F8E9E08E02FE1",
+            "JpegSha256": "139F319354E7FAAF49D8BEAF48DA624CFE453764B56719AF219134CF60613A7D"
+          },
+          "second": {
+            "Method": "full",
+            "PixelsMiB": 183.11,
+            "PeakMiB": 436.76,
+            "Milliseconds": 1591.03,
+            "RasterSha256": "75708EF58F90B2451233C164D7ED17047CECD24F3EB05DD0EE6F8E9E08E02FE1",
+            "JpegSha256": "139F319354E7FAAF49D8BEAF48DA624CFE453764B56719AF219134CF60613A7D"
+          }
+        },
+        {
+          "first": {
+            "Method": "full",
+            "PixelsMiB": 183.11,
+            "PeakMiB": 436.88,
+            "Milliseconds": 1506.75,
+            "RasterSha256": "75708EF58F90B2451233C164D7ED17047CECD24F3EB05DD0EE6F8E9E08E02FE1",
+            "JpegSha256": "139F319354E7FAAF49D8BEAF48DA624CFE453764B56719AF219134CF60613A7D"
+          },
+          "second": {
+            "Method": "rows",
+            "PixelsMiB": 0,
+            "PeakMiB": 385.86,
+            "Milliseconds": 1465.75,
+            "RasterSha256": "75708EF58F90B2451233C164D7ED17047CECD24F3EB05DD0EE6F8E9E08E02FE1",
+            "JpegSha256": "139F319354E7FAAF49D8BEAF48DA624CFE453764B56719AF219134CF60613A7D"
+          }
+        },
+        {
+          "first": {
+            "Method": "rows",
+            "PixelsMiB": 0,
+            "PeakMiB": 386.15,
+            "Milliseconds": 1513.37,
+            "RasterSha256": "75708EF58F90B2451233C164D7ED17047CECD24F3EB05DD0EE6F8E9E08E02FE1",
+            "JpegSha256": "139F319354E7FAAF49D8BEAF48DA624CFE453764B56719AF219134CF60613A7D"
+          },
+          "second": {
+            "Method": "full",
+            "PixelsMiB": 183.11,
+            "PeakMiB": 436.91,
+            "Milliseconds": 1489.11,
+            "RasterSha256": "75708EF58F90B2451233C164D7ED17047CECD24F3EB05DD0EE6F8E9E08E02FE1",
+            "JpegSha256": "139F319354E7FAAF49D8BEAF48DA624CFE453764B56719AF219134CF60613A7D"
+          }
+        }
+      ],
+      "medianPeakMiB": {
+        "full": 436.895,
+        "rows": 386.04499999999996
+      }
+    }
+  }
+}

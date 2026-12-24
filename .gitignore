@@ -1,0 +1,17 @@
+**/bin/
+**/obj/
+.local/
+artifacts/
+dist/
+dist-preview-*/
+.vs/
+*.user
+*.suo
+*.log
+*.imedproj
+!tests/Fixtures/preview-v0.1.imedproj
+*.tmp
+*.zip
+*.tar.gz
+*.exe
+*.lnk

@@ -1,0 +1,54 @@
+Image Editor 1.0.0
+
+Windows 11 x64
+Run ImageEditor-Setup.exe to install for your Windows account. Choose whether
+to add shortcuts or list the editor in Open with for .imedproj files. The ZIP
+is portable. Extract the complete ImageEditor folder and run ImageEditor.exe.
+Both packages include their own runtime. This build is unsigned. Check the
+download against SHA256SUMS.txt before opening it.
+
+Linux x64
+On Ubuntu 24.04 or Debian 13, use a GNOME X11 session or XWayland. Extract the
+archive, open the ImageEditor folder and run ./ImageEditor. The app uses X11.
+A Wayland session needs XWayland enabled. With graphics issues, try
+./ImageEditor --software. On Windows the same option works with ImageEditor.exe.
+
+The archive includes .NET, Skia and HarfBuzz. The desktop provides glibc, ICU,
+OpenSSL, X11 libraries, Fontconfig, FreeType, system fonts, D-Bus and a file
+picker (desktop portal or GTK 3). For optional user integration install
+desktop-file-utils and shared-mime-info. Run ./install-launcher.sh in the
+extracted folder to register a menu entry and project type. Leave that folder
+in place. Run ./install-launcher.sh --remove before moving or removing it.
+
+First edit
+Open a still JPEG, PNG, WebP or BMP file. Press Ctrl+O, drag a local file onto
+the editor or paste an image with Ctrl+V. Paste into a text field to enter text.
+Use Apply to commit Crop, Adjust, Filters or Text, or Cancel to return to the
+previous edit. Draw and Shapes finish when you release the pointer. Use Select
+to move, resize and restyle objects. Double-click a text object to edit it.
+Use the View menu for display options including Arabic and high contrast.
+
+Ctrl+S saves a portable .imedproj with the entire original, even outside the
+crop, plus editable text and drawing objects. It may contain original metadata.
+Use a flattened export when sharing only the finished image. Ctrl+Shift+E
+exports PNG, JPEG or WebP. Ctrl+Shift+C copies the committed image at crop size.
+A smaller image is available when the full output exceeds available memory.
+Dimensions are confirmed before reducing an image. Exports never save a project.
+
+Ctrl+Z and Ctrl+Y undo and redo edits. Ctrl+0 fits the image. Use Space and
+drag to pan. Compare shows the fitted original. Ctrl+W returns to Home.
+Adjust the tool controls with the keyboard or use the object list for precise
+editing. The editor works offline, with no account or background updater.
+
+Recovery and updates
+Wait for Recovery saved before relying on the latest committed edit. Unsaved
+tool previews and undo history do not survive a restart. Keep your own backups.
+Manage private recovery copies from Home. Clearing the cache keeps drafts.
+Recovery is under %LOCALAPPDATA%\ImageEditor\Data on Windows, or
+$XDG_DATA_HOME/image-editor (default ~/.local/share/image-editor) on Linux.
+
+Close the application before an update. Use the newer Windows setup or extract
+a new complete folder. Keep your previous download in case you need to roll
+back. Remove Windows setup installations using Installed apps. For a portable
+copy, remove the extracted folder after moving out any work you saved there.
+Uninstall leaves settings, private recovery data and separately saved files.

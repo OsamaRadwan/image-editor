@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RuntimeIdentifiers>win-x64</RuntimeIdentifiers>
+    <PublishReadyToRun>false</PublishReadyToRun>
+    <OutputType>Exe</OutputType>
+    <UseWPF>true</UseWPF>
+    <EditorBin Condition="'$(EditorBin)' == ''">$(ArtifactsPath)/verify-win-x64</EditorBin>
+  </PropertyGroup>
+  <!-- Exercise the actual published Win32 bridge with a second Windows program.
+       The WPF reference and the headless driver only belong to this test. -->
+  <ItemGroup>
+    <Reference Include="$(EditorBin)/ImageEditor.dll;$(EditorBin)/Editor.Engine.dll;$(EditorBin)/Avalonia*.dll;$(EditorBin)/MicroCom.Runtime.dll;$(EditorBin)/SkiaSharp.dll;$(EditorBin)/HarfBuzzSharp.dll"/>
+    <None Include="$(EditorBin)/libSkiaSharp.dll;$(EditorBin)/libHarfBuzzSharp.dll" Link="%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../Fixtures/edges.png;../../Fixtures/rgb24.bmp;../../Fixtures/rgba32.bmp;../../Fixtures/indexed.bmp;../../Fixtures/mono.bmp" Link="%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest"/>
+  </ItemGroup>
+  <Target Name="RequirePublishedTests" BeforeTargets="ResolveReferences">
+    <Error Condition="!Exists('$(EditorBin)/Avalonia.Headless.dll')" Text="Run the Windows test publish first or set EditorBin to the published test directory."/>
+  </Target>
+</Project>

@@ -1,0 +1,82 @@
+{
+  "pillow": "13.0.0",
+  "p3": [
+    [
+      184,
+      65,
+      113
+    ],
+    [
+      23,
+      183,
+      148
+    ],
+    [
+      255,
+      208,
+      16
+    ],
+    [
+      0,
+      102,
+      253
+    ]
+  ],
+  "raw": [
+    [
+      170,
+      73,
+      112
+    ],
+    [
+      85,
+      180,
+      150
+    ],
+    [
+      253,
+      210,
+      74
+    ],
+    [
+      25,
+      100,
+      244
+    ]
+  ],
+  "sha256": {
+    "display-p3.jpg": "c963d69743c7f9ddd0013b30bd6e3e1c9c25fe6ad060338f795853c4274379d1",
+    "display-p3.png": "9c98d7d65e3768013be1f4aac145e67003401268efab239c3be6af4b8749dc4b",
+    "display-p3.webp": "df367c6f8bd988faf2233b075686c5f473d4024983f1127f1f80d82445c4df20",
+    "edges.png": "e3a538438e48667e205cae0b25ea7c6e23aee71fdca4b011b97c7c58f36e28d2",
+    "edges.webp": "b38aa9223698387d7090cdec3304bdf2a885949ea47484ce205318f96d2b854e",
+    "gray.jpg": "ac55907506bedd6cd40d57af85590e16352e14c05002f4098d22fc9573a2188e",
+    "indexed.bmp": "b686eee1fc9f70947e5f6304b9ab799802b4e5011f190337b35b9c3da6b81517",
+    "indexed.png": "8699dd25a1c717e5e5b1c50ca4acb0646a94840c250487e5043b4261b374b1a5",
+    "lossy.webp": "6ca32aa2605aed52cb36b86bf3fcc370a438c06db62d5c2c1ac7576fcaa34f08",
+    "mono.bmp": "d86c2d5fee82a7dd49108f72c9eb33425b92e3459c8e3abc1ca24af31923733d",
+    "progressive.jpg": "398dd7b96af20f80fe24ba6ee072445e403a47212e9c5156b057d65170ad1340",
+    "reject-16bit.png": "951267c338e3b54b9c5fbb76ae6a87302a9747ad6c0bc5eded9b1181c25e9745",
+    "reject-animated.gif": "e5c821d2da1305c26507307f6e34898646859ed5c99e424c34655336b71d671e",
+    "reject-animated.png": "389be976713541c14725a34e268e6fcab46ea58e62106eacba93146ea1dba624",
+    "reject-animated.webp": "171a3a51ee2ef13121073dda4d6dbb469d067cf87ea0d44736ae6710e3dff771",
+    "reject-bad-crc.png": "13aad24b2f32642980367e2bc541498341fe0de0a93af4fc3db4e221c2c03cc9",
+    "reject-cmyk.jpg": "96f64fdb6d875647cf2fd53cfd0f92efcc383980335d03eaf1533c301ac449ac",
+    "reject-hdr.jpg": "d54ec8379e3306e0a2840a0a04ae81d6871738ef32529163f95ff4e8c1285d56",
+    "reject-hdr.png": "d7452c54948eb02f10811e3deb62105ea340cf8b62edd407483217cbe5910289",
+    "reject-icc.jpg": "82154979d1a95ea33d83f9e6b145881e3882693f6e6b5feb978eeec2a3c24256",
+    "reject-interrupted.jpg": "8959bb4a0ee04f73f4fbba8b9b22f97a7d7025a3d6701d40cdc76066a807a9bd",
+    "reject-mpo.jpg": "435cb72b7e0baf2c77679948bfd1746090952c33b59798a2b2e671fafab5461e",
+    "reject-profile-large.png": "c2071e086f69fb5fe71f4ec6fda3e9fade5700e6dfe71e84b9043a3c035f77a7",
+    "reject-profile.png": "d2855c6b89ed10ec24bebf801b996c7b5b042882413fa1db795f1b7d40bacd0c",
+    "reject-second.jpg": "52b16d36a894c7ea07661707fb2c39ae504cae2d8c415870fbd315ba1ef9d64f",
+    "reject-segment.jpg": "de8bef612dc58ff2ce10dd1ce87e3bf42ed15e08f5fde2fa2bb3a0d659ae41a8",
+    "reject-tiff.tif": "3315054805739f0d00d50557c9982f216c87543bd64aed11bdc2ea3be4adccd7",
+    "reject-truncated.jpg": "d017b8ff577980a0925796507fa5f435f6a96bcf8b77ea0510931ae16eb5d8cd",
+    "reject-truncated.webp": "62c7036554b7cafed15a4a949af627d73cb64d720d3dabc432eb3a3f55d1aab3",
+    "rgb24.bmp": "e51cc88a6baaf6e0ac4c9bd61018d29e6c4b12104271f0531716c1ee8906df3f",
+    "rgba32.bmp": "fea9b29a9391fdf5fbdc3c79f9ed35466ffad07e0c169b9acbb1e3ffb4180d7e",
+    "srgb-cicp.png": "2affc7cfb78cb078c4dcb81fba87348fc03753d0d0bb201e133937fafa3fbf86",
+    "srgb.png": "4aa4c3376c9031197ab6f88d69b7f2eb4ed4b5dab7fe8f8332a206e3d41ad400"
+  }
+}
