@@ -1,8 +1,8 @@
 # Image Editor 1.0.0
 
-**Local release candidate · Windows 11 and Linux x64 · 20 December 2026**
+**[Version 1.0.0 on GitHub](https://github.com/OsamaRadwan/image-editor/releases/tag/v1.0.0) · Windows 11 and Linux x64**
 
-This build includes the editor, private runtime, fonts, setup and portable packages. It is available for local use. Read the [acceptance results](Validation.md) and [measurements](Performance.md) before distributing it. Pan and zoom timing and physical-device qualification remain open.
+The installer and Linux archive include the runtime and fonts. Editing works offline. The [acceptance results](Validation.md) and [measurements](Performance.md) describe the remaining hardware, accessibility and performance checks.
 
 ## Highlights
 
@@ -22,19 +22,17 @@ This build includes the editor, private runtime, fonts, setup and portable packa
 
 | System | File | Installation |
 | --- | --- | --- |
-| Windows 11 x64 | [ImageEditor-Setup.exe](../dist/ImageEditor-Setup.exe) | Close the editor and run the setup as your normal user. The default folder is `%LOCALAPPDATA%\Programs\Image Editor`. Select the shortcuts and optional **Open with** entry for project files. |
-| Windows 11 x64 | [Portable ZIP](../dist/ImageEditor-1.0.0-win-x64.zip) | Extract the entire `ImageEditor` directory to a user-writable folder and open `ImageEditor.exe`. |
-| Ubuntu 24.04 LTS or Debian 13 GNOME x64 | [Linux archive](../dist/ImageEditor-1.0.0-linux-x64.tar.gz) | Extract the archive and run `./ImageEditor` in the extracted directory. For the optional menu and project file association run `./install-launcher.sh` there. Keep the extracted folder in place. |
+| Windows 11 x64 | [ImageEditor-Setup.exe](https://github.com/OsamaRadwan/image-editor/releases/download/v1.0.0/ImageEditor-Setup.exe) | Close the editor and run the setup as your normal user. The default folder is `%LOCALAPPDATA%\Programs\Image Editor`. Select the shortcuts and optional **Open with** entry for project files. |
+| Ubuntu 24.04 LTS or Debian 13 GNOME x64 | [Linux archive](https://github.com/OsamaRadwan/image-editor/releases/download/v1.0.0/ImageEditor-1.0.0-linux-x64.tar.gz) | Extract the archive and run `./ImageEditor` in the extracted directory. For the optional menu and project file association run `./install-launcher.sh` there. Keep the extracted folder in place. |
 
-All three packages include .NET 10.0.16. Windows builds are unsigned. There was no configured signing identity for this build. Compare the file with [SHA256SUMS.txt](../dist/SHA256SUMS.txt) obtained from a trusted copy of this release. Checksums detect changes to files. They do not authenticate the publisher.
+Both downloads include .NET 10.0.16. **The Windows installer is unsigned.** Save [SHA256SUMS.txt](https://raw.githubusercontent.com/OsamaRadwan/image-editor/v1.0.0/docs/SHA256SUMS.txt) in the same folder as your download. Compare the SHA-256 hash with the matching entry. The hash lets you detect changes to the file. It cannot authenticate the publisher.
 
-The Windows installer checks the length of the selected folder before writing any app files. If a deeply nested folder is too long, go back and choose a shorter path or keep the suggested location. When extracting the ZIP, choose a short path as well.
+If the installer reports a long destination path, choose a shorter folder or keep the default. You can also [build the portable Windows ZIP from source](../README.md#build-from-source).
 
 On Windows use PowerShell in the download directory.
 
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath .\ImageEditor-Setup.exe
-Get-FileHash -Algorithm SHA256 -LiteralPath .\ImageEditor-1.0.0-win-x64.zip
 ```
 
 On Linux use a fresh directory for each version. These commands assume the archive and checksum file are in the current directory.

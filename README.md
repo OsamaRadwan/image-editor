@@ -2,18 +2,18 @@
 
 A local, reversible still-image editor for Windows 11 x64 and Linux x64. Open a photo, crop or adjust it, add editable text and drawings, then save a portable project or export a finished image. The app includes English and Arabic interfaces and the fonts it needs for annotations. Editing works offline.
 
-## Get started
+## Download version 1.0.0
 
-| Download | How to run |
-| --- | --- |
-| [Windows setup](dist/ImageEditor-Setup.exe) | Run the installer as your normal user. Desktop shortcut and Open with are optional. |
-| [Windows portable ZIP](dist/ImageEditor-1.0.0-win-x64.zip) | Extract the entire folder and run `ImageEditor.exe`. A ready-to-run [local copy](dist/Windows/ImageEditor.exe) accompanies the ZIP. |
-| [Linux archive](dist/ImageEditor-1.0.0-linux-x64.tar.gz) | Extract and run `./ImageEditor` in the resulting folder. The desktop needs X11 or XWayland. |
-| [SHA-256 checksums](dist/SHA256SUMS.txt) | Check the exact file you downloaded. The Windows files are unsigned. |
+| Platform | Download | Getting started |
+| --- | --- | --- |
+| Windows 11 x64 | [Windows setup](https://github.com/OsamaRadwan/image-editor/releases/download/v1.0.0/ImageEditor-Setup.exe) · 40.52 MiB | Run `ImageEditor-Setup.exe` as your normal user. The installer is unsigned. |
+| Linux x64 | [Linux package](https://github.com/OsamaRadwan/image-editor/releases/download/v1.0.0/ImageEditor-1.0.0-linux-x64.tar.gz) · 49.91 MiB | Extract the archive, open the `ImageEditor` folder and run `./ImageEditor`. Use X11 or XWayland. |
 
-**Local release candidate.** The [acceptance report](docs/Validation.md) covers all 20 requirements. Of 32 acceptance cases, 23 passed and 9 need further testing. See the [release notes](docs/Release-notes.md) for setup, updates and formats, and the [performance report](docs/Performance.md) for measured results and missed targets.
+Both packages include the runtime and fonts. See the [GitHub release](https://github.com/OsamaRadwan/image-editor/releases/tag/v1.0.0), [SHA-256 checksums](docs/SHA256SUMS.txt) and [installation instructions](docs/Release-notes.md#choose-a-package).
 
-To test both Windows downloads on a disconnected PC, use the [Windows check kit](artifacts/ImageEditor-1.0.0-Windows-checks.zip) and [checklist](docs/Windows-checks.md). The kit uses the PowerShell included with Windows. The [test instructions](docs/Testing.md#recheck-an-installed-copy-without-a-developer-sdk) explain how to verify or rebuild it.
+**Known limitations.** Pan and zoom missed the frame timing target. If a Windows file dialog stalls with NVDA, press **Ctrl+,** and enable **Enter file paths directly**. The [acceptance report](docs/Validation.md) records 23 passed cases and 9 partial cases. The [performance report](docs/Performance.md) covers 11 configurations.
+
+Developers can [build a portable Windows ZIP](#build-from-source) and [prepare the Windows test kit](docs/Testing.md#recheck-an-installed-copy-without-a-developer-sdk).
 
 ![Home screen and recovery drafts](docs/Home.png)
 

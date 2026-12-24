@@ -24,7 +24,7 @@ These results describe the available laptop and virtual desktops. Physical 4 GiB
 | Windows ZIP | 52.06 MiB | 121.15 MiB | Pass |
 | Linux tar.gz | 49.91 MiB | 118.36 MiB | Pass |
 
-The limit is 100 MiB compressed per download. Each Windows package contains 237 application files. Linux contains 238, including its entry script. All three include the runtime, fonts and notices. The setup can also install its own uninstaller and optional shortcuts. [Package checksums](../dist/SHA256SUMS.txt) cover the actual downloads.
+The limit is 100 MiB compressed per download. Each Windows package contains 237 application files. Linux contains 238, including its entry script. All three include the runtime, fonts and notices. The setup can also install its own uninstaller and optional shortcuts. The [test records](Results/Validation.json) include checksums for all three packages. The [release checksums](SHA256SUMS.txt) cover the published Windows setup and Linux archive.
 
 ## Timing against the initial targets
 
