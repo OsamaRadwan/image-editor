@@ -15,5 +15,6 @@ dist-preview-*/
 *.tar.gz
 *.deb
 *.x86_64.rpm
+*.AppImage
 *.exe
 *.lnk

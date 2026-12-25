@@ -45,7 +45,7 @@ if [[ $1 == user ]]; then
     timeout 90 image-editor --smoke-test "$project"
     timeout 90 image-editor --smoke-test --software /var/tmp/ie-check/cross.imedproj
     echo 'PASS installed command with normal and software graphics'
-    timeout 120 python3 -B /var/tmp/ie-check/rpm_desktop.py
+    timeout 120 python3 -B /var/tmp/ie-check/package_desktop.py
     exit 0
 fi
 [[ $EUID == 0 ]] || exit 90

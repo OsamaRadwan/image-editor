@@ -1,14 +1,17 @@
-"""Drive only the private X display used by rpm_lifecycle.sh."""
+"""Open a real project on a private desktop in the RPM and AppImage tests."""
 import ctypes as c
 import os
 from pathlib import Path
 import subprocess
+import sys
 import time
 
 
+portable = sys.argv[1:] == ["--appimage"]
+marker = "allow-disposable-appimage-test" if portable else "allow-disposable-rpm-test"
 if (os.getuid() == 0 or os.environ.get("DISPLAY") != ":93"
-        or not Path("/tmp/ie-offline-test").is_file() or not Path("/var/tmp/ie-check/allow-disposable-rpm-test").is_file()):
-    raise SystemExit("This test requires the disposable RPM desktop.")
+        or not Path("/tmp/ie-offline-test").is_file() or not (Path("/var/tmp/ie-check") / marker).is_file()):
+    raise SystemExit("This test requires the disposable package desktop.")
 
 # The raw guest has no window manager. Use its local X11 interfaces directly
 # to focus the editor, send a shortcut and issue a window close request.
@@ -99,10 +102,18 @@ def shortcut(wid, *symbols):
 
 
 project = Path.home() / "my work صور.imedproj"
-subprocess.run(["gio", "launch", "/usr/share/applications/io.github.OsamaRadwan.ImageEditor.desktop",
-                str(project)], check=True, timeout=15)
+if portable:
+    program = Path.home() / "Applications صور" / "My Editor.AppImage"
+    process = subprocess.Popen([program, project.name], cwd=project.parent)
+else:
+    subprocess.run(["gio", "launch", "/usr/share/applications/io.github.OsamaRadwan.ImageEditor.desktop",
+                    str(project)], check=True, timeout=15)
 main = wait_for(lambda names: next((w for w, title in names.items()
                                     if "my work" in title and "Image Editor" in title), None), "project window")
+if portable:
+    mounts = Path("/proc/self/mountinfo").read_text().splitlines()
+    [mount] = [line for line in mounts if "/.mount_" in line and " - fuse." in line]
+    print("PASS live AppImage mount", mount.split(" - ")[1].split()[0], flush=True)
 print("PASS desktop launcher opened a project with spaces and Arabic text in the path", flush=True)
 time.sleep(1.3)
 shortcut(main, 0xFFE3, 0xFFE1, ord("e"))  # Ctrl+Shift+E
@@ -124,3 +135,13 @@ send(display, main, 0, 0, c.byref(event))
 sync(display, 0)
 wait_for(lambda names: main not in names, "window close")
 print("PASS editor closed through the window manager protocol", flush=True)
+if portable:
+    if process.wait(timeout=15) != 0:
+        raise RuntimeError("AppImage returned an error")
+    for _ in range(100):
+        if mount not in Path("/proc/self/mountinfo").read_text().splitlines():
+            break
+        time.sleep(.1)
+    else:
+        raise RuntimeError("AppImage mount survived exit")
+    print("PASS AppImage unmounted on exit", flush=True)

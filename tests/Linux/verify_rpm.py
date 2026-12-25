@@ -109,7 +109,7 @@ def write_bundle(output, project, package, files):
         "edges.png": (fixtures / "edges.png").read_bytes(),
         "cross.imedproj": project.read_bytes(),
         "rpm_lifecycle.sh": Path(__file__).with_name("rpm_lifecycle.sh").read_bytes(),
-        "rpm_desktop.py": Path(__file__).with_name("rpm_desktop.py").read_bytes(),
+        "package_desktop.py": Path(__file__).with_name("package_desktop.py").read_bytes(),
         "allow-disposable-rpm-test": b"Image Editor disposable package tests\n",
     }
     with tarfile.open(output, "x:") as tar:

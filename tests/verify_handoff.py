@@ -403,7 +403,7 @@ def verify_linux_trials(packages):
 
 
 def release_sizes(packages):
-    """Keep the original benchmark inputs separate from the later Linux installers."""
+    """Keep the original benchmark inputs separate from the later Linux packages."""
     archive = "ImageEditor-1.0.0-linux-x64.tar.gz"
     linux = packages[archive]
     labels = {"Windows setup": "ImageEditor-Setup.exe", "Linux tar.gz": archive,
@@ -415,6 +415,7 @@ def release_sizes(packages):
     for label, folder, record, name, runs in (
         ("Linux DEB", "debian", "DebianPackage.json", "image-editor_1.0.0_amd64.deb", 4),
         ("Linux RPM", "rpm", "RpmPackage.json", "image-editor-1.0.0-1.x86_64.rpm", 2),
+        ("Linux AppImage", "appimage", "AppImage.json", "ImageEditor-1.0.0-x86_64.AppImage", 7),
     ):
         info = json.loads((DOCS / "Results" / record).read_text(encoding="utf-8"))
         require(info["version"] == "1.0.0" and info["package"] == name and info["publicAsset"] == base + name
@@ -424,13 +425,15 @@ def release_sizes(packages):
                 label + " release record")
         cases = info["cases"]
         require(len(cases) == len({c["logSha256"] for c in cases}) == runs
-                and all(c["result"] == "Pass" for c in cases), label + " installation results")
+                and all(c["result"] == "Pass" for c in cases), label + " desktop test results")
         directory = DISTRIBUTION / folder
         if directory.exists():
             file = directory / name
             require(file.is_file() and file.stat().st_size == info["downloadBytes"] and sha(file) == info["sha256"],
-                    "Different or missing installer " + name)
-            print("PASS local installer", name)
+                    "Different or missing package " + name)
+            sums = (directory / "SHA256SUMS.txt").read_text(encoding="utf-8").splitlines()
+            require(sums == [info["sha256"] + "  " + name], label + " package checksum file")
+            print("PASS local package", name)
         published[name] = info["sha256"]
         sizes[label] = (info["downloadBytes"], linux["payloadBytes"])
     lines = (DOCS / "SHA256SUMS.txt").read_text(encoding="utf-8").splitlines()
@@ -439,7 +442,7 @@ def release_sizes(packages):
     for path in (PROJECT / "README.md", DOCS / "Release-notes.md"):
         text = path.read_text(encoding="utf-8")
         require(all("](" + base + name + ")" in text for name in published), path.name + " download links")
-    print("PASS all four published checksums, download links and Linux installer records")
+    print("PASS all five published checksums, download links and Linux package records")
     return sizes
 
 
@@ -689,7 +692,7 @@ def verify_records():
     verify_frames(win)
     verify_preview_timing(payloads["ImageEditor-1.0.0-linux-x64.tar.gz"]["sha256"])
     verify_tables(payloads, data["Benchmarks"], data["Endurance"])
-    print("PASS evidence consistency for four public downloads and the local Windows ZIP.")
+    print("PASS evidence consistency for five public downloads and the local Windows ZIP.")
 
 
 if __name__ == "__main__":

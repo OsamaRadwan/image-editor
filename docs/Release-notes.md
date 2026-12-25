@@ -2,7 +2,7 @@
 
 **[Version 1.0.0 on GitHub](https://github.com/OsamaRadwan/image-editor/releases/tag/v1.0.0) · Windows 11 and Linux x64**
 
-The installer and Linux archive include the runtime and fonts. Editing works offline. The [acceptance results](Validation.md) and [measurements](Performance.md) describe the remaining hardware, accessibility and performance checks.
+All packages include the .NET runtime and fonts. Editing works offline. The [acceptance results](Validation.md) and [measurements](Performance.md) describe the remaining hardware, accessibility and performance checks.
 
 ## Highlights
 
@@ -23,6 +23,7 @@ The installer and Linux archive include the runtime and fonts. Editing works off
 | System | File | Installation |
 | --- | --- | --- |
 | Windows 11 x64 | [ImageEditor-Setup.exe](https://github.com/OsamaRadwan/image-editor/releases/download/v1.0.0/ImageEditor-Setup.exe) | Close the editor and run the setup as your normal user. The default folder is `%LOCALAPPDATA%\Programs\Image Editor`. Select the shortcuts and optional **Open with** entry for project files. |
+| Linux x64, single file | [ImageEditor-1.0.0-x86_64.AppImage](https://github.com/OsamaRadwan/image-editor/releases/download/v1.0.0/ImageEditor-1.0.0-x86_64.AppImage) | [Run the AppImage](#run-the-appimage) without installing it or using administrator privileges. |
 | Ubuntu 24.04 LTS or Debian 13, x64 | [image-editor_1.0.0_amd64.deb](https://github.com/OsamaRadwan/image-editor/releases/download/v1.0.0/image-editor_1.0.0_amd64.deb) | [Install with APT](#install-the-linux-deb) to add Image Editor to Applications for all users. |
 | Fedora 44 or AlmaLinux 9, x64 | [image-editor-1.0.0-1.x86_64.rpm](https://github.com/OsamaRadwan/image-editor/releases/download/v1.0.0/image-editor-1.0.0-1.x86_64.rpm) | [Install with DNF](#install-the-linux-rpm) to add Image Editor to Applications for all users. |
 | Linux x64, portable | [Linux archive](https://github.com/OsamaRadwan/image-editor/releases/download/v1.0.0/ImageEditor-1.0.0-linux-x64.tar.gz) | Extract the archive and run `./ImageEditor` in the extracted directory. For the optional menu and project file association run `./install-launcher.sh` there. Keep the extracted folder in place. |
@@ -38,6 +39,31 @@ On Windows use PowerShell in the download directory.
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath .\ImageEditor-Setup.exe
 ```
+
+### Run the AppImage
+
+Download the AppImage and [checksum list](SHA256SUMS.txt) on a Linux desktop with an Intel or AMD 64-bit processor. The AppImage is unsigned. Open a terminal in the download folder and check the file. Continue only if the result is `OK`.
+
+```sh
+grep -F '  ImageEditor-1.0.0-x86_64.AppImage' SHA256SUMS.txt | sha256sum -c -
+```
+
+Grant permission to run the file once. Launch it as your normal user.
+
+```sh
+chmod +x ImageEditor-1.0.0-x86_64.AppImage
+./ImageEditor-1.0.0-x86_64.AppImage
+```
+
+You can move the file to a folder such as `~/Applications`. To open an image or project, add its path in quotes after the command. Use `--software` if graphics initialization fails. The AppImage uses the same drafts and settings as the other Linux packages. It leaves your menu and default apps unchanged.
+
+Normal launch uses FUSE. If your system cannot mount the file, use the [extract-and-run option](https://docs.appimage.org/user-guide/troubleshooting/fuse.html#extract-and-run-type-2-appimages).
+
+```sh
+./ImageEditor-1.0.0-x86_64.AppImage --appimage-extract-and-run
+```
+
+This option can leave about 119 MiB in a temporary folder. Both launch methods need [Linux desktop components](#linux-desktop-components), including X11 or XWayland. See the [AppImage test results](Results/AppImage.json) for the tested environments.
 
 ### Install the Linux .deb
 
@@ -147,6 +173,10 @@ Wait for **Recovery saved** before relying on the latest applied edit. An unfini
 Both Windows packages use `%LOCALAPPDATA%\ImageEditor`. Linux uses `image-editor` under the XDG data, configuration, state and cache directories. The [project format guide](Project-format.md) details the folders, limits, recovery and compatibility rules.
 
 ## Update, roll back or uninstall
+
+For the AppImage, save your work and close the editor. To update, download and verify the new file and make it executable. Keep the old file until you have checked the new version. To remove it, delete the AppImage. Projects, exports, preferences and drafts remain in place.
+
+For the other packages, follow these steps.
 
 1. Save your project, close the app and keep the prior package. Back up important projects and recovery data before changing versions.
 2. Run the newer Windows setup, install the new local `.deb` with APT or `.rpm` with DNF, or extract a fresh portable folder. For the portable Linux archive, use `./install-launcher.sh --remove` in the old directory before registering the new one.

@@ -499,13 +499,58 @@ fi
 bash rpm_lifecycle.sh remove
 ```
 
-AlmaLinux uses required dependencies only. Fedora includes recommended dependencies. Both include the packaged README even if the container image normally omits documentation. The installed app runs as the test user with no network connection. The [desktop test](../tests/Linux/rpm_desktop.py) uses Xvfb or a headless Weston session with XWayland, opens a project through GIO, opens and dismisses the export dialog and closes the editor. The removal test checks that registration is gone and verifies five existing user files by checksum.
+AlmaLinux uses required dependencies only. Fedora includes recommended dependencies. Both include the packaged README even if the container image normally omits documentation. The installed app runs as the test user with no network connection. The [desktop test](../tests/Linux/package_desktop.py) uses Xvfb or a headless Weston session with XWayland, opens a project through GIO, opens and dismisses the export dialog and closes the editor. The removal test checks that registration is gone and verifies five existing user files by checksum.
+
+## AppImage checks
+
+Use a regular account on x86_64 Linux with Python 3.11 or later. Supply the original `dist/ImageEditor-1.0.0-linux-x64.tar.gz` and its entry in `dist/SHA256SUMS.txt`. On Debian 13 or Ubuntu 24.04, these commands install the build and inspection tools.
+
+```sh
+sudo apt update
+sudo apt install python3 ca-certificates file desktop-file-utils squashfs-tools
+```
+
+Build and inspect the executable from the project root.
+
+```sh
+python3 -B packaging/build_appimage.py
+python3 -B tests/Linux/verify_appimage.py --release
+```
+
+The [builder](../packaging/build_appimage.py) verifies the archive, its internal manifest and the Linux launcher. It downloads [appimagetool 1.9.1](https://github.com/AppImage/appimagetool/releases/tag/1.9.1) and the [type 2 runtime](https://github.com/AppImage/type2-runtime/tree/fedfad51acc2860b2916a1eef32ba4a500ff31ef). Both must match the pinned SHA-256 digests. It uses the tool's extraction mode, so the build does not need FUSE. The [AppDir](https://docs.appimage.org/reference/appdir.html) includes the application, a relative launcher, translated desktop entry, icon, MIME data and the [runtime license](../packaging/appimage/runtime-LICENSE.txt).
+
+For an offline build, pass `--tools /path/to/tools` with the verified files `appimagetool-x86_64.AppImage` and `runtime-x86_64` in that folder. Keep these files when reproducing a release. The upstream continuous runtime download can change. The builder rejects different bytes. The [results](Results/AppImage.json) record both hashes and the signing key used to verify the upstream runtime. The final AppImage is unsigned.
+
+The [verifier](../tests/Linux/verify_appimage.py) uses `unsquashfs` to inspect the file without executing it. It checks the runtime, internal links, file modes, metadata and every application file against the Linux archive. Use `--release` to check the published hashes and seven test records. Omit it for a new candidate. A separate build can use the same fresh `--output` directory on both commands.
+
+### Exercise the downloaded AppImage
+
+Place the public download and its single matching line from the [checksum list](SHA256SUMS.txt) in `dist/appimage`, naming the checksum file `SHA256SUMS.txt`. Use the synthetic Windows test project to create the test bundle.
+
+```sh
+python3 -B tests/Linux/verify_appimage.py --release --test-bundle appimage-qa.tar --cross-project /path/to/cross.imedproj
+```
+
+Use a fresh x86_64 test system with the [desktop libraries](Release-notes.md#linux-desktop-components), FUSE 3 with a working `/dev/fuse`, Python 3, Bash, coreutils, diffutils, util-linux, D-Bus, Xvfb and libXtst. For the Wayland test, add Weston and XWayland. Start with no installed Image Editor or .NET. The test system must support mount, PID and network namespaces. Run the following as root only inside that disposable system.
+
+```sh
+set -e
+useradd --create-home --user-group --shell /bin/bash editor
+mkdir /var/tmp/ie-check
+tar -xf appimage-qa.tar -C /var/tmp/ie-check
+cd /var/tmp/ie-check
+bash appimage_lifecycle.sh x11
+# Also run on Debian 13, Ubuntu 24.04 and Fedora 44 with Weston and XWayland.
+bash appimage_lifecycle.sh wayland
+```
+
+The [test](../tests/Linux/appimage_lifecycle.sh) isolates the desktop and runs the editor as a normal user with a temporary home and no network connection. It tests direct and symlink launch, default and software graphics, project paths with spaces and Arabic text, recovery, export and extraction. The [desktop driver](../tests/Linux/package_desktop.py) checks the live FUSE mount, opens and dismisses export options and verifies unmount on exit. Finally the test removes the copy of the AppImage and compares the original user files by checksum.
 
 ## Check the delivered records without the private test machines
 
 Run these read-only checks from the project directory after copying the complete handoff, including `dist`, `artifacts`, `docs/Results` and `tests`. Python 3.11 or newer is sufficient.
 
-The check compares the four published checksums with the release records and verifies the download links in the README and release notes. It checks the Windows ZIP as a local build. When the `dist/debian` and `dist/rpm` folders are present, it also checks the installer files directly. For native package inspection, use the [DEB](#debian-package-checks) and [RPM](#rpm-package-checks) checks above.
+The check compares all five published checksums with the release records and verifies the download links in the README and release notes. It checks the Windows ZIP as a local build. When `dist/debian`, `dist/rpm` or `dist/appimage` is present, it also checks that package and its checksum directly. For native package inspection, use the [DEB](#debian-package-checks), [RPM](#rpm-package-checks) and [AppImage](#appimage-checks) checks above.
 
 ```powershell
 python.exe -B tests/verify_packages.py dist

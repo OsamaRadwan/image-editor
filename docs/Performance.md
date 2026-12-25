@@ -21,12 +21,13 @@ These results describe the available laptop and virtual desktops. Physical 4 GiB
 | File | Download | Expanded app payload | Limit |
 | --- | ---: | ---: | --- |
 | Windows setup | 40.52 MiB | 121.15 MiB | Pass |
+| Linux AppImage | 46.68 MiB | 118.36 MiB | Pass |
 | Linux DEB | 49.93 MiB | 118.36 MiB | Pass |
 | Linux RPM | 36.83 MiB | 118.36 MiB | Pass |
 | Linux tar.gz | 49.91 MiB | 118.36 MiB | Pass |
 | Windows ZIP (local build) | 52.06 MiB | 121.15 MiB | Pass |
 
-The [release checksums](SHA256SUMS.txt) cover all four public downloads. Each is below the 100 MiB limit. The Windows ZIP is also available to build locally. Both Windows packages contain the same 237 application files. The [DEB](Results/DebianPackage.json) and [RPM](Results/RpmPackage.json) contain the same 238 application files as the Linux archive. The expanded size counts these files, including the runtime, fonts and notices. It excludes shortcuts, desktop registration and system dependencies.
+The [release checksums](SHA256SUMS.txt) cover all five public downloads. Each is below the 100 MiB limit. The Windows ZIP is also available to build locally. Both Windows packages contain the same 237 application files. The [AppImage](Results/AppImage.json), [DEB](Results/DebianPackage.json) and [RPM](Results/RpmPackage.json) contain the same 238 application files as the Linux archive. The expanded size counts these files, including the .NET runtime, fonts and notices. It excludes packaging tools, shortcuts, desktop registration and system dependencies. The timings below use the original application builds. They do not measure the time it takes to mount or extract the AppImage.
 
 ## Timing against the initial targets
 

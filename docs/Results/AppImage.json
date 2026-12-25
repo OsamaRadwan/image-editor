@@ -1,0 +1,97 @@
+{
+  "version": "1.0.0",
+  "package": "ImageEditor-1.0.0-x86_64.AppImage",
+  "architecture": "x86_64",
+  "format": "AppImage type 2, SquashFS with Zstandard compression",
+  "downloadBytes": 48949752,
+  "sha256": "2d9717d04298802fa1d3e775dd3be5a55c4b084c655dfc913fce78054febcdd7",
+  "publicAsset": "https://github.com/OsamaRadwan/image-editor/releases/download/v1.0.0/ImageEditor-1.0.0-x86_64.AppImage",
+  "downloadCheck": "Anonymous HTTP 200. All seven sessions used the public download. It matched the local executable byte for byte.",
+  "signed": false,
+  "applicationSource": "ImageEditor-1.0.0-linux-x64.tar.gz",
+  "applicationSha256": "c38a237cd2bbb92884794723a0da2b79dcc8dd88b19512e384308537dadcf72a",
+  "applicationFilesCompared": 238,
+  "runtimeSha256": "617aa77314d57c8b8e4fae9c3f0b35af7b30d5529cb69e98f64f92510ed98a46",
+  "runtimeSource": "https://github.com/AppImage/type2-runtime/tree/fedfad51acc2860b2916a1eef32ba4a500ff31ef",
+  "runtimeSignature": "Verified the upstream detached signature of the unmodified runtime with key 570C77ACEA40C0F1B758902CBF96CCA56490F695. The finished AppImage is unsigned.",
+  "tool": "appimagetool 1.9.1 (8c8c91f)",
+  "toolSha256": "ed4ce84f0d9caff66f50bcca6ff6f35aae54ce8135408b3fa33abfc3cb384eb0",
+  "builds": "Two independent output folders on Debian 13 with Python 3.13.5 and offline tools, plus a fresh build on Ubuntu 24.04.5 with Python 3.12.3 and downloaded tools. All three matched byte for byte.",
+  "environment": "Official x86_64 root filesystems on WSL 2. Windows drive automount and interop disabled. Xvfb or headless Weston with XWayland. Each editor test used a non-root account, a temporary home and private mount, network and PID namespaces. No installed editor or system .NET runtime.",
+  "scope": "Virtual displays with software rendering. Physical monitors and GPU hardware were outside this package check.",
+  "fallback": "A separate Debian run with FUSE unavailable confirmed that --appimage-extract-and-run worked after normal launch failed to mount. This runtime can leave about 119 MiB in temporary storage after extraction.",
+  "checks": [
+    "Verified the runtime, AppRun links, desktop entry, icon, project type, license, file set, modes and 238 application files against the Linux release archive",
+    "Launched the downloaded AppImage offline, directly and through a symlink, with relative file paths containing spaces and Arabic text",
+    "Opened projects from the Windows test suite and the preview release, with default and explicit software graphics",
+    "Exercised image and text edits, recovery, project handling and four export modes in each of three runs per session",
+    "Confirmed a live FUSE mount, opened and dismissed export options and closed the editor through its window manager protocol",
+    "Confirmed automatic unmount and ran the extraction fallback",
+    "Removed the AppImage and verified the original project, export, preferences, draft and default file handlers by checksum"
+  ],
+  "cases": [
+    {
+      "os": "Debian GNU/Linux 13 (trixie)",
+      "session": "x11",
+      "base": "docker.io/library/debian@sha256:110eb7328fd5fe79e6ffe98b9049db1d444f645f6978f5b3575aefdf998d4dea",
+      "baseLayer": "sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b",
+      "completedUtc": "2026-12-25T01:32:07Z",
+      "logSha256": "675d7aa561802ef58c6028a898f1ceddc0d5ff3c4a9951807b221c290a0e94d8",
+      "result": "Pass"
+    },
+    {
+      "os": "Debian GNU/Linux 13 (trixie)",
+      "session": "xwayland",
+      "base": "docker.io/library/debian@sha256:110eb7328fd5fe79e6ffe98b9049db1d444f645f6978f5b3575aefdf998d4dea",
+      "baseLayer": "sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b",
+      "completedUtc": "2026-12-25T01:32:15Z",
+      "logSha256": "70d784e78b36518e026ace526c50e6a1f26dcc5512ba3169fb0199c56d9425c1",
+      "result": "Pass"
+    },
+    {
+      "os": "Ubuntu 24.04.5 LTS",
+      "session": "x11",
+      "base": "docker.io/library/ubuntu@sha256:2cdbdced2e493da98397988c0b9d4da21e8d4e4294a9bda51ee17d2df95e246a",
+      "baseLayer": "sha256:973cd1c1109b3f09e66de7df94ff94586a69c1363c6fa3ceee2dc99f975cdd55",
+      "completedUtc": "2026-12-25T01:32:23Z",
+      "logSha256": "f99e35e31ae26790f328c350af08747596f67c2e7003942ffec55791c50f1608",
+      "result": "Pass"
+    },
+    {
+      "os": "Ubuntu 24.04.5 LTS",
+      "session": "xwayland",
+      "base": "docker.io/library/ubuntu@sha256:2cdbdced2e493da98397988c0b9d4da21e8d4e4294a9bda51ee17d2df95e246a",
+      "baseLayer": "sha256:973cd1c1109b3f09e66de7df94ff94586a69c1363c6fa3ceee2dc99f975cdd55",
+      "completedUtc": "2026-12-25T01:32:30Z",
+      "logSha256": "8d84c9001f4f9a4e40dd97ae865ae237235d0db12128c34f890cb461b3a3324c",
+      "result": "Pass"
+    },
+    {
+      "os": "Fedora Linux 44 (Container Image)",
+      "session": "x11",
+      "base": "docker.io/library/fedora@sha256:b189269dfee735c54ebcd3b4e43ff2dc0d4a4b07855468970217c9df57968eb0",
+      "baseLayer": "sha256:74c6c6c294999ef10ccd272b958edb972595de549c40034b37a79e9a83ccae8c",
+      "completedUtc": "2026-12-25T01:32:38Z",
+      "logSha256": "d3d49ad4565bc9a7a02faa41ce1f2a883b04e8d3529011b21333acc047cb35fb",
+      "result": "Pass"
+    },
+    {
+      "os": "Fedora Linux 44 (Container Image)",
+      "session": "xwayland",
+      "base": "docker.io/library/fedora@sha256:b189269dfee735c54ebcd3b4e43ff2dc0d4a4b07855468970217c9df57968eb0",
+      "baseLayer": "sha256:74c6c6c294999ef10ccd272b958edb972595de549c40034b37a79e9a83ccae8c",
+      "completedUtc": "2026-12-25T01:32:46Z",
+      "logSha256": "2c0564276e25deed495351f11e222f154e86438b43e859e0514ccfab735359db",
+      "result": "Pass"
+    },
+    {
+      "os": "AlmaLinux 9.9 (Chartreuse Bobcat)",
+      "session": "x11",
+      "base": "docker.io/library/almalinux@sha256:1a53e1f464e0c45e33fa151792506425d07daed052ede38b106a3926f1a73019",
+      "baseLayer": "sha256:ef535f2a6c419bfc8c2a3ee1a899f3500431dc0b79f77f6aa1ef8426332bcd5f",
+      "completedUtc": "2026-12-25T01:32:54Z",
+      "logSha256": "1b8f4cb284be174b58e59446f28d7b7a238264457c9751aaf66f31ffdedc21f4",
+      "result": "Pass"
+    }
+  ]
+}
