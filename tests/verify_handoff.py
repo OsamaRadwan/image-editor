@@ -402,6 +402,47 @@ def verify_linux_trials(packages):
     print("PASS Linux allocation comparison, three settings and 500 earlier closes")
 
 
+def release_sizes(packages):
+    """Keep the original benchmark inputs separate from the later Linux installers."""
+    archive = "ImageEditor-1.0.0-linux-x64.tar.gz"
+    linux = packages[archive]
+    labels = {"Windows setup": "ImageEditor-Setup.exe", "Linux tar.gz": archive,
+              "Windows ZIP (local build)": "ImageEditor-1.0.0-win-x64.zip"}
+    sizes = {label: (packages[name]["downloadBytes"], packages[name]["payloadBytes"])
+             for label, name in labels.items()}
+    published = {name: packages[name]["sha256"] for name in ("ImageEditor-Setup.exe", archive)}
+    base = "https://github.com/OsamaRadwan/image-editor/releases/download/v1.0.0/"
+    for label, folder, record, name, runs in (
+        ("Linux DEB", "debian", "DebianPackage.json", "image-editor_1.0.0_amd64.deb", 4),
+        ("Linux RPM", "rpm", "RpmPackage.json", "image-editor-1.0.0-1.x86_64.rpm", 2),
+    ):
+        info = json.loads((DOCS / "Results" / record).read_text(encoding="utf-8"))
+        require(info["version"] == "1.0.0" and info["package"] == name and info["publicAsset"] == base + name
+                and info["applicationSource"] == archive and info["applicationSha256"] == linux["sha256"]
+                and info["applicationFilesCompared"] == linux["payloadFiles"]
+                and re.fullmatch("[a-f0-9]{64}", info["sha256"]) and 0 < info["downloadBytes"] <= 100 * 2**20,
+                label + " release record")
+        cases = info["cases"]
+        require(len(cases) == len({c["logSha256"] for c in cases}) == runs
+                and all(c["result"] == "Pass" for c in cases), label + " installation results")
+        directory = DISTRIBUTION / folder
+        if directory.exists():
+            file = directory / name
+            require(file.is_file() and file.stat().st_size == info["downloadBytes"] and sha(file) == info["sha256"],
+                    "Different or missing installer " + name)
+            print("PASS local installer", name)
+        published[name] = info["sha256"]
+        sizes[label] = (info["downloadBytes"], linux["payloadBytes"])
+    lines = (DOCS / "SHA256SUMS.txt").read_text(encoding="utf-8").splitlines()
+    require(sorted(lines) == sorted(digest + "  " + name for name, digest in published.items()),
+            "Public download checksums")
+    for path in (PROJECT / "README.md", DOCS / "Release-notes.md"):
+        text = path.read_text(encoding="utf-8")
+        require(all("](" + base + name + ")" in text for name in published), path.name + " download links")
+    print("PASS all four published checksums, download links and Linux installer records")
+    return sizes
+
+
 def verify_tables(packages, benchmarks, endurance):
     """Keep the readable results in sync with the measured releases."""
     rows = {}
@@ -409,11 +450,9 @@ def verify_tables(packages, benchmarks, endurance):
         if line.startswith("| ") and line.endswith(" |"):
             label, *fields = [item.strip(" *%") for item in line[1:-1].split("|")]
             rows.setdefault(label, []).append(fields)
-    for name, label in (("ImageEditor-Setup.exe", "Windows setup"),
-                        ("ImageEditor-1.0.0-win-x64.zip", "Windows ZIP"),
-                        ("ImageEditor-1.0.0-linux-x64.tar.gz", "Linux tar.gz")):
-        sizes = [f"{packages[name][key] / 2**20:.2f} MiB" for key in ("downloadBytes", "payloadBytes")]
-        require(len(rows.get(label, [])) == 1 and rows[label][0][:2] == sizes, label + " sizes in report")
+    for label, values in release_sizes(packages).items():
+        sizes = [f"{value / 2**20:.2f} MiB" for value in values]
+        require(rows.get(label) == [[*sizes, "Pass"]], label + " sizes in report")
 
     def compare(label, index, values, decimals):
         cells = rows[label][index]
@@ -650,7 +689,7 @@ def verify_records():
     verify_frames(win)
     verify_preview_timing(payloads["ImageEditor-1.0.0-linux-x64.tar.gz"]["sha256"])
     verify_tables(payloads, data["Benchmarks"], data["Endurance"])
-    print("PASS evidence consistency for all three downloads. Open cases and missed goals are listed separately.")
+    print("PASS evidence consistency for four public downloads and the local Windows ZIP.")
 
 
 if __name__ == "__main__":

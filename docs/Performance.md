@@ -21,10 +21,12 @@ These results describe the available laptop and virtual desktops. Physical 4 GiB
 | File | Download | Expanded app payload | Limit |
 | --- | ---: | ---: | --- |
 | Windows setup | 40.52 MiB | 121.15 MiB | Pass |
-| Windows ZIP | 52.06 MiB | 121.15 MiB | Pass |
+| Linux DEB | 49.93 MiB | 118.36 MiB | Pass |
+| Linux RPM | 36.83 MiB | 118.36 MiB | Pass |
 | Linux tar.gz | 49.91 MiB | 118.36 MiB | Pass |
+| Windows ZIP (local build) | 52.06 MiB | 121.15 MiB | Pass |
 
-The limit is 100 MiB compressed per download. Each Windows package contains 237 application files. Linux contains 238, including its entry script. All three include the runtime, fonts and notices. The setup can also install its own uninstaller and optional shortcuts. The [test records](Results/Validation.json) include checksums for all three packages. The [release checksums](SHA256SUMS.txt) cover the published Windows setup and Linux archive.
+The [release checksums](SHA256SUMS.txt) cover all four public downloads. Each is below the 100 MiB limit. The Windows ZIP is also available to build locally. Both Windows packages contain the same 237 application files. The [DEB](Results/DebianPackage.json) and [RPM](Results/RpmPackage.json) contain the same 238 application files as the Linux archive. The expanded size counts these files, including the runtime, fonts and notices. It excludes shortcuts, desktop registration and system dependencies.
 
 ## Timing against the initial targets
 

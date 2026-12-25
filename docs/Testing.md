@@ -505,6 +505,8 @@ AlmaLinux uses required dependencies only. Fedora includes recommended dependenc
 
 Run these read-only checks from the project directory after copying the complete handoff, including `dist`, `artifacts`, `docs/Results` and `tests`. Python 3.11 or newer is sufficient.
 
+The check compares the four published checksums with the release records and verifies the download links in the README and release notes. It checks the Windows ZIP as a local build. When the `dist/debian` and `dist/rpm` folders are present, it also checks the installer files directly. For native package inspection, use the [DEB](#debian-package-checks) and [RPM](#rpm-package-checks) checks above.
+
 ```powershell
 python.exe -B tests/verify_packages.py dist
 python.exe -B tests/verify_handoff.py
