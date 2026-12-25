@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-imedproj">
+    <comment>Image Editor project</comment>
+    <comment xml:lang="ar">مشروع محرر الصور</comment>
+    <sub-class-of type="application/zip"/>
+    <glob pattern="*.imedproj"/>
+  </mime-type>
+</mime-info>

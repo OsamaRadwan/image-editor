@@ -1,14 +1,16 @@
 """Test the desktop launcher and file association in the actual GNOME session."""
 from scenario import *
-gi=__import__('gi')
-from gi.repository import Gio
-app=Gio.DesktopAppInfo.new('local.image-editor.desktop')
-assert app and app.supports_files(),app
-fixture=Path.home()/'my work.imedproj'
-content,uncertain=Gio.content_type_guess(str(fixture),None)
-assert content=='application/x-imedproj',content
-assert any(candidate.get_id()=='local.image-editor.desktop' for candidate in Gio.AppInfo.get_all_for_type(content))
-assert app.launch([Gio.File.new_for_path(str(fixture))],None)
+# The .deb case runs GIO in the clean APT root, using its own MIME database.
+if os.environ.get('RUN')!='deb':
+    gi=__import__('gi')
+    from gi.repository import Gio
+    app=Gio.DesktopAppInfo.new('local.image-editor.desktop')
+    assert app and app.supports_files(),app
+    fixture=Path.home()/'my work.imedproj'
+    content,uncertain=Gio.content_type_guess(str(fixture),None)
+    assert content=='application/x-imedproj',content
+    assert any(candidate.get_id()=='local.image-editor.desktop' for candidate in Gio.AppInfo.get_all_for_type(content))
+    assert app.launch([Gio.File.new_for_path(str(fixture))],None)
 until(lambda:any('my work' in v and 'Image Editor' in v for v in windows().values()),35,'Open with editor')
 print('PASS menu launch from a Unicode path with an editable project',flush=True)
 time.sleep(1.5)

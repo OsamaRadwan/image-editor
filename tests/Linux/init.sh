@@ -12,6 +12,15 @@ exec >/dev/console 2>&1
 echo START-IMAGE-EDITOR-CHECK "$RUN" "$SESSION"
 if [ -e /qa/release ]; then echo "RELEASE-SHA256 $(cat /qa/release)"; fi
 hostname editor-test
+if [ "$RUN" = deb-plan ] || [ "$RUN" = deb ]; then
+    /bin/sh /qa/deb_lifecycle.sh prepare
+    code=$?
+    if [ "$RUN" = deb-plan ] || [ "$code" != 0 ]; then
+        echo GUEST-EXIT=$code
+        poweroff -f
+        exit "$code"
+    fi
+fi
 cat /etc/os-release
 uname -a
 free -m
@@ -76,7 +85,11 @@ CONF
     tail -c 450 /tmp/xorg.log
 fi
 # Run the desktop and editor as an unprivileged user, without SDK, network, global installations or host files.
-su editor -s /bin/sh -c 'cd /home/editor && exec dbus-run-session -- /bin/sh /qa/session.sh'
+if [ "$RUN" = deb ]; then
+    /bin/sh /qa/deb_lifecycle.sh exercise
+else
+    su editor -s /bin/sh -c 'cd /home/editor && exec dbus-run-session -- /bin/sh /qa/session.sh'
+fi
 echo GUEST-EXIT=$?
 free -m
 poweroff -f

@@ -1,2 +1,3 @@
 d92aadc3c8d0d193462c886742fda445b5f96a56e9373dc30b03faa7527bf0bb  ImageEditor-Setup.exe
 c38a237cd2bbb92884794723a0da2b79dcc8dd88b19512e384308537dadcf72a  ImageEditor-1.0.0-linux-x64.tar.gz
+dd3a2559d3789a8c9fb29674f3e40b88f61853d52c6b7b55826901bab60b7ccc  image-editor_1.0.0_amd64.deb

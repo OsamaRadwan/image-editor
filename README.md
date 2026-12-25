@@ -7,9 +7,10 @@ A local, reversible still-image editor for Windows 11 x64 and Linux x64. Open a 
 | Platform | Download | Getting started |
 | --- | --- | --- |
 | Windows 11 x64 | [Windows setup](https://github.com/OsamaRadwan/image-editor/releases/download/v1.0.0/ImageEditor-Setup.exe) · 40.52 MiB | Run `ImageEditor-Setup.exe` as your normal user. The installer is unsigned. |
-| Linux x64 | [Linux package](https://github.com/OsamaRadwan/image-editor/releases/download/v1.0.0/ImageEditor-1.0.0-linux-x64.tar.gz) · 49.91 MiB | Extract the archive, open the `ImageEditor` folder and run `./ImageEditor`. Use X11 or XWayland. |
+| Ubuntu 24.04 LTS or Debian 13, x64 | [Linux installer (.deb)](https://github.com/OsamaRadwan/image-editor/releases/download/v1.0.0/image-editor_1.0.0_amd64.deb) · 49.93 MiB | In the download folder, run `sudo apt install ./image-editor_1.0.0_amd64.deb`. Open **Image Editor** from Applications. |
+| Linux x64 | [Portable Linux archive](https://github.com/OsamaRadwan/image-editor/releases/download/v1.0.0/ImageEditor-1.0.0-linux-x64.tar.gz) · 49.91 MiB | Extract the archive, open the `ImageEditor` folder and run `./ImageEditor`. |
 
-Both packages include the runtime and fonts. See the [GitHub release](https://github.com/OsamaRadwan/image-editor/releases/tag/v1.0.0), [SHA-256 checksums](docs/SHA256SUMS.txt) and [installation instructions](docs/Release-notes.md#choose-a-package).
+All downloads include the runtime and fonts. Linux requires X11 or XWayland. APT may need internet access to install missing system libraries. See the [GitHub release](https://github.com/OsamaRadwan/image-editor/releases/tag/v1.0.0), [SHA-256 checksums](docs/SHA256SUMS.txt) and [installation instructions](docs/Release-notes.md#choose-a-package).
 
 **Known limitations.** Pan and zoom missed the frame timing target. If a Windows file dialog stalls with NVDA, press **Ctrl+,** and enable **Enter file paths directly**. The [acceptance report](docs/Validation.md) records 23 passed cases and 9 partial cases. The [performance report](docs/Performance.md) covers 11 configurations.
 
@@ -40,6 +41,8 @@ Use PowerShell 7.2+, Python 3.11+ and the exact .NET SDK in [global.json](global
 
 The first build uses locked dependency resolution. The self-contained apps use ReadyToRun precompilation to reduce startup work. An offline build requires the exact packages, both runtime packs and the host's Crossgen2 compiler pack in the local NuGet cache. The script uses a private SDK under `%LOCALAPPDATA%\ImageEditor.Build` when already present, or the SDK on PATH. `ImageEditorArtifacts` can redirect intermediate files. Reuse an unmodified output for the same version or set `-OutputDirectory` to a fresh folder for a separate candidate. Run the setup build again when updating an output that includes the installer.
 
+To create the `.deb` from the verified Linux archive in `dist`, run `python packaging/deb.py` followed by `python tests/Linux/verify_deb.py`. The installer and its separate checksum file appear under `dist/debian`. See [Debian package checks](docs/Testing.md#debian-package-checks) for the install and removal tests.
+
 [Testing instructions](docs/Testing.md) cover the integration suites, independent image verification, two Linux guests, isolated Windows tests, and release checks. [Project format](docs/Project-format.md) covers limits, migrations, retained data and publication guarantees.
 
 ## Source map
@@ -49,5 +52,5 @@ The first build uses locked dependency resolution. The self-contained apps use R
 | [Editor.Engine](src/Editor.Engine) | Geometry, recipes, history, color transforms, codecs, memory admission, storage and publication |
 | [Editor.Desktop](src/Editor.Desktop) | Avalonia windows, controls, gestures, file services, typography and localization |
 | [Tests](tests) | Synthetic fixtures, renderer checks, failure injection, UI workflows, integration and timing |
-| [Packaging](packaging) | Windows setup, Linux launcher, archives, redistributable notices and end-user instructions |
+| [Packaging](packaging) | Windows setup, Debian installer, Linux launcher, archives, redistributable notices and end-user instructions |
 | [Original specification](docs/Specification.md) | Unmodified requirements, acceptance criteria and proposed performance targets |

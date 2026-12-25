@@ -1,0 +1,17 @@
+Image Editor for Debian and Ubuntu
+
+Open Image Editor from Applications or run image-editor as your normal user.
+To open a local file, use image-editor "/path/to/my photo.jpg".
+For a software graphics fallback, run image-editor --software.
+
+On a Wayland desktop, enable XWayland. The package provides an application
+menu entry and support for opening .imedproj files. You can choose a default
+application in your desktop settings. If you previously registered the
+portable archive, run ./install-launcher.sh --remove from the OLD extracted
+folder to avoid duplicate launchers. The Debian package handles registration
+automatically.
+
+Close the editor before upgrading. Install a newer .deb with APT using its
+local path. To uninstall, run sudo apt remove image-editor. User projects,
+exports, settings and recovery data remain in your home directory.
+See https://github.com/OsamaRadwan/image-editor for documentation.

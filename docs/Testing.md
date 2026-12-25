@@ -222,7 +222,7 @@ python.exe -B tests/Windows/check_kit.py
 python.exe -B tests/Windows/check_kit.py --verify
 ```
 
-The [kit builder](../tests/Windows/check_kit.py) checks both Windows hashes and five synthetic samples. It packs the scripts, samples, Windows checksum list and a plain-text checklist. It never replaces a different kit. Use `--output` to select another destination. Extract the kit on the test computer and place the two Windows downloads alongside the checksum file in `WindowsChecks/Downloads`. The test machine needs no Python installation. The kit stays separate from the three app downloads. The kit’s `-DesktopWorkflows` switch adds eight desktop checks using the bundled `Fixtures/edges.png`. For each download in each graphics mode, the script checks a rotated export from the Windows file picker and a bilingual project saved using direct path input. The command below runs the four basic checks using just the scripts and downloads.
+The [kit builder](../tests/Windows/check_kit.py) checks both Windows hashes and five synthetic samples. It packs the scripts, samples, Windows checksum list and a plain-text checklist. It never replaces a different kit. Use `--output` to select another destination. Extract the kit on the test computer and place the two Windows downloads alongside the checksum file in `WindowsChecks/Downloads`. The test machine needs no Python installation. The kit stays separate from the app downloads. The kit’s `-DesktopWorkflows` switch adds eight desktop checks using the bundled `Fixtures/edges.png`. For each download in each graphics mode, the script checks a rotated export from the Windows file picker and a bilingual project saved using direct path input. The command below runs the four basic checks using just the scripts and downloads.
 
 The [download check](../tests/Windows/distribution.ps1) uses only the PowerShell that ships with Windows 11 x64. It can be taken to a disconnected test system. Bring trusted copies of the setup, ZIP and checksum file in one folder. In another folder place `distribution.ps1`, `isolated.ps1` and `exercise.ps1` from [tests/Windows](../tests/Windows). Use a new report folder on each run. For example, from the folder containing the scripts on a disconnected test account run the following command with the paths adjusted for the test system.
 
@@ -416,6 +416,40 @@ python.exe -B tests/collect_results.py $qa --reader-retests
 With `--reader-retests` the collector records all native attempts, including their log digests. An interrupted series requires at least two additional observations in that graphics mode. The collector recognizes an Open dialog that stayed unobservable for 32 seconds and a failure to read back the Export filename after a completed Open. The driver stops before submitting an unverified path. An interruption never counts as a pass. A mix of complete and interrupted trials is marked intermittent. If none complete, the series is incomplete. Either result keeps AT-26 open. One extra software-mode trial ended when the runner restarted immediately after the shape was added. The record includes that interrupted trial and a replacement. For this specific external interruption the private report directory contains an `Access-1.interrupted` note with the SHA-256 of the truncated log. The collector checks the exact stopping point and digest and excludes that record from the minimum follow-up count. Other failures stop collection. Both direct input trials and the reader-free controls must succeed in each graphics mode for the handoff checks to pass.
 
 The `-EnterButtons` runs use UI Automation to focus each button, verify focus and send Return to the private window. They check 16 activations with the Windows dialogs and 19 with direct input. The driver uses the slider’s accessibility interface. It fills the Windows picker by control ID or the editor’s path box using its value property. When a native picker takes more than three seconds to appear, the driver records the number of visible and hidden dialogs and the owner’s enabled state. The 32-second limit stays the same. The test leaves full Tab navigation and listening to a person.
+
+## Debian package checks
+
+The [builder](../packaging/deb.py) uses Python 3.11+ and the original release archive and checksum list in `dist`. It works on Windows and Linux. It refuses to overwrite different files. To repeat a build in a separate directory, pass the same `--output` directory to both commands.
+
+```sh
+python packaging/deb.py
+python tests/Linux/verify_deb.py --release
+```
+
+The [independent verifier](../tests/Linux/verify_deb.py) checks the package structure, permissions, metadata, symlink, file checksums, desktop entry, icon and project file registration. It compares every application file to the portable archive. The `--release` option also checks the published hashes and four recorded installation results. Omit that option for a new candidate.
+
+### Exercise installation on both distributions
+
+First prepare the GNOME guests, synthetic cross-platform project and environment variables described under [Linux guests](#linux-guests). Keep the original archive at `dist/ImageEditor-1.0.0-linux-x64.tar.gz` and the installer in `dist/debian`. These tests use the Windows QEMU host. They fetch pinned official Debian and Ubuntu root filesystems and distribution dependencies on the host. The virtual machines have no network adapter or host disk.
+
+```powershell
+foreach ($os in 'debian','ubuntu') {
+    python.exe -B tests/Linux/deb_guest.py $os --fetch-root
+    if ($LASTEXITCODE) { throw "Missing base for $os" }
+    foreach ($seat in 'x11','xwayland') {
+        python.exe -B tests/Linux/guest.py $os --session $seat --run deb-plan --distribution dist/debian --seconds 480
+        if ($LASTEXITCODE) { throw "APT planning failed for $os $seat" }
+        python.exe -B tests/Linux/deb_guest.py $os --fetch-packages $seat
+        if ($LASTEXITCODE) { throw "Missing dependency for $os $seat" }
+        python.exe -B tests/Linux/guest.py $os --session $seat --run deb --distribution dist/debian --seconds 620 --extra=-final
+        if ($LASTEXITCODE) { throw "Install test failed for $os $seat" }
+    }
+}
+```
+
+[Guest preparation](../tests/Linux/deb_guest.py) verifies cached files, adds the local package indexes and includes only the files selected by APT. [Installation checks](../tests/Linux/deb_lifecycle.sh) run in a fresh filesystem inside the guest. The test enables documentation that minimal container images normally omit. It uses the minimal required dependencies on X11 and includes recommendations on XWayland.
+
+After installation and reinstallation, the guest verifies every installed application file against the published Linux archive. The editor runs as a normal user. The desktop driver opens a project through the registered launcher, tests the export dialog and closes the editor. After APT purges the package, the test checks for leftover files and menu entries and compares checksums of pre-existing user data. The [results](Results/DebianPackage.json) cover the installer separately from the original application acceptance report.
 
 ## Check the delivered records without the private test machines
 

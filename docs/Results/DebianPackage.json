@@ -1,0 +1,83 @@
+{
+  "version": "1.0.0",
+  "package": "image-editor_1.0.0_amd64.deb",
+  "architecture": "amd64",
+  "downloadBytes": 52357494,
+  "sha256": "dd3a2559d3789a8c9fb29674f3e40b88f61853d52c6b7b55826901bab60b7ccc",
+  "publicAsset": "https://github.com/OsamaRadwan/image-editor/releases/download/v1.0.0/image-editor_1.0.0_amd64.deb",
+  "downloadCheck": "Anonymous HTTP 200. The entire asset matched the local package byte for byte. The X11 tests used the downloaded file.",
+  "applicationSource": "ImageEditor-1.0.0-linux-x64.tar.gz",
+  "applicationSha256": "c38a237cd2bbb92884794723a0da2b79dcc8dd88b19512e384308537dadcf72a",
+  "applicationFilesCompared": 238,
+  "testEnvironment": "QEMU, 4 GiB RAM, GNOME, disposable amd64 root, offline APT mirror, no host disk or network adapter",
+  "scope": "The installed app runs as an ordinary user. GNOME runs outside the clean APT root in the same guest. Wayland sessions use nested GNOME with XWayland.",
+  "checks": [
+    "dpkg-deb metadata, APT installation and same-version reinstallation",
+    "dpkg verification, Linux archive comparison, native library resolution and executable symlink",
+    "Menu entry, icon, MIME registration and GIO recognition of an editable project",
+    "Project, image, text, recovery and four output checks in normal and explicit software modes",
+    "Launch a project with spaces and Arabic text in its filename through GIO, open and dismiss Export, close the window",
+    "APT purge removes command, app directory, desktop entry, file association and icon",
+    "Project, export, draft, appearance settings and default application preferences preserved byte for byte"
+  ],
+  "cases": [
+    {
+      "os": "Debian GNU/Linux 13 (trixie)",
+      "base": "docker.io/library/debian@sha256:110eb7328fd5fe79e6ffe98b9049db1d444f645f6978f5b3575aefdf998d4dea",
+      "baseLayer": "sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b",
+      "gnome": "48.7",
+      "session": "x11",
+      "installedDependencies": 143,
+      "includeRecommendations": false,
+      "apt": "3.0.4",
+      "dpkgDeb": "1.22.22",
+      "completedUtc": "2026-12-25T00:19:39Z",
+      "logSha256": "867c2697324b7a5f2ad986926d705f2d60f1122a2f8573034702c1274707a141",
+      "result": "Pass"
+    },
+    {
+      "os": "Debian GNU/Linux 13 (trixie)",
+      "base": "docker.io/library/debian@sha256:110eb7328fd5fe79e6ffe98b9049db1d444f645f6978f5b3575aefdf998d4dea",
+      "baseLayer": "sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b",
+      "gnome": "48.7",
+      "session": "xwayland",
+      "installedDependencies": 256,
+      "includeRecommendations": true,
+      "apt": "3.0.4",
+      "dpkgDeb": "1.22.22",
+      "completedUtc": "2026-12-25T00:14:50Z",
+      "logSha256": "88d187e54945c0c34c456d0fda4f520bad87d7ec0c4cc192943d265b9f0c0034",
+      "result": "Pass",
+      "xwayland": "24.1.6"
+    },
+    {
+      "os": "Ubuntu 24.04.5 LTS",
+      "base": "docker.io/library/ubuntu@sha256:2cdbdced2e493da98397988c0b9d4da21e8d4e4294a9bda51ee17d2df95e246a",
+      "baseLayer": "sha256:973cd1c1109b3f09e66de7df94ff94586a69c1363c6fa3ceee2dc99f975cdd55",
+      "gnome": "46.0",
+      "session": "x11",
+      "installedDependencies": 131,
+      "includeRecommendations": false,
+      "apt": "2.8.4",
+      "dpkgDeb": "1.22.6",
+      "completedUtc": "2026-12-25T00:21:37Z",
+      "logSha256": "c097836db346e9f8bafd50221968172fde4fd39d68c6507ec90b9d9fff28807a",
+      "result": "Pass"
+    },
+    {
+      "os": "Ubuntu 24.04.5 LTS",
+      "base": "docker.io/library/ubuntu@sha256:2cdbdced2e493da98397988c0b9d4da21e8d4e4294a9bda51ee17d2df95e246a",
+      "baseLayer": "sha256:973cd1c1109b3f09e66de7df94ff94586a69c1363c6fa3ceee2dc99f975cdd55",
+      "gnome": "46.0",
+      "session": "xwayland",
+      "installedDependencies": 195,
+      "includeRecommendations": true,
+      "apt": "2.8.4",
+      "dpkgDeb": "1.22.6",
+      "completedUtc": "2026-12-25T00:17:03Z",
+      "logSha256": "d8c4abb182736adfb9e2c54b0fb875e41f2d3d4292c56ad5ffdedf951bc54e23",
+      "result": "Pass",
+      "xwayland": "23.2.6"
+    }
+  ]
+}

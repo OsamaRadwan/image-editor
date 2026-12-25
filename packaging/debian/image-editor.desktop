@@ -1,0 +1,17 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Image Editor
+Name[ar]=محرر الصور
+GenericName=Photo editor
+GenericName[ar]=محرر الصور
+Comment=Edit images offline and save editable projects
+Comment[ar]=حرّر الصور دون اتصال واحفظ مشاريع قابلة للتعديل
+Exec=/usr/bin/image-editor %F
+TryExec=/usr/bin/image-editor
+Icon=io.github.OsamaRadwan.ImageEditor
+Terminal=false
+StartupWMClass=ImageEditor
+Categories=Graphics;2DGraphics;RasterGraphics;
+Keywords=Photo;Image;Crop;Draw;Annotate;
+MimeType=image/png;image/jpeg;image/bmp;image/webp;application/x-imedproj;

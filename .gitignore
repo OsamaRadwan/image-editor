@@ -13,5 +13,6 @@ dist-preview-*/
 *.tmp
 *.zip
 *.tar.gz
+*.deb
 *.exe
 *.lnk

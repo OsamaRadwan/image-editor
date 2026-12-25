@@ -105,6 +105,20 @@ if [ "$RUN" = displays ]; then
     xrandr --listmonitors
     exec python3 /qa/scenario_displays.py
 fi
+if [ "$RUN" = deb ]; then
+    export IE_DISPOSABLE=yes GDK_BACKEND=x11 PYTHONUTF8=1
+    if [ -n "$XAUTHORITY" ]; then cp "$XAUTHORITY" /tmp/ie-ready/auth || exit 74; fi
+    touch /tmp/ie-ready/screen
+    count=0
+    while [ ! -f /tmp/ie-ready/launch ]; do
+        [ "$count" -lt 210 ] || exit 75
+        sleep 1
+        count=$((count + 1))
+    done
+    python3 /qa/scenario_package.py || { touch /tmp/ie-ready/failed; exit 76; }
+    touch /tmp/ie-ready/done
+    exit 0
+fi
 if [ "$RUN" = package ]; then
     export IE_DISPOSABLE=yes
     exec /bin/sh /qa/package.sh

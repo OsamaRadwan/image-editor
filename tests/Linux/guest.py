@@ -12,7 +12,7 @@ p.add_argument('os',choices=['debian','ubuntu'])
 p.add_argument('--base',action='store_true')
 p.add_argument('--memory',type=int,choices=[4096,8192],default=4096)
 p.add_argument('--session',choices=['x11','xwayland','xvfb','remote'],default='x11')
-p.add_argument('--run',choices=['prepare','diagnose','readiness','test','profile','launch','benchmark','bench48','extended','sustained','allocator','all','ui','assist','paths','package','displays','formats','actions','scale'],default='diagnose')
+p.add_argument('--run',choices=['prepare','diagnose','readiness','test','profile','launch','benchmark','bench48','extended','sustained','allocator','all','ui','assist','paths','package','deb-plan','deb','displays','formats','actions','scale'],default='diagnose')
 p.add_argument('--software',action='store_true')
 p.add_argument('--release',action='store_true',help='Read the actual release archive instead of the development publish folder.')
 p.add_argument('--tcg',action='store_true')
@@ -21,6 +21,8 @@ p.add_argument('--extra',default='')
 p.add_argument('--mmap-kib',type=int,choices=(128,256),help='Override only the disposable guest allocator for a comparison.')
 p.add_argument('--distribution',type=Path,default=files.parents[1]/'dist')
 args=p.parse_args()
+if args.run in ('deb-plan','deb') and args.session not in ('x11','xwayland'):
+    p.error('The Debian installer tests require --session x11 or xwayland')
 if args.run=='readiness' and (args.session!='xwayland' or not args.release):
     p.error('The delayed display test requires --session xwayland --release')
 # A release can use an existing kernel and QEMU installation without
@@ -110,7 +112,10 @@ image=exchange/'live.cpio.gz'
 # Concatenated compressed cpio members are processed in order by the kernel.
 shutil.copyfile(base,image)
 with gzip.open(image,'ab',compresslevel=1) as output:
-    if args.run=='package' or args.release:
+    if args.run in ('deb-plan','deb'):
+        from deb_guest import append_files
+        append_files(add, build, root, args.os, args.distribution, args.run, args.session)
+    elif args.run=='package' or args.release:
         filename='ImageEditor-1.0.0-linux-x64.tar.gz'
         data=(args.distribution/filename).read_bytes()
         digest=hashlib.sha256(data).hexdigest()
