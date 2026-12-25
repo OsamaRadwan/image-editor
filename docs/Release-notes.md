@@ -24,6 +24,7 @@ The installer and Linux archive include the runtime and fonts. Editing works off
 | --- | --- | --- |
 | Windows 11 x64 | [ImageEditor-Setup.exe](https://github.com/OsamaRadwan/image-editor/releases/download/v1.0.0/ImageEditor-Setup.exe) | Close the editor and run the setup as your normal user. The default folder is `%LOCALAPPDATA%\Programs\Image Editor`. Select the shortcuts and optional **Open with** entry for project files. |
 | Ubuntu 24.04 LTS or Debian 13, x64 | [image-editor_1.0.0_amd64.deb](https://github.com/OsamaRadwan/image-editor/releases/download/v1.0.0/image-editor_1.0.0_amd64.deb) | [Install with APT](#install-the-linux-deb) to add Image Editor to Applications for all users. |
+| Fedora 44 or AlmaLinux 9, x64 | [image-editor-1.0.0-1.x86_64.rpm](https://github.com/OsamaRadwan/image-editor/releases/download/v1.0.0/image-editor-1.0.0-1.x86_64.rpm) | [Install with DNF](#install-the-linux-rpm) to add Image Editor to Applications for all users. |
 | Linux x64, portable | [Linux archive](https://github.com/OsamaRadwan/image-editor/releases/download/v1.0.0/ImageEditor-1.0.0-linux-x64.tar.gz) | Extract the archive and run `./ImageEditor` in the extracted directory. For the optional menu and project file association run `./install-launcher.sh` there. Keep the extracted folder in place. |
 
 All downloads include .NET 10.0.16. **The Windows installer is unsigned.** Save [SHA256SUMS.txt](https://raw.githubusercontent.com/OsamaRadwan/image-editor/main/docs/SHA256SUMS.txt) in the same folder as your download. Compare the SHA-256 hash with the matching entry. The hash lets you detect changes to the file. It cannot authenticate the publisher.
@@ -54,6 +55,24 @@ APT can download missing system libraries. After installation, open **Image Edit
 
 If you added the portable launcher's menu entry, run `./install-launcher.sh --remove` from the old extracted folder to avoid duplicate shortcuts. The `.deb` handles registration automatically. For a Wayland desktop, enable XWayland.
 
+### Install the Linux RPM
+
+On Fedora 44 or AlmaLinux 9 with a 64-bit Intel or AMD processor, download the RPM and the checksum list. This is an unsigned local package. In the download folder, check the file against the published checksum. Continue if the result is `OK`.
+
+```sh
+grep -F '  image-editor-1.0.0-1.x86_64.rpm' SHA256SUMS.txt | sha256sum -c -
+```
+
+Install it using DNF.
+
+```sh
+sudo dnf install ./image-editor-1.0.0-1.x86_64.rpm
+```
+
+DNF can download missing system libraries. Start **Image Editor** from Applications or run `image-editor` as your normal user. The installer registers `.imedproj` files. To open a project from the terminal, run `image-editor "my project.imedproj"`. Editing works offline. Use X11 or enable XWayland for Wayland sessions.
+
+If you previously registered the portable archive, run `./install-launcher.sh --remove` in its old folder to avoid a second shortcut. The [RPM test results](Results/RpmPackage.json) list the distributions and sessions checked.
+
 ### Run the portable Linux archive
 
 Use a fresh directory for each version. These commands assume the archive and checksum file are in the current directory.
@@ -72,9 +91,9 @@ The optional launcher does not set a default application. Spaces and Unicode nam
 
 Use a GNOME X11 session or a Wayland session with **XWayland enabled**. The editor uses the X11 backend in both cases. It needs a working display, session D-Bus, font configuration and a system picker. GTK 3 served the native file dialogs in the test guests. A portal can supply a picker in other setups.
 
-For the portable archive, keep `ImageEditor` and `ImageEditor.bin` together. Start the app with `./ImageEditor` or the registered desktop shortcut. The `.deb` provides the `image-editor` command. The launcher sets a memory threshold for large allocations before the runtime starts. It leaves an existing threshold alone. This setting applies to the launched process and its children. It makes no permanent system changes. The launcher uses `/bin/sh` and `readlink` from the standard desktop installation.
+For the portable archive, keep `ImageEditor` and `ImageEditor.bin` together. Start the app with `./ImageEditor` or the registered desktop shortcut. Both the `.deb` and `.rpm` provide the `image-editor` command. The launcher sets a memory threshold for large allocations before the runtime starts. It leaves an existing threshold alone. This setting applies to the launched process and its children. It makes no permanent system changes. The launcher uses `/bin/sh` and `readlink` from the standard desktop installation.
 
-APT handles the required libraries for the `.deb`. An existing GNOME installation usually provides these packages. Check the relevant components if startup, dialogs or input fail.
+APT and DNF handle system dependencies for their respective installers. The following package names are for Ubuntu and Debian. Check the relevant components if startup, dialogs or input fail.
 
 | Component | Packages |
 | --- | --- |
@@ -84,7 +103,7 @@ APT handles the required libraries for the `.deb`. An existing GNOME installatio
 | Desktop services | `dbus-daemon`, a session bus, `libgtk-3-0t64` or a desktop file picker, `ibus` for composition, and `at-spi2-core` for accessibility |
 | Optional integration | `desktop-file-utils` and `shared-mime-info` for the launcher and file type |
 
-If graphics initialization fails, start `ImageEditor.exe --software` on Windows or `image-editor --software` for the Linux installer. For the portable Linux archive, use `./ImageEditor --software`. A Linux session explicitly configured for Mesa software rendering can select the CPU path automatically. On XWayland, the compositor can scale the application buffer again. The 100% command reports application pixels.
+If graphics initialization fails, start `ImageEditor.exe --software` on Windows or `image-editor --software` for the Linux installers. For the portable Linux archive, use `./ImageEditor --software`. A Linux session explicitly configured for Mesa software rendering can select the CPU path automatically. On XWayland, the compositor can scale the application buffer again. The 100% command reports application pixels.
 
 ## Enter a path without the system dialog
 
@@ -130,9 +149,9 @@ Both Windows packages use `%LOCALAPPDATA%\ImageEditor`. Linux uses `image-editor
 ## Update, roll back or uninstall
 
 1. Save your project, close the app and keep the prior package. Back up important projects and recovery data before changing versions.
-2. Run the newer Windows setup, install the newer `.deb` with APT using its local filename, or extract a complete fresh portable folder. For the portable Linux archive, use `./install-launcher.sh --remove` in the old directory before registering the new one.
+2. Run the newer Windows setup, install the new local `.deb` with APT or `.rpm` with DNF, or extract a fresh portable folder. For the portable Linux archive, use `./install-launcher.sh --remove` in the old directory before registering the new one.
 3. If necessary, reinstall the previous package in a clean program folder. Older readers can reject projects written by a newer version. Keep copies in a format the older version can read.
-4. Use `sudo apt remove image-editor` to uninstall the Debian package. Remove the installed Windows version through **Installed apps**. For portable versions, move your own work out of the extracted folder before removing it. Program removal leaves private drafts and settings. Delete individual drafts from Home only when you no longer need them.
+4. Use `sudo apt remove image-editor` for the Debian package or `sudo dnf remove image-editor` for the RPM. Remove the installed Windows version through **Installed apps**. For portable versions, move your own work out of the extracted folder before removing it. Program removal leaves private drafts and settings. Delete individual drafts from Home only when you no longer need them.
 
 Updates are manual. There is no background updater, account, telemetry service, cloud upload or network font request. A runtime update requires a serviced app package. The shipped `build.json` identifies versions and hashes. The `Notices` folder contains third-party licenses including the Noto font license.
 

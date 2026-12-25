@@ -14,5 +14,6 @@ dist-preview-*/
 *.zip
 *.tar.gz
 *.deb
+*.x86_64.rpm
 *.exe
 *.lnk

@@ -8,9 +8,10 @@ A local, reversible still-image editor for Windows 11 x64 and Linux x64. Open a 
 | --- | --- | --- |
 | Windows 11 x64 | [Windows setup](https://github.com/OsamaRadwan/image-editor/releases/download/v1.0.0/ImageEditor-Setup.exe) · 40.52 MiB | Run `ImageEditor-Setup.exe` as your normal user. The installer is unsigned. |
 | Ubuntu 24.04 LTS or Debian 13, x64 | [Linux installer (.deb)](https://github.com/OsamaRadwan/image-editor/releases/download/v1.0.0/image-editor_1.0.0_amd64.deb) · 49.93 MiB | In the download folder, run `sudo apt install ./image-editor_1.0.0_amd64.deb`. Open **Image Editor** from Applications. |
+| Fedora 44 or AlmaLinux 9, x64 | [Linux installer (.rpm)](https://github.com/OsamaRadwan/image-editor/releases/download/v1.0.0/image-editor-1.0.0-1.x86_64.rpm) · 36.83 MiB | In the download folder, run `sudo dnf install ./image-editor-1.0.0-1.x86_64.rpm`. Open **Image Editor** from Applications. |
 | Linux x64 | [Portable Linux archive](https://github.com/OsamaRadwan/image-editor/releases/download/v1.0.0/ImageEditor-1.0.0-linux-x64.tar.gz) · 49.91 MiB | Extract the archive, open the `ImageEditor` folder and run `./ImageEditor`. |
 
-All downloads include the runtime and fonts. Linux requires X11 or XWayland. APT may need internet access to install missing system libraries. See the [GitHub release](https://github.com/OsamaRadwan/image-editor/releases/tag/v1.0.0), [SHA-256 checksums](docs/SHA256SUMS.txt) and [installation instructions](docs/Release-notes.md#choose-a-package).
+All downloads include the runtime and fonts. Linux requires X11 or XWayland. APT or DNF may need internet access for missing system libraries. The RPM is unsigned. See the [GitHub release](https://github.com/OsamaRadwan/image-editor/releases/tag/v1.0.0), [SHA-256 checksums](docs/SHA256SUMS.txt) and [installation instructions](docs/Release-notes.md#choose-a-package).
 
 **Known limitations.** Pan and zoom missed the frame timing target. If a Windows file dialog stalls with NVDA, press **Ctrl+,** and enable **Enter file paths directly**. The [acceptance report](docs/Validation.md) records 23 passed cases and 9 partial cases. The [performance report](docs/Performance.md) covers 11 configurations.
 
@@ -43,6 +44,8 @@ The first build uses locked dependency resolution. The self-contained apps use R
 
 To create the `.deb` from the verified Linux archive in `dist`, run `python packaging/deb.py` followed by `python tests/Linux/verify_deb.py`. The installer and its separate checksum file appear under `dist/debian`. See [Debian package checks](docs/Testing.md#debian-package-checks) for the install and removal tests.
 
+To build the RPM on an x86_64 Linux host with RPM tools, run `python3.11 packaging/build_rpm.py` and `python3.11 tests/Linux/verify_rpm.py`. The installer and its checksum are in `dist/rpm`. See [RPM package checks](docs/Testing.md#rpm-package-checks) for prerequisites and testing.
+
 [Testing instructions](docs/Testing.md) cover the integration suites, independent image verification, two Linux guests, isolated Windows tests, and release checks. [Project format](docs/Project-format.md) covers limits, migrations, retained data and publication guarantees.
 
 ## Source map
@@ -52,5 +55,5 @@ To create the `.deb` from the verified Linux archive in `dist`, run `python pack
 | [Editor.Engine](src/Editor.Engine) | Geometry, recipes, history, color transforms, codecs, memory admission, storage and publication |
 | [Editor.Desktop](src/Editor.Desktop) | Avalonia windows, controls, gestures, file services, typography and localization |
 | [Tests](tests) | Synthetic fixtures, renderer checks, failure injection, UI workflows, integration and timing |
-| [Packaging](packaging) | Windows setup, Debian installer, Linux launcher, archives, redistributable notices and end-user instructions |
+| [Packaging](packaging) | Windows setup, Debian and RPM installers, Linux launcher, archives, redistributable notices and end-user instructions |
 | [Original specification](docs/Specification.md) | Unmodified requirements, acceptance criteria and proposed performance targets |

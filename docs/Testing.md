@@ -451,6 +451,56 @@ foreach ($os in 'debian','ubuntu') {
 
 After installation and reinstallation, the guest verifies every installed application file against the published Linux archive. The editor runs as a normal user. The desktop driver opens a project through the registered launcher, tests the export dialog and closes the editor. After APT purges the package, the test checks for leftover files and menu entries and compares checksums of pre-existing user data. The [results](Results/DebianPackage.json) cover the installer separately from the original application acceptance report.
 
+## RPM package checks
+
+Use an x86_64 RPM build host. The tested build used AlmaLinux 9.9, RPM 4.16.1.3 and Python 3.11. Supply the unmodified `dist/ImageEditor-1.0.0-linux-x64.tar.gz` and `dist/SHA256SUMS.txt`. On AlmaLinux 9, install the build tools first.
+
+```sh
+sudo dnf install python3.11 rpm-build desktop-file-utils tar gzip xz findutils diffutils file
+```
+
+Run the [builder](../packaging/build_rpm.py) and [verifier](../tests/Linux/verify_rpm.py) as an ordinary user from the project root.
+
+```sh
+python3.11 -B packaging/build_rpm.py
+python3.11 -B tests/Linux/verify_rpm.py --release
+```
+
+The builder checks the archive and manifest, then gives the original binaries to [rpmbuild](../packaging/rpm/image-editor.spec). The RPM installs the self-contained program in `/usr/lib64/image-editor`, with a command in `/usr/bin` and system desktop integration. The only removal script refreshes the desktop database when the last installed version is removed. DNF can remove that tool in the same transaction on minimal systems.
+
+The verifier checks the internal RPM digests, dependency and script metadata, file list, SHA-256 digests, owners, permissions and symlink target. The package is unsigned. Use `--release` to compare it with the published checksums and [installation results](Results/RpmPackage.json). Omit that flag for an unpublished build. The build host and compression tools can affect the RPM bytes. Use a fresh `--output` directory on both commands for a separate candidate.
+
+### Exercise the downloaded RPM
+
+Use the synthetic `cross.imedproj` created by the Windows test suite. Place the downloaded RPM and its matching one-line `SHA256SUMS.txt` in `dist/rpm`. Generate the test bundle on the build host.
+
+```sh
+python3.11 -B tests/Linux/verify_rpm.py --test-bundle ie-qa.tar --cross-project /path/to/cross.imedproj
+```
+
+Use a new disposable x86_64 system for each test. The [lifecycle script](../tests/Linux/rpm_lifecycle.sh) creates a local test account and performs real DNF transactions. It needs root inside the guest, access to the distribution repositories and permission to create private mount, PID and network namespaces. In each guest, run the following commands as root with the bundle in the current directory.
+
+```sh
+set -e
+mkdir /var/tmp/ie-check
+tar -xf ie-qa.tar -C /var/tmp/ie-check
+cd /var/tmp/ie-check
+bash rpm_lifecycle.sh prepare
+bash rpm_lifecycle.sh install
+bash rpm_lifecycle.sh reinstall
+bash rpm_lifecycle.sh tools
+bash rpm_lifecycle.sh x11
+# Also check XWayland on Fedora.
+. /etc/os-release
+if [ "$ID" = fedora ]; then
+    bash rpm_lifecycle.sh wayland-tools
+    bash rpm_lifecycle.sh wayland
+fi
+bash rpm_lifecycle.sh remove
+```
+
+AlmaLinux uses required dependencies only. Fedora includes recommended dependencies. Both include the packaged README even if the container image normally omits documentation. The installed app runs as the test user with no network connection. The [desktop test](../tests/Linux/rpm_desktop.py) uses Xvfb or a headless Weston session with XWayland, opens a project through GIO, opens and dismisses the export dialog and closes the editor. The removal test checks that registration is gone and verifies five existing user files by checksum.
+
 ## Check the delivered records without the private test machines
 
 Run these read-only checks from the project directory after copying the complete handoff, including `dist`, `artifacts`, `docs/Results` and `tests`. Python 3.11 or newer is sufficient.

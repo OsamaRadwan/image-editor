@@ -1,0 +1,17 @@
+Image Editor for Fedora and Enterprise Linux
+
+Open Image Editor from Applications or run image-editor as your normal user.
+To open a file, run image-editor "my photo.jpg". If graphics initialization
+fails, try image-editor --software. On Wayland, enable XWayland.
+
+The package includes its own .NET runtime, annotation fonts, application
+menu entry and .imedproj file registration. To avoid duplicate shortcuts
+after using the portable archive, run ./install-launcher.sh --remove from
+the old extracted folder.
+
+Close the app before updating. Install a newer local RPM with DNF. To
+uninstall, run sudo dnf remove image-editor. Your projects, exports, drafts
+and preferences remain in your home directory.
+
+For application information, see https://github.com/OsamaRadwan/image-editor
+Bundled library, runtime and font notices are in /usr/lib64/image-editor/Notices/.

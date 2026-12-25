@@ -9,53 +9,14 @@ import gzip
 import hashlib
 import io
 from pathlib import Path, PurePosixPath
-import re
 import tarfile
-from xml.etree import ElementTree
 
-HERE = Path(__file__).resolve().parent
-ROOT = HERE.parent
+from linux_payload import (APP_ID, HERE, ROOT, STAMP, desktop_file, project_version,
+                           require, source, write_new_or_equal)
+
 META = HERE / "debian"
-APP_ID = "io.github.OsamaRadwan.ImageEditor"
 LIB = "usr/lib/image-editor"
 DOC = "usr/share/doc/image-editor"
-STAMP = 1798070400  # 2026-12-24 00:00 UTC, fixed across hosts
-
-
-def require(ok, message):
-    if not ok:
-        raise ValueError(message)
-
-
-def source(dist, version):
-    import json
-    name = f"ImageEditor-{version}-linux-x64.tar.gz"
-    path = dist / name
-    require(path.is_file() and not path.is_symlink(), "Expected a Linux release archive")
-    with path.open("rb") as f:
-        digest = hashlib.file_digest(f, "sha256").hexdigest()
-        listed = (dist / "SHA256SUMS.txt").read_text(encoding="utf-8").splitlines()
-        require(listed.count(f"{digest}  {name}") == 1, "Linux archive checksum mismatch")
-        f.seek(0)
-        files = {}
-        with tarfile.open(fileobj=f, mode="r:gz") as tar:
-            for item in tar:
-                rel = item.name.removeprefix("ImageEditor/")
-                require(item.isfile() and rel != item.name and rel and rel not in files
-                        and "\\" not in rel and all(x not in ("", ".", "..") for x in rel.split("/"))
-                        and all(c.isprintable() for c in rel), "Invalid archive entry")
-                files[rel] = tar.extractfile(item).read()
-    manifest = json.loads(files["build.json"])
-    require(manifest["version"] == version and manifest["rid"] == "linux-x64"
-            and manifest["selfContained"] and manifest["configuration"] == "Release",
-            "Self-contained linux-x64 Release build required")
-    hashes = {p: hashlib.sha256(b).hexdigest().upper() for p, b in files.items() if p != "build.json"}
-    require(hashes == manifest["sha256"], "Application payload does not match its manifest")
-    require(files["ImageEditor"] == (HERE / "start-linux.sh").read_bytes().replace(b"\r\n", b"\n"),
-            "Unexpected Linux launcher")
-    host = files["ImageEditor.bin"]
-    require(host[:6] == b"\x7fELF\x02\x01" and host[18:20] == b"\x3e\0", "Expected x64 Linux host")
-    return files
 
 
 def metadata(path):
@@ -91,8 +52,8 @@ def tar_gz(files, links=None):
 def build(dist, version):
     raw = source(dist, version)
     data = {f"{LIB}/{p}": b for p, b in raw.items()}
-    data[f"usr/share/applications/{APP_ID}.desktop"] = metadata("image-editor.desktop")
-    data[f"usr/share/mime/packages/{APP_ID}.xml"] = metadata("image-editor.xml")
+    data[f"usr/share/applications/{APP_ID}.desktop"] = desktop_file("image-editor.desktop")
+    data[f"usr/share/mime/packages/{APP_ID}.xml"] = desktop_file("image-editor.xml")
     data[f"usr/share/icons/hicolor/256x256/apps/{APP_ID}.png"] = raw["ImageEditor.png"]
     data[f"{DOC}/README.Debian"] = metadata("README.Debian")
     data[f"{DOC}/copyright"] = (
@@ -122,22 +83,12 @@ def build(dist, version):
     return out.getvalue()
 
 
-def write_new_or_equal(path, data):
-    if path.is_symlink() or path.exists():
-        require(not path.is_symlink() and path.is_file() and path.read_bytes() == data,
-                f"Existing file differs: {path}. Choose a new --output folder.")
-        return
-    with path.open("xb") as stream:
-        stream.write(data)
-
-
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--distribution", type=Path, default=ROOT / "dist")
     parser.add_argument("--output", type=Path, help="Defaults to the debian subfolder of --distribution")
     args = parser.parse_args()
-    version = ElementTree.parse(ROOT / "Directory.Build.props").findtext("PropertyGroup/Version")
-    require(version and re.fullmatch(r"\d+\.\d+\.\d+", version), "Invalid version")
+    version = project_version()
     package = build(args.distribution, version)
     require(len(package) <= 100 * 1024 * 1024, "Installer exceeds 100 MiB")
     dest = args.output or args.distribution / "debian"
